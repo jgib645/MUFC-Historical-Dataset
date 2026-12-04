@@ -953,7 +953,7 @@ This register lists every open question U-1 to U-43 in one place, as the Stage 1
 
 ## Part 8 — club history: identities, grounds, seasons and events (owner addition 2026-12-04; extends SPEC §2.6 and §4.1)
 
-**Status:** PROPOSAL drafted 2026-12-04 at the owner's direction ("Yes, please build that", in reply to the gaps review recommending club history tables). Added to this dictionary as a PROPOSAL, not yet approved. Proposals P-8-1 to P-8-12 await owner decision. No data has been collected; population is gated on Stage 2+ source reconnaissance (U-5 pattern). Conventions per Part 1: identifiers (§1), value states (§2, D-03, D-05), provenance (§3). Every example below is illustrative, not a sourced record.
+**Status:** APPROVED 2026-12-04 (drafted the same day) at the owner's direction ("Yes, please build that", in reply to the gaps review recommending club history tables). Proposals P-8-1 to P-8-12 OWNER-APPROVED 2026-12-04. First population built in Stage 3 from MUFCInfo match and history pages, with Wikipedia and Companies House for identity dates. Conventions per Part 1: identifiers (§1), value states (§2, D-03, D-05), provenance (§3). Every example below is illustrative, not a sourced record.
 
 **Scope split with Part 7.** Part 7 (proposal file `part7_matches_staff_ownership.md`, not yet merged) owns matches (dataset 16), staff and tenures (17–20), owners, stakes and finance (21–24) and `teams.csv` (25), plus the opponents/clubs reference table (its U-46). Part 8 owns the club's own identity over time, its grounds, a season dimension and a club-level events timeline. Datasets 26–30. ID prefixes already taken and avoided here: `P`, `N`, `O`, `M`, `S`, `T`, `OW`, `OS`, `FE`.
 
@@ -1091,18 +1091,18 @@ One row = one player's involvement in one club event. Key `(event_id, canonical_
 
 ### Decisions (Part 8) — proposed, awaiting owner
 
-- **P-8-1 Club identity table.** *Recommend:* one row per name or organizational identity with half-open dates. *Alternative:* a single `club_name` column on seasons; rejected, because a change can fall mid-season and the predecessor chain is lost.
-- **P-8-2 Grounds as a reference table, with names and capacities as child tables.** *Recommend* as above. *Alternative:* one row per ground name; rejected, because the same pitch would appear as several grounds.
-- **P-8-3 Home-ground periods separate from grounds.** *Recommend:* dataset 28 with `primary`, `temporary`, `occasional`. *Alternative:* `opened`/`closed` dates on grounds alone; rejected, because the club shared grounds it did not own.
-- **P-8-4 Grounds scope.** *Recommend:* every ground the club used as home, plus neutral venues of finals and replays when matches need them. Other clubs' grounds wait for Part 7's clubs table.
-- **P-8-5 Ground reference on matches.** *Recommend:* add `ground_code` to `mufc_matches.csv` (Part 7) alongside the raw `ground_name`.
-- **P-8-6 Season dimension.** *Recommend:* dataset 30 as the single list of in-scope seasons, with `season_type` and `league_tier`. League results stay in dataset 14.
-- **P-8-7 Event categories (provisional).** `founding`, `name_change`, `organizational_change`, `ground_move`, `ground_development`, `disaster`, `promotion`, `relegation`, `competition_entry`, `competition_withdrawal`, `wartime_suspension`, `ownership_change`, `manager_change`, `financial_crisis`, `club_record`, `first_or_last`, `other`.
-- **P-8-8 Selectivity.** *Recommend:* an event row only when the change is historically significant on its own; routine appointments and transfers stay as tenure or player rows. This keeps the timeline from becoming a general web-research project (SPEC §2.6 closing paragraph).
-- **P-8-9 Player-event bridge and note link.** *Recommend* the bridge (8-6) plus `linked_event_id` on dataset 9.
-- **P-8-10 Club records are derived, not stored.** *Recommend:* record wins, defeats and attendances are calculated from `mufc_matches.csv` when it is populated, as a derived `mufc_club_records.csv` with a rule id. No hand-entered records.
-- **P-8-11 Numbering.** Datasets 26 (identities), 27 (grounds, with `ground_names.csv` and `ground_capacities.csv`), 28 (home grounds), 29 (events, with the player bridge), 30 (seasons).
-- **P-8-12 Source crediting.** *Recommend:* MUFCInfo is credited in the README, in `sources.csv` registry metadata and on every published release, as the condition of the owner's permission.
+- **P-8-1 Club identity table — OWNER-APPROVED 2026-12-04.** *Recommend:* one row per name or organizational identity with half-open dates. *Alternative:* a single `club_name` column on seasons; rejected, because a change can fall mid-season and the predecessor chain is lost.
+- **P-8-2 Grounds as a reference table, with names and capacities as child tables — OWNER-APPROVED 2026-12-04.** *Recommend* as above. *Alternative:* one row per ground name; rejected, because the same pitch would appear as several grounds.
+- **P-8-3 Home-ground periods separate from grounds — OWNER-APPROVED 2026-12-04.** *Recommend:* dataset 28 with `primary`, `temporary`, `occasional`. *Alternative:* `opened`/`closed` dates on grounds alone; rejected, because the club shared grounds it did not own.
+- **P-8-4 Grounds scope — OWNER-APPROVED 2026-12-04.** *Recommend:* every ground the club used as home, plus neutral venues of finals and replays when matches need them. Other clubs' grounds wait for Part 7's clubs table.
+- **P-8-5 Ground reference on matches — OWNER-APPROVED 2026-12-04.** *Recommend:* add `ground_code` to `mufc_matches.csv` (Part 7) alongside the raw `ground_name`.
+- **P-8-6 Season dimension — OWNER-APPROVED 2026-12-04.** *Recommend:* dataset 30 as the single list of in-scope seasons, with `season_type` and `league_tier`. League results stay in dataset 14.
+- **P-8-7 Event categories (provisional) — OWNER-APPROVED 2026-12-04.** `founding`, `name_change`, `organizational_change`, `ground_move`, `ground_development`, `disaster`, `promotion`, `relegation`, `competition_entry`, `competition_withdrawal`, `wartime_suspension`, `ownership_change`, `manager_change`, `financial_crisis`, `club_record`, `first_or_last`, `other`.
+- **P-8-8 Selectivity — OWNER-APPROVED 2026-12-04.** *Recommend:* an event row only when the change is historically significant on its own; routine appointments and transfers stay as tenure or player rows. This keeps the timeline from becoming a general web-research project (SPEC §2.6 closing paragraph).
+- **P-8-9 Player-event bridge and note link — OWNER-APPROVED 2026-12-04.** *Recommend* the bridge (8-6) plus `linked_event_id` on dataset 9.
+- **P-8-10 Club records are derived, not stored — OWNER-APPROVED 2026-12-04.** *Recommend:* record wins, defeats and attendances are calculated from `mufc_matches.csv` when it is populated, as a derived `mufc_club_records.csv` with a rule id. No hand-entered records.
+- **P-8-11 Numbering — OWNER-APPROVED 2026-12-04.** Datasets 26 (identities), 27 (grounds, with `ground_names.csv` and `ground_capacities.csv`), 28 (home grounds), 29 (events, with the player bridge), 30 (seasons).
+- **P-8-12 Source crediting — OWNER-APPROVED 2026-12-04.** *Recommend:* MUFCInfo is credited in the README, in `sources.csv` registry metadata and on every published release, as the condition of the owner's permission.
 
 ### Unresolved questions (Part 8)
 
