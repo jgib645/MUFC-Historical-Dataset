@@ -1,0 +1,15 @@
+nation_code,normalized_name,governing_body,valid_to_year
+WAL,Wales,Football Association of Wales,
+SCO,Scotland,Scottish Football Association,
+ENG,England,The Football Association,
+IRL,Republic of Ireland,Football Association of Ireland,
+NIR,Northern Ireland,Irish Football Association,
+DEN,Denmark,,
+AUS,Australia,,
+NOR,Norway,,
+NED,Netherlands,,
+IRE_IFA,"Ireland (Irish FA, pre-partition)",Irish Football Association,1921
+KOR,South Korea,,
+FRA,France,,
+POR,Portugal,,
+ECU,Ecuador,,

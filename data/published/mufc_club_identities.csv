@@ -1,0 +1,4 @@
+identity_code,official_name,short_name,organization_type,organization_type_status,start_date,start_date_status,end_date,end_date_status,predecessor_identity_code,change_event_id,identity_note,needs_review
+NEWTON_HEATH_LYR,Newton Heath LYR Football Club,Newton Heath LYR,works_team,observed,1878,observed,,unknown,,,Works team of the Lancashire and Yorkshire Railway; MUFCInfo dates the club's players from 1878. Exact end date of the LYR name not yet sourced.,true
+NEWTON_HEATH,Newton Heath Football Club,Newton Heath,,unknown,,unknown,1902,observed,NEWTON_HEATH_LYR,,Name used in the Football League from 1892-93 (MUFCInfo league history labels these seasons Newton Heath).,true
+MANCHESTER_UNITED,Manchester United Football Club,Manchester United,,unknown,1902,observed,,,NEWTON_HEATH,,Renamed in 1902; exact date to be sourced.,true

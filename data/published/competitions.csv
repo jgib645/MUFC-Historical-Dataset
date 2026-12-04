@@ -1,0 +1,15 @@
+competition_code,raw_competition_name,normalized_competition_name,competition_category,competition_category_status,competition_scope,participant_type,edition_title,edition_title_status,governing_body,governing_body_status,valid_from,valid_to
+TEST_MATCH,Test Match,Football League Test Matches,other,observed,domestic,club,,,The Football League,observed,1892-93,1897-98
+FIRST_DIV,League Division One,Football League First Division,league,observed,domestic,club,,,The Football League,observed,1892-93,1991-92
+SECOND_DIV,League Division Two,Football League Second Division,league,observed,domestic,club,,,The Football League,observed,1892-93,1991-92
+PREMIER_LEAGUE,Premiership,Premier League,league,observed,domestic,club,,,The Premier League,observed,1992-93,
+FA_CUP,FA Cup,FA Cup,cup,observed,domestic,club,,,The Football Association,observed,1886-87,
+LEAGUE_CUP,League Cup,Football League Cup,cup,observed,domestic,club,,,The Football League,observed,1960-61,
+CHARITY_SHIELD,Charity Shield,FA Charity Shield / Community Shield,preseason_trophy,observed,domestic,club,,,The Football Association,observed,1907-08,
+EUROPEAN_CUP,European Cup,European Cup / UEFA Champions League,cup,observed,european,club,,,UEFA,observed,1956-57,
+UEFA_CUP,Europa League,UEFA Cup / UEFA Europa League,cup,observed,european,club,,,UEFA,observed,1971-72,
+FAIRS_CUP,Fairs Cup,Inter-Cities Fairs Cup,cup,observed,european,club,,,Fairs Cup Organising Committee,observed,1955-56,1970-71
+CUP_WINNERS_CUP,Cup Winners Cup,European Cup Winners' Cup,cup,observed,european,club,,,UEFA,observed,1963-64,1998-99
+UEFA_SUPER_CUP,Super Cup,UEFA Super Cup,cup,observed,european,club,,,UEFA,observed,1991-92,
+INTERCONTINENTAL_CUP,Inter-cont Cup|Intercontinental Cup,Intercontinental Cup,cup,observed,international,club,,,UEFA and CONMEBOL,observed,1968-69,1999-00
+CLUB_WORLD_CUP,Club World Cup|World Clubs Cup,FIFA Club World Cup,cup,observed,international,club,,,FIFA,observed,1999-00,
