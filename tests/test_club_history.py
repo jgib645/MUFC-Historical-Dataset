@@ -1,6 +1,6 @@
 """Tests for ``src/schema/club_history.py`` (DATA_DICTIONARY Part 8 PROPOSAL).
 
-Authority: ``docs/proposals/part8_club_history.md``. All fixture data is
+Authority: ``docs/DATA_DICTIONARY.md`` Part 8. All fixture data is
 synthetic: codes, names and dates are invented placeholders, not sourced records.
 """
 
