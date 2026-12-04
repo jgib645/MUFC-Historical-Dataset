@@ -1,7 +1,7 @@
-"""Typed row models for the club history datasets (DATA_DICTIONARY Part 8, PROPOSAL).
+"""Typed row models for the club history datasets (DATA_DICTIONARY Part 8).
 
-Authority: ``docs/DATA_DICTIONARY.md`` Part 8 (drafted 2026-12-04, P-8-1 to
-P-8-12 awaiting owner decision). If the owner amends a proposal, this module and
+Authority: ``docs/DATA_DICTIONARY.md`` Part 8 (P-8-1 to P-8-12 owner-approved
+2026-12-04). If the owner amends a decision, this module and
 ``tests/test_club_history.py`` change with it.
 
 Models, one per published file:
