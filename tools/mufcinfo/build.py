@@ -27,6 +27,7 @@ from src.schema.squad_membership import SquadMembership  # noqa: E402
 from src.schema.historical_notes import HistoricalNote  # noqa: E402
 from src.schema.sources import SourceObservation  # noqa: E402
 from src.schema import club_history as CH  # noqa: E402
+from src.schema.match_appearances import MatchAppearance  # noqa: E402
 
 RAW = os.environ.get("MUFC_RAW_DIR", "/tmp/claude-0/raw")
 RETRIEVED = os.environ.get("RETRIEVED_AT", "2026-12-04T18:00:00Z")
@@ -201,6 +202,7 @@ def map_position(raw, first_season):
 # Academy list from the owner's workbook (unvalidated input; P-3 policy pending)
 # ---------------------------------------------------------------------------
 ACADEMY = {}
+CALENDAR_YEAR_ROWS = {"FA COMMUNITY SHIELD", "UEFA SUPER CUP", "FIFA CLUB WORLD CUP", "Intercontinental Cup"}
 try:
     import openpyxl
     wb = openpyxl.load_workbook(os.path.join(REPO, "data/inputs/seasonal_titles_original.xlsx"), read_only=True, data_only=True)
@@ -237,6 +239,15 @@ MATCH_URL = "https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_
 # ---- match register (Part 7 thread) + line-ups -----------------------------
 P7 = os.environ.get("MUFC_MATCH_DIR", "/mnt/project-files/data_exchange/part7_published")
 MATCH_BY_DATE = {r["match_date"]: r for r in csv.DictReader(open(os.path.join(P7, "mufc_matches.csv"), encoding="utf-8"))}
+# Owner ruling 2026-12-04: the trophy room is the authority for title seasons. MUFCInfo's trophy room lists
+# the 1908 Charity Shield (drawn 27 Apr 1908, replay won 29 Aug 1908) as 1908/09.
+SEASON_OVERRIDE = {"1908-04-27": "1908-09", "1908-08-29": "1908-09"}
+for d, sid in SEASON_OVERRIDE.items():
+    if d in MATCH_BY_DATE and MATCH_BY_DATE[d]["season_id"] != sid:
+        REPORT["season_overrides"].append(f"{MATCH_BY_DATE[d]['match_id']} {d}: {MATCH_BY_DATE[d]['season_id']} -> {sid} (trophy room authority)")
+        MATCH_BY_DATE[d]["season_id"] = sid
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from minutes import minutes_for_match  # noqa: E402
 LINEUPS = collections.defaultdict(list)   # slug -> [(match_row, entry)]
 unmatched_lineup = collections.Counter()
 for line in open(os.environ.get("MUFC_LINEUPS", "/mnt/project-files/data_exchange/mufcinfo_matches.jsonl"), encoding="utf-8"):
@@ -245,7 +256,8 @@ for line in open(os.environ.get("MUFC_LINEUPS", "/mnt/project-files/data_exchang
     if mr is None:
         REPORT["lineup_without_match_row"].append(m["source_match_date"])
         continue
-    for e in m["lineup"]:
+    for e, (mins, mprec) in zip(m["lineup"], minutes_for_match(mr, m["lineup"], REPORT)):
+        e["_minutes"], e["_minutes_precision"] = mins, mprec
         slug = (e.get("player_page") or "")[:-5]
         if slug not in PID:
             unmatched_lineup[e.get("name")] += 1
@@ -293,12 +305,20 @@ for p in players:
         a["goals"] += g
         if e.get("red_card"):
             a["reds"] += 1
+        if e["_minutes"] is None:
+            a["mins_unknown"] += 1
+        else:
+            a["mins"] += e["_minutes"]
+            if e["_minutes_precision"] == "at_least":
+                a["mins_atleast"] += 1
         by_date[mr["match_date"]] = (mr, e)
         sub_min = re.search(r"(\d+)'", e.get("sub_detail") or "")
         match_app_rows.append({"match_id": mr["match_id"], "canonical_player_id": pid, "season_id": mr["season_id"],
                                "competition_code": mr["competition_code"], "role": e["role"], "shirt_number": e.get("shirt") or None,
                                "goals": g, "sent_off": bool(e.get("red_card")),
-                               "substitution_detail": (e.get("sub_detail") or None), "sub_on_minute": int(sub_min.group(1)) if (sub_min and e["role"] == "substitute") else None})
+                               "substitution_detail": (e.get("sub_detail") or None), "sub_on_minute": int(sub_min.group(1)) if (sub_min and e["role"] == "substitute") else None,
+                               "minutes": e["_minutes"], "minutes_status": "unknown" if e["_minutes"] is None else "calculated",
+                               "minutes_precision": e["_minutes_precision"]})
     # cross-check against the player page's own match list
     only_page = sorted(set(page) - set(by_date))
     only_lineup = sorted(set(by_date) - set(page))
@@ -319,9 +339,17 @@ for p in players:
     if page_reds != sum(a["reds"] for a in agg.values()):
         REPORT["red_cards_page_vs_lineup"].append(f"{slug}: page={page_reds} lineup={sum(a['reds'] for a in agg.values())}")
 
+    def set_minutes(row, a):
+        if a["mins_unknown"] >= a["apps"]:
+            row["minutes"], row["minutes_status"] = None, "unknown"
+            return
+        row["minutes"], row["minutes_status"] = a["mins"], "calculated"
+        row["minutes_precision"] = "partial" if a["mins_unknown"] else ("at_least" if a["mins_atleast"] else "exact")
+
     def fill(row, a, sid):
         for name in METRIC_NAMES:
             row[f"{name}_status"] = "not_tracked"
+        set_minutes(row, a)
         pre_subs = int(sid[:4]) < 1965
         vals = {"appearances": a["apps"], "starts": a["starts"], "substitute_appearances": a["subs"], "goals": a["goals"],
                 "own_goals": a["og"], "penalties_scored": a["pens"], "total_red_cards": a["reds"]}
@@ -366,6 +394,7 @@ for p in players:
                     b[f"{name}_status"] = "not_applicable"
                     continue
                 b[name], b[f"{name}_status"], b[f"{name}_precision"] = a[k], ("calculated" if a[k] else "zero"), "exact"
+            set_minutes(b, a)
             if validate(SeasonalBreakdown, b, f"breakdown {pid} {sid}"):
                 breakdown_rows.append(b)
         sm = {"canonical_player_id": pid, "season_id": sid, "matchday_squad_inclusions": tot["apps"],
@@ -649,7 +678,10 @@ try:
         if not r or r[1] not in WB_MAP:
             continue
         for y in [x for x in r[2:] if isinstance(x, int)]:
-            sid = f"{y - 1}-{str(y)[2:]}"
+            if r[1] in CALENDAR_YEAR_ROWS:   # one-off matches dated by calendar year (owner ruling 2026-12-04)
+                sid = f"{y}-{str(y + 1)[2:]}"
+            else:
+                sid = f"{y - 1}-{str(y)[2:]}"
             code = WB_MAP[r[1]] or ("PREMIER_LEAGUE" if y >= 1993 else "FIRST_DIV")
             if sid not in TITLES.get(code, set()):
                 REPORT["workbook_vs_trophy_room"].append(f"workbook {r[1]} {y} -> {code} {sid} not in trophy room")
@@ -915,17 +947,29 @@ REPORT["international_scope"].append("Caps taken only from explicit biography se
 # ---------------------------------------------------------------------------
 # Club history (Part 8)
 # ---------------------------------------------------------------------------
+WIKI_CLUB = "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+WIKI_HIST = "https://en.wikipedia.org/wiki/History_of_Manchester_United_F.C._(1878%E2%80%931945)"
+CH_MUFC = "https://find-and-update.company-information.service.gov.uk/company/00095489"
 identities = [
     {"identity_code": "NEWTON_HEATH_LYR", "official_name": "Newton Heath LYR Football Club", "short_name": "Newton Heath LYR",
-     "organization_type": "works_team", "organization_type_status": "observed", "start_date": "1878", "start_date_status": "observed",
-     "end_date": None, "end_date_status": "unknown", "identity_note": "Works team of the Lancashire and Yorkshire Railway; MUFCInfo dates the club's players from 1878. Exact end date of the LYR name not yet sourced.", "needs_review": True},
+     "organization_type": "works_team", "organization_type_status": "observed", "start_date": "1878-03-05", "start_date_status": "observed",
+     "end_date": "1892", "end_date_status": "observed",
+     "identity_note": "Works team of the Lancashire and Yorkshire Railway's Carriage and Wagon department. Founding date 5 March 1878 per Wikipedia (MUFCInfo dates the club from 1878). The club had left the railway company and dropped 'LYR' by the start of 1892-93 (Wikipedia); exact date not given.",
+     "needs_review": False},
     {"identity_code": "NEWTON_HEATH", "official_name": "Newton Heath Football Club", "short_name": "Newton Heath",
-     "organization_type_status": "unknown", "start_date_status": "unknown", "end_date": "1902", "end_date_status": "observed",
-     "predecessor_identity_code": "NEWTON_HEATH_LYR", "identity_note": "Name used in the Football League from 1892-93 (MUFCInfo league history labels these seasons Newton Heath).", "needs_review": True},
+     "organization_type": "limited_company", "organization_type_status": "observed", "start_date": "1892", "start_date_status": "observed",
+     "end_date": "1902-04-24", "end_date_status": "observed", "predecessor_identity_code": "NEWTON_HEATH_LYR",
+     "identity_note": "Independent of the railway and a limited company from 1892 (Wikipedia). Played as Newton Heath in the Football League from 1892-93 (MUFCInfo).",
+     "needs_review": False},
     {"identity_code": "MANCHESTER_UNITED", "official_name": "Manchester United Football Club", "short_name": "Manchester United",
-     "organization_type_status": "unknown", "start_date": "1902", "start_date_status": "observed", "predecessor_identity_code": "NEWTON_HEATH",
-     "identity_note": "Renamed in 1902; exact date to be sourced.", "needs_review": True},
+     "organization_type": "limited_company", "organization_type_status": "observed", "start_date": "1902-04-24", "start_date_status": "observed",
+     "predecessor_identity_code": "NEWTON_HEATH",
+     "identity_note": "Renamed on 24 April 1902 after John Henry Davies and other investors rescued the club (Wikipedia). The current company, Manchester United Football Club Limited (Companies House 00095489), was incorporated on 31 October 1907.",
+     "needs_review": False},
 ]
+for r in identities:
+    src("mufc_club_identities", r["identity_code"], WIKI_CLUB, None, "normalized")
+src("mufc_club_identities", "MANCHESTER_UNITED", CH_MUFC, None, "normalized")
 identities = [r for r in identities if validate(CH.ClubIdentity, r, f"identity {r['identity_code']}")]
 
 seasons_out = []
@@ -939,10 +983,10 @@ for sid in all_seasons:
     elif sid == CURRENT_SEASON:
         stype = "in_progress"
     code = DIVCODE[re.match(r"(Div \d|Prem)", d["div"]).group(1)] if d else None
-    r = {"season_id": sid, "season_type": stype, "identity_code": "MANCHESTER_UNITED" if y >= 1902 else "NEWTON_HEATH",
+    r = {"season_id": sid, "season_type": stype, "identity_code": "MANCHESTER_UNITED" if y >= 1902 else ("NEWTON_HEATH" if y >= 1892 else "NEWTON_HEATH_LYR"),
          "league_competition_code": code, "league_competition_code_status": "observed" if code else ("not_applicable" if y < 1892 else "unknown"),
          "league_tier": TIER.get(code), "league_tier_status": "observed" if code else ("not_applicable" if y < 1892 else "unknown"),
-         "season_note": None, "needs_review": y < 1892 or y == 1902}
+         "season_note": None, "needs_review": y < 1892}
     if y < 1892:
         r["season_note"] = "Before Football League membership; only FA Cup matches are recorded as competitive (MUFCInfo)."
     if validate(CH.Season, r, f"season {sid}"):
@@ -994,16 +1038,22 @@ add_event(event_season="1939-40", event_season_status="observed", event_category
 add_event(event_date="1886-10-30", event_date_status="observed", event_season="1886-87", event_season_status="observed", event_category="first_or_last",
           event_title="First competitive match", event_text="Newton Heath played its first competitive match, an FA Cup first-round tie away to Fleetwood Rangers (MUFCInfo).",
           historical_significance="Start of the club's competitive record.", linked_competition_code="FA_CUP", linked_season_id="1886-87")
-add_event(event_date="1902", event_date_status="observed", event_season="1901-02", event_season_status="observed", event_category="name_change",
-          event_title="Newton Heath renamed Manchester United", event_text="The club changed its name from Newton Heath to Manchester United in 1902.",
-          historical_significance="The club's present name.", linked_identity_code="MANCHESTER_UNITED", needs_review=True)
+add_event(event_date="1878-03-05", event_date_status="observed", event_category="founding",
+          event_title="Newton Heath LYR founded", event_text="The Lancashire and Yorkshire Railway's Carriage and Wagon department at Newton Heath formed a works football team, Newton Heath LYR (Wikipedia).",
+          historical_significance="Origin of the club.", linked_identity_code="NEWTON_HEATH_LYR")
+add_event(event_date="1902-04-24", event_date_status="observed", event_season="1901-02", event_season_status="observed", event_category="name_change",
+          event_title="Newton Heath renamed Manchester United", event_text="After local businessmen led by John Henry Davies rescued the club from bankruptcy, it was renamed Manchester United Football Club on 24 April 1902 (Wikipedia).",
+          historical_significance="The club's present name.", linked_identity_code="MANCHESTER_UNITED")
+add_event(event_date="1907-10-31", event_date_status="observed", event_season="1907-08", event_season_status="observed", event_category="organizational_change",
+          event_title="Manchester United Football Club Limited incorporated", event_text="The company Manchester United Football Club Limited (Companies House 00095489) was incorporated on 31 October 1907.",
+          historical_significance="The legal entity that still runs the club.", linked_identity_code="MANCHESTER_UNITED")
 
 # ---------------------------------------------------------------------------
 # Sources (dataset 10)
 # ---------------------------------------------------------------------------
 src_rows = []
 for i, (ds, key, url, pid, origin, rule) in enumerate(SOURCES, 1):
-    r = {"observation_id": f"O{i:06d}", "canonical_player_id": pid, "target_dataset": ds, "target_row_key": key, "source": MUFC,
+    r = {"observation_id": f"O{i:06d}", "canonical_player_id": pid, "target_dataset": ds, "target_row_key": key, "source": ("wikipedia" if "wikipedia.org" in url else "companies_house" if "company-information" in url else MUFC),
          "source_url": url, "source_player_id": url.split("/")[-1][:-5] if pid and "a-z_player_archive_pages" in url else None,
          "retrieved_at": RETRIEVED, "data_origin": origin, "verification_status": "single_source", "confidence": "medium",
          "derivation_rule": rule if origin == "derived" else None, "conflict_status": "none"}
@@ -1093,7 +1143,8 @@ write("mufc_players.csv", player_rows, F(MufcPlayer))
 write("grounds.csv", list(ground_rows.values()), F(CH.Ground))
 write("ground_names.csv", gname_rows, F(CH.GroundName))
 write("mufc_home_grounds.csv", home_rows, F(CH.HomeGround))
-write("mufc_match_appearances.csv", match_app_rows, list(match_app_rows[0].keys()))
+match_app_rows = [r for r in match_app_rows if validate(MatchAppearance, r, f"match_app {r['match_id']} {r['canonical_player_id']}")]
+write("mufc_match_appearances.csv", match_app_rows, F(MatchAppearance))
 write("player_source_identities.csv",
       [{"canonical_player_id": PID[p["slug"]], "source": MUFC, "source_player_id": p["slug"], "source_url": PLAYER_URL.format(p["slug"])} for p in players],
       ["canonical_player_id", "source", "source_player_id", "source_url"])

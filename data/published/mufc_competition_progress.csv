@@ -142,8 +142,8 @@ season_id,competition_code,competition_format,progress_outcome,progress_outcome_
 1904-05,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,Intermediate - 2nd Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
 1905-06,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
 1906-07,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
-1907-08,CHARITY_SHIELD,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
 1907-08,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1908-09,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
 1908-09,FA_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
 1909-10,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
 1910-11,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false

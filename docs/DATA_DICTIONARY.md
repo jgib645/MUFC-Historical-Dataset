@@ -1109,3 +1109,26 @@ One row = one player's involvement in one club event. Key `(event_id, canonical_
 - **U-51.** The founding date and the precise status of the early works team (Newton Heath LYR) are disputed in the literature; Stage 2 reconnaissance decides which sources are compared. No decision now.
 - **U-52.** Whether the women's team history (disbanded and refounded) gets its own identity rows or only `team_code` rows in Part 7. No decision now.
 - **U-53.** Whether to include non-competitive milestones (tours, testimonials, notable friendlies) as events; recommended out of scope unless the owner asks.
+
+
+## Part 9 — Player match appearances (dataset 31)
+
+**Status:** OWNER-APPROVED 2026-12-04. Model: `src/schema/match_appearances.py`.
+
+### 9-1 — `mufc_match_appearances.csv` (new dataset 31)
+
+One row = one player's participation in one competitive first-team match (started, or came on as a substitute). Key `(match_id, canonical_player_id)`. FKs to `mufc_matches.csv` (Part 7) and dataset 1. Unused substitutes get no row. Season and competition totals in dataset 2 are sums of these rows (rule `LINEUP_SUM_v1`).
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `match_id` | text `M#####` | Required — key | None. | FK → `mufc_matches.csv`. | |
+| `canonical_player_id` | text `P#####` | Required — key | None. | FK → dataset 1. | |
+| `season_id` | text `YYYY-YY` | Required | None. | Equals the match's `season_id`. | Denormalized for filtering. |
+| `competition_code` | text | Required | None. | Equals the match's `competition_code`. | Denormalized for filtering. |
+| `role` | enum {`starter`, `substitute`} | Required | None. | | |
+| `shirt_number` | text | Optional | None. | As printed in the source line-up. | |
+| `goals` | integer ≥ 0 | Required | None. | Own goals excluded (P-2a-13). Where an early line-up lacks goal minutes, the player page's higher tally is used. | |
+| `sent_off` | boolean | Required | None. | | |
+| `substitution_detail` | text | Optional | None. | Raw source text, e.g. "ON for X 67'". | |
+| `sub_on_minute` | integer | Optional | None. | Substitutes only. | |
+| `minutes` | integer | Optional | Value + `minutes_status` + `minutes_precision` (D-05). | Calculated (rule `MINUTES_FROM_LINEUP_v1`): starters from 0, substitutes from `sub_on_minute`, to the minute substituted off or the end of the match (90, or 120 after extra time). Stoppage time is not counted. Sent-off players and substitutions without a minute → `unknown`. Cup matches where extra time is not recorded either way → precision `at_least`. | Season sums in dataset 2 use `partial` when any match's minutes are unknown. |

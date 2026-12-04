@@ -1,8 +1,8 @@
 season_id,season_type,start_date,start_date_status,end_date,end_date_status,identity_code,primary_ground_code,primary_ground_code_status,league_competition_code,league_competition_code_status,league_tier,league_tier_status,season_note,needs_review
-1886-87,regular,,,,,NEWTON_HEATH,,,,not_applicable,,not_applicable,Before Football League membership; only FA Cup matches are recorded as competitive (MUFCInfo).,true
-1889-90,regular,,,,,NEWTON_HEATH,,,,not_applicable,,not_applicable,Before Football League membership; only FA Cup matches are recorded as competitive (MUFCInfo).,true
-1890-91,regular,,,,,NEWTON_HEATH,,,,not_applicable,,not_applicable,Before Football League membership; only FA Cup matches are recorded as competitive (MUFCInfo).,true
-1891-92,regular,,,,,NEWTON_HEATH,,,,not_applicable,,not_applicable,Before Football League membership; only FA Cup matches are recorded as competitive (MUFCInfo).,true
+1886-87,regular,,,,,NEWTON_HEATH_LYR,,,,not_applicable,,not_applicable,Before Football League membership; only FA Cup matches are recorded as competitive (MUFCInfo).,true
+1889-90,regular,,,,,NEWTON_HEATH_LYR,,,,not_applicable,,not_applicable,Before Football League membership; only FA Cup matches are recorded as competitive (MUFCInfo).,true
+1890-91,regular,,,,,NEWTON_HEATH_LYR,,,,not_applicable,,not_applicable,Before Football League membership; only FA Cup matches are recorded as competitive (MUFCInfo).,true
+1891-92,regular,,,,,NEWTON_HEATH_LYR,,,,not_applicable,,not_applicable,Before Football League membership; only FA Cup matches are recorded as competitive (MUFCInfo).,true
 1892-93,regular,,,,,NEWTON_HEATH,,,FIRST_DIV,observed,1,observed,,false
 1893-94,regular,,,,,NEWTON_HEATH,,,FIRST_DIV,observed,1,observed,,false
 1894-95,regular,,,,,NEWTON_HEATH,,,SECOND_DIV,observed,2,observed,,false
@@ -13,7 +13,7 @@ season_id,season_type,start_date,start_date_status,end_date,end_date_status,iden
 1899-00,regular,,,,,NEWTON_HEATH,,,SECOND_DIV,observed,2,observed,,false
 1900-01,regular,,,,,NEWTON_HEATH,,,SECOND_DIV,observed,2,observed,,false
 1901-02,regular,,,,,NEWTON_HEATH,,,SECOND_DIV,observed,2,observed,,false
-1902-03,regular,,,,,MANCHESTER_UNITED,,,SECOND_DIV,observed,2,observed,,true
+1902-03,regular,,,,,MANCHESTER_UNITED,,,SECOND_DIV,observed,2,observed,,false
 1903-04,regular,,,,,MANCHESTER_UNITED,,,SECOND_DIV,observed,2,observed,,false
 1904-05,regular,,,,,MANCHESTER_UNITED,,,SECOND_DIV,observed,2,observed,,false
 1905-06,regular,,,,,MANCHESTER_UNITED,,,SECOND_DIV,observed,2,observed,,false

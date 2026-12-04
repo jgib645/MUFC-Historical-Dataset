@@ -2,21 +2,23 @@
 
 Source: MUFCInfo (credit required). Build details: `tools/mufcinfo/README.md` in PR 4. Full conflict list: `build_report.json` beside this file.
 
-## Questions for you
+## Decisions (owner, 2026-12-04)
 
-1. **Approve Part 8 (PR 1, proposals P-8-1 to P-8-12)**: club identities, grounds, home grounds, club events, seasons. The tables are built to that draft.
-2. **Approve a new table, `mufc_match_appearances.csv`** (one row per player per match: starter or substitute, shirt, goals, sent off, minute on). It is not in the data dictionary yet.
-3. **Your titles workbook**: Community Shield years look like calendar years and don't match the trophy room in 19 places; Premier League titles are listed under "Division One". Should the trophy room be treated as the authority?
-4. **1908 Charity Shield**: the replay was on 1908-08-29. The match register puts it in 1907-08; the trophy room says 1908/09. Which season should it count in?
-5. **Maguire co-captaincy** is footnoted on MUFCInfo without dates, so it is not encoded. Do you have dates?
-6. **Club identities**: start and end dates of Newton Heath LYR / Newton Heath / Manchester United and the 1902 renaming need a second source (Wikipedia and Companies House are blocked here).
+1. Part 8 club history tables (P-8-1 to P-8-12): approved.
+2. Player-match table `mufc_match_appearances.csv`: approved (data dictionary Part 9). Minutes played added, calculated from line-ups. Assists: no complete source found (see below).
+3. Titles workbook: the trophy room is the authority. Workbook Shield, Super Cup, Club World Cup and Intercontinental years are read as the calendar year of the match; all 19 mismatches are resolved.
+4. 1908 Charity Shield: 1908-09 (trophy room). Both matches moved to 1908-09 in the match register too.
+5. Maguire co-captaincy: deferred.
+6. Wikipedia and Companies House added to the network. Club identity dates now sourced: founded 5 March 1878, LYR dropped by 1892, renamed 24 April 1902, company incorporated 31 October 1907 (Companies House 00095489).
 
 ## Known limits
 
 - **Transfermarkt not used**: its robots.txt bans Claude's crawlers. So there are no transfer fees, market values or minutes played.
 - **International careers**: only caps stated in MUFCInfo biographies (66 rows, low confidence). No debuts, goals or tournaments.
 - **4 matches missing** from the match register (MUFCInfo pages returned 404: 1897-01-16, 1900-01-21, 1962-10-20, 1969-02-08). Player pages list some of these under a date one day earlier. Example effect: Bobby Charlton shows 756 apps, not 758.
-- **Not collected** (status `not_tracked`): minutes, assists, cards other than reds, shots and other detailed stats.
+- **Minutes** are calculated from line-ups without stoppage time. 893 of 72,840 appearances have unknown minutes (sent off, or no substitution minute in the source). Cup matches where extra time is not recorded are marked `at_least`.
+- **Assists** stay `not_tracked`: MUFCInfo records them only in occasional match notes, and Transfermarkt (the usual source) bans Claude's crawlers.
+- **Not collected** (status `not_tracked`): cards other than reds, shots and other detailed stats.
 - **Squad membership** counts line-up entries only, so it is a lower bound (unused substitutes aren't listed).
 - **Grounds**: names and home-ground periods come from home matches; locations, opening dates and capacities are `unknown`.
 
