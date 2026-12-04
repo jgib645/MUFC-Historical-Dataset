@@ -1,0 +1,25 @@
+# Manchester United Historical Dataset - Configuration
+
+# Scraper Settings
+scraper:
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  delay_range: [3, 7]  # seconds between requests
+  headless: true
+  retries: 3
+  timeout: 30  # seconds
+
+# Data Storage Paths
+data_paths:
+  raw: "data/raw"
+  processed: "data/processed"
+  checkpoints: "data/checkpoints"
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  file: "logs/dataset.log"
+
+# API Endpoints (Placeholder)
+api:
+  transfermarkt_base_url: "https://www.transfermarkt.co.uk"
+  fallback_sources: []
