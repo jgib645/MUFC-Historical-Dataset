@@ -1,0 +1,14 @@
+role_code,role_name,role_group,description
+manager,Manager / head coach,head_of_team,"Person in charge of the team: covers secretary (pre-1914 selection-committee era), secretary-manager, manager, team manager and head coach."
+caretaker_manager,Caretaker / interim manager,head_of_team,Temporary person in charge of the team.
+assistant_manager,Assistant manager / assistant head coach,coaching_staff,First-team assistant to the manager.
+first_team_coach,First-team coach,coaching_staff,First-team coach below the assistant manager.
+goalkeeping_coach,Goalkeeping coach,coaching_staff,First-team goalkeeping coach.
+fitness_coach,Fitness / physical performance coach,coaching_staff,First-team physical performance or strength coach (not medical).
+chairman,Chairman / co-chairman,football_executive,Chair of the club board.
+chief_executive,Chief executive,football_executive,Chief executive or executive vice-chairman.
+director_of_football,Director of football,football_executive,Director of football.
+sporting_director,Sporting director,football_executive,Sporting director.
+technical_director,Technical director,football_executive,Technical director.
+academy_director,Academy director,football_executive,Director of the academy.
+director_of_womens_football,Director of women's football,football_executive,Director of women's football.
