@@ -38,6 +38,10 @@ COMP = {  # MUFCInfo competition name -> provisional competition_code
 def comp_code(name):
     return COMP.get(name) or re.sub(r'[^A-Z0-9]+', '_', name.upper()).strip('_')
 
+LEAGUES = {'FIRST_DIV', 'SECOND_DIV', 'PREMIER_LEAGUE', 'FOOTBALL_ALLIANCE'}
+# Owner ruling 2026-12-04: MUFCInfo trophy room is the authority for title seasons.
+SEASON_OVERRIDE = {'1908-04-27': '1908-09', '1908-08-29': '1908-09'}  # 1908 Charity Shield (trophy room: 1908/09)
+
 DATE_RX = re.compile(r'(\d{1,2})(?:st|nd|rd|th)? (\w+) (\d{4})')
 
 def build_matches(jsonl):
@@ -71,17 +75,18 @@ def build_matches(jsonl):
             w = so.group(1).strip().split('.')[-1].strip()
             us = w.upper().startswith(('MUFC', 'UNITED', 'MANCHESTER UNITED', 'NEWTON HEATH', 'REDS'))
             pens = (so.group(2), so.group(3)) if us else (so.group(3), so.group(2))
-        dec = 'not_applicable' if 'Div' in comp or 'League' in comp and 'Cup' not in comp or comp == 'Premier League' else ''
+        dec = 'not_applicable' if comp_code(comp) in LEAGUES else ''
         if so or re.search(r'penalty shoot', misc, re.I): dec = 'penalty_shootout'
         elif re.search(r'after extra.time|a\.e\.t|\baet\b', misc, re.I) and dec != 'not_applicable': dec = 'extra_time'
         needs = []
+        if r['source_match_date'] in SEASON_OVERRIDE: needs.append('season set by owner ruling (trophy room); MUFCInfo match page gives ' + season_id(season))
         if res == '': needs.append('score not parsed')
         if not season: needs.append('season missing')
         if comp not in COMP: unknown_comp[comp] += 1
         if re.search(r'abandon', misc, re.I): needs.append('abandonment mentioned in notes')
         if re.search(r'awarded', misc, re.I): needs.append('awarded result mentioned in notes')
         out.append(dict(
-            match_id=f'M{i:05d}', season_id=season_id(season), competition_code=comp_code(comp), raw_competition_name=comp,
+            match_id=f'M{i:05d}', season_id=SEASON_OVERRIDE.get(r['source_match_date'], season_id(season)), competition_code=comp_code(comp), raw_competition_name=comp,
             match_date=r['source_match_date'], match_date_status='observed', match_date_granularity='day',
             match_status='played', counts_as_competitive='true', club_name_at_time=mufc_name,
             venue_type={'H': 'home', 'A': 'away', 'N': 'neutral'}.get(han, ''), venue_type_status='observed' if han else 'unknown',
