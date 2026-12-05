@@ -7987,3 +7987,33 @@ M06060,S00031,Mauricio Pochettino,manager,T00035,documented,true,observed,,,fals
 M06061,S00031,Mauricio Pochettino,manager,T00035,documented,true,observed,,,false,https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_date=2026-11-25
 M06062,S00031,Mauricio Pochettino,manager,T00035,documented,true,observed,,,false,https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_date=2026-11-28
 M06063,S00031,Mauricio Pochettino,manager,T00035,documented,true,observed,,,false,https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_date=2026-12-02
+M06064,S00001,Alf Albut,manager,T00001,documented,true,observed,,,false,https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_date=1897-01-15
+M06065,S00001,Alf Albut,manager,,documented,true,observed,,MUFCInfo names this manager but no tenure in force on this date,true,https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_date=1900-01-20
+M06066,S00010,Walter Crickmer,caretaker_manager,T00012,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Man%20United%20VS%20Grimsby%20Town?match_date=1939-08-26
+M06067,S00010,Walter Crickmer,caretaker_manager,T00012,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Chelsea%20VS%20Man%20United?match_date=1939-08-30
+M06068,S00010,Walter Crickmer,caretaker_manager,T00012,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Charlton%20Athletic%20VS%20Man%20United?match_date=1939-09-02
+M06069,S00010,Walter Crickmer,caretaker_manager,T00012,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Liverpool%20VS%20Man%20United?match_date=1943-05-08
+M06070,S00010,Walter Crickmer,caretaker_manager,T00012,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Man%20United%20VS%20Liverpool?match_date=1943-08-15
+M06071,S00012,Matt Busby,manager,T00013,documented,true,observed,,,false,https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_date=1962-10-24
+M06072,S00012,Matt Busby,manager,T00013,documented,true,observed,,,false,https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_date=1969-02-11
+M06073,S00014,Wilf McGuinness,manager,T00015,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Reading%20VS%20Man%20United?match_date=1970-08-01
+M06074,S00014,Wilf McGuinness,manager,T00015,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Hull%20City%20VS%20Man%20United?match_date=1970-08-05
+M06075,S00014,Wilf McGuinness,manager,T00015,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Derby%20County%20VS%20Man%20United?match_date=1970-08-08
+M06076,S00015,Frank O'Farrell,manager,T00017,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Halifax%20Town%20VS%20Man%20United?match_date=1971-07-31
+M06077,S00016,Tommy Docherty,manager,T00018,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Lazio%20VS%20Man%20United?match_date=1973-03-21
+M06078,S00016,Tommy Docherty,manager,T00018,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Man%20United%20VS%20Fiorentina?match_date=1973-04-02
+M06079,S00016,Tommy Docherty,manager,T00018,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Man%20United%20VS%20Bari?match_date=1973-04-04
+M06080,S00016,Tommy Docherty,manager,T00018,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Hellas%20Verona%20VS%20Man%20United?match_date=1973-05-02
+M06081,S00018,Ron Atkinson,manager,T00020,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Man%20United%20VS%20Everton?match_date=1985-09-18
+M06082,S00018,Ron Atkinson,manager,T00020,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Man%20United%20VS%20Norwich%20City?match_date=1985-11-06
+M06083,S00018,Ron Atkinson,manager,T00020,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Everton%20VS%20Man%20United?match_date=1985-12-04
+M06084,S00018,Ron Atkinson,manager,T00020,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Norwich%20City%20VS%20Man%20United?match_date=1985-12-11
+M06085,S00019,Alex Ferguson,manager,T00021,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Man%20United%20VS%20Everton?match_date=1988-08-29
+M06085,S00055,Archie Knox,assistant_manager,T00067,derived_from_tenure,false,observed,,,false,https://en.wikipedia.org/wiki/Archie_Knox ; https://redflagflyinghigh.com/2011/02/blogs/sir-alex%E2%80%99s-fergusons-assistants-where-are-they-now/
+M06086,S00019,Alex Ferguson,manager,T00021,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Man%20United%20VS%20Newcastle%20United?match_date=1988-09-21
+M06086,S00055,Archie Knox,assistant_manager,T00067,derived_from_tenure,false,observed,,,false,https://en.wikipedia.org/wiki/Archie_Knox ; https://redflagflyinghigh.com/2011/02/blogs/sir-alex%E2%80%99s-fergusons-assistants-where-are-they-now/
+M06087,S00019,Alex Ferguson,manager,T00021,documented,true,observed,,,false,https://www.mufc1878.com/match_result/Man%20United%20VS%20Arsenal?match_date=1988-10-09
+M06087,S00055,Archie Knox,assistant_manager,T00067,derived_from_tenure,false,observed,,,false,https://en.wikipedia.org/wiki/Archie_Knox ; https://redflagflyinghigh.com/2011/02/blogs/sir-alex%E2%80%99s-fergusons-assistants-where-are-they-now/
+M06088,S00029,Ruben Amorim,manager,T00032,documented,true,observed,,,false,https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_date=2025-01-26
+M06089,S00029,Ruben Amorim,manager,T00032,documented,true,observed,,,false,https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_date=2025-03-16
+M06090,S00030,Darren Fletcher,caretaker_manager,T00033,documented,true,observed,,,false,https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_date=2026-01-07

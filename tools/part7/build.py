@@ -1,6 +1,7 @@
 """Build the Part 7 tables (DATA_DICTIONARY proposal Part 7) as CSVs.
 Inputs: parsed MUFCInfo match records (JSONL) and tools/part7/curated.py.
-Usage: python tools/part7/build.py <mufcinfo_matches.jsonl> <out_dir>
+Usage: python tools/part7/build.py <mufcinfo_matches.jsonl | mufc_matches.csv> <out_dir>
+(A .csv input keeps existing match_ids, so appended rows keep their IDs.)
 """
 import csv, json, re, sys, os, datetime, collections
 sys.path.insert(0, os.path.dirname(__file__))
@@ -137,9 +138,18 @@ def gran(d, g):
 
 def main(jsonl, out):
     os.makedirs(out, exist_ok=True)
-    matches, unk = build_matches(jsonl)
-    H = list(matches[0].keys())
-    write(f'{out}/mufc_matches.csv', H, [[m[k] for k in H] for m in matches])
+    if jsonl.endswith('.csv'):
+        # Use an existing match register (e.g. with appended supplementary rows) and keep its match_ids.
+        with open(jsonl, encoding='utf-8') as f:
+            matches = list(csv.DictReader(f))
+        unk = {}
+        if os.path.abspath(jsonl) != os.path.abspath(f'{out}/mufc_matches.csv'):
+            H = list(matches[0].keys())
+            write(f'{out}/mufc_matches.csv', H, [[m[k] for k in H] for m in matches])
+    else:
+        matches, unk = build_matches(jsonl)
+        H = list(matches[0].keys())
+        write(f'{out}/mufc_matches.csv', H, [[m[k] for k in H] for m in matches])
 
     write(f'{out}/teams.csv', ['team_code', 'team_name', 'team_type', 'age_level', 'valid_from', 'valid_to'], rows('\n'.join(C.TEAMS), 6))
     write(f'{out}/staff_roles.csv', ['role_code', 'role_name', 'role_group', 'description'], rows('\n'.join(C.ROLES), 4))
