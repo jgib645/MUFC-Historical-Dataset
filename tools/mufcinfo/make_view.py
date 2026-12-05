@@ -1,6 +1,7 @@
 """Build the sample-view HTML: first 10 rows of every published table."""
 import csv, html, json, os, sys
 MINE, P7, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
+EXTRA = sys.argv[4:]   # more folders to look in (e.g. data_exchange/awards)
 GROUPS = [
  ("Players", ["mufc_players.csv", "player_source_identities.csv", "international_careers.csv", "nations.csv"]),
  ("Player statistics", ["external_player_season_stats.csv", "mufc_competition_stats.csv", "mufc_seasonal_stats.csv", "mufc_seasonal_breakdown.csv", "mufc_match_appearances.csv", "mufc_squad_membership.csv"]),
@@ -10,10 +11,11 @@ GROUPS = [
  ("Matches", ["mufc_matches.csv", "mufc_match_staff.csv", "teams.csv"]),
  ("Staff", ["mufc_staff.csv", "mufc_staff_tenures.csv", "staff_roles.csv"]),
  ("Ownership and finance", ["mufc_owners.csv", "mufc_ownership_stakes.csv", "mufc_finance_events.csv", "mufc_club_finances.csv"]),
+ ("Awards", ["mufc_award_types.csv", "mufc_individual_awards.csv", "mufc_player_of_the_match.csv", "mufc_award_coverage.csv"]),
  ("Provenance", ["sources.csv"]),
 ]
 def path(n):
-    for d in (MINE, P7):
+    for d in (MINE, P7, *EXTRA):
         if os.path.exists(os.path.join(d, n)):
             return os.path.join(d, n)
 tables = []
