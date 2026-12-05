@@ -41217,7 +41217,7 @@ M03623,P00647,1982-83,LEAGUE_CUP,starter,9,0,false,,,90,calculated,at_least
 M03624,P00647,1982-83,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
 M03625,P00647,1982-83,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
 M03626,P00647,1982-83,FIRST_DIV,starter,9,2,false,,,90,calculated,exact
-M03627,P00647,1982-83,FA_CUP,starter,9,2,false,,,90,calculated,at_least
+M03627,P00647,1982-83,FA_CUP,starter,9,1,false,,,90,calculated,at_least
 M03628,P00647,1982-83,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
 M03629,P00647,1982-83,FIRST_DIV,starter,9,1,false,,,,unknown,
 M03630,P00647,1982-83,LEAGUE_CUP,starter,9,0,false,,,120,calculated,exact
@@ -48851,7 +48851,7 @@ M05256,P00702,2011-12,PREMIER_LEAGUE,starter,11,0,false,,,90,calculated,exact
 M05257,P00702,2011-12,FA_CUP,starter,11,0,false,,,90,calculated,exact
 M05259,P00702,2011-12,PREMIER_LEAGUE,starter,11,0,false,,,90,calculated,exact
 M05260,P00702,2011-12,PREMIER_LEAGUE,starter,11,0,false,,,90,calculated,exact
-M05263,P00702,2011-12,PREMIER_LEAGUE,starter,11,2,false,,,90,calculated,exact
+M05263,P00702,2011-12,PREMIER_LEAGUE,starter,11,1,false,,,90,calculated,exact
 M05264,P00702,2011-12,PREMIER_LEAGUE,substitute,11,0,false,ON for Scholes 61',61,29,calculated,exact
 M05265,P00702,2011-12,UEFA_CUP,starter,11,0,false,,,75,calculated,exact
 M05267,P00702,2011-12,UEFA_CUP,starter,11,0,false,,,68,calculated,exact
@@ -53638,7 +53638,7 @@ M04504,P00733,1998-99,FA_CUP,substitute,20,0,false,ON for Giggs 99',99,21,calcul
 M04505,P00733,1998-99,FA_CUP,starter,20,0,false,,,120,calculated,exact
 M04506,P00733,1998-99,PREMIER_LEAGUE,starter,20,1,false,,,90,calculated,exact
 M04514,P00733,1998-99,FA_CUP,starter,20,0,false,,,90,calculated,at_least
-M04515,P00733,1998-99,EUROPEAN_CUP,substitute,20,2,false,ON for Cole 81',81,9,calculated,at_least
+M04515,P00733,1998-99,EUROPEAN_CUP,substitute,20,1,false,ON for Cole 81',81,9,calculated,at_least
 M04516,P00733,1999-00,CHARITY_SHIELD,substitute,20,0,false,ON for Cruyff 62',62,28,calculated,at_least
 M04517,P00733,1999-00,PREMIER_LEAGUE,starter,20,0,false,,,77,calculated,exact
 M04518,P00733,1999-00,PREMIER_LEAGUE,substitute,20,1,false,ON for Giggs 57',57,33,calculated,exact
@@ -54046,7 +54046,7 @@ M04511,P00737,1998-99,PREMIER_LEAGUE,starter,10,0,false,,,90,calculated,exact
 M04512,P00737,1998-99,PREMIER_LEAGUE,substitute,10,0,false,ON for P.Neville 76',76,14,calculated,exact
 M04513,P00737,1998-99,PREMIER_LEAGUE,starter,10,0,false,,,46,calculated,exact
 M04514,P00737,1998-99,FA_CUP,substitute,10,1,false,ON for Keane 9',9,81,calculated,at_least
-M04515,P00737,1998-99,EUROPEAN_CUP,substitute,10,2,false,ON for Blomqvist 67',67,23,calculated,at_least
+M04515,P00737,1998-99,EUROPEAN_CUP,substitute,10,1,false,ON for Blomqvist 67',67,23,calculated,at_least
 M04516,P00737,1999-00,CHARITY_SHIELD,substitute,10,0,false,ON for Butt 81',81,9,calculated,at_least
 M04518,P00737,1999-00,PREMIER_LEAGUE,substitute,10,0,false,ON for Yorke 46',46,44,calculated,exact
 M04519,P00737,1999-00,PREMIER_LEAGUE,substitute,10,0,false,ON for Yorke 81',81,9,calculated,exact
@@ -62578,7 +62578,7 @@ M05533,P00839,2016-17,PREMIER_LEAGUE,starter,25,0,false,,,90,calculated,exact
 M05534,P00839,2016-17,UEFA_CUP,substitute,25,0,false,ON for Blind 90'+2,90,,unknown,
 M05535,P00839,2016-17,FA_CUP,starter,25,0,false,,,90,calculated,at_least
 M05536,P00839,2016-17,UEFA_CUP,starter,25,0,false,,,90,calculated,at_least
-M05537,P00839,2016-17,PREMIER_LEAGUE,starter,25,2,false,,,90,calculated,exact
+M05537,P00839,2016-17,PREMIER_LEAGUE,starter,25,1,false,,,90,calculated,exact
 M05538,P00839,2016-17,PREMIER_LEAGUE,starter,25,0,false,,,90,calculated,exact
 M05541,P00839,2016-17,UEFA_CUP,starter,25,0,false,,,90,calculated,at_least
 M05542,P00839,2016-17,PREMIER_LEAGUE,starter,25,0,false,,,90,calculated,exact
@@ -64402,7 +64402,7 @@ M05607,P00853,2017-18,PREMIER_LEAGUE,starter,6,0,false,,,90,calculated,exact
 M05608,P00853,2017-18,PREMIER_LEAGUE,substitute,6,0,false,ON for Carrick 85',85,5,calculated,exact
 M05609,P00853,2017-18,FA_CUP,starter,6,0,false,,,90,calculated,at_least
 M05610,P00853,2018-19,PREMIER_LEAGUE,starter,6,1,false,,,84,calculated,exact
-M05611,P00853,2018-19,PREMIER_LEAGUE,starter,6,2,false,,,90,calculated,exact
+M05611,P00853,2018-19,PREMIER_LEAGUE,starter,6,1,false,,,90,calculated,exact
 M05612,P00853,2018-19,PREMIER_LEAGUE,starter,6,0,false,,,90,calculated,exact
 M05613,P00853,2018-19,PREMIER_LEAGUE,starter,6,0,false,,,,unknown,
 M05614,P00853,2018-19,PREMIER_LEAGUE,starter,6,0,false,,,90,calculated,exact
