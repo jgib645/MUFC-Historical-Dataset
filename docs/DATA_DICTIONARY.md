@@ -1163,3 +1163,121 @@ One row = one outside source's figures for one player, season and competition gr
 | `yellow_cards` | integer | Optional | Value + status + precision. | Season-page "Discipline" column, total rows only; else `not_tracked`. | |
 | `red_cards` | integer | Optional | Value + status + precision. | As above. | |
 | `needs_review` | boolean | Required | None. | `true` when the row is not matched. | |
+
+
+## Part 11 — Individual awards (datasets 33–36)
+
+**Status:** Requested by the owner 2026-12-05 ("a table with individual awards … at domestic, European and international levels", including player of the match for every match). Proposed; decisions P-11-1 to P-11-6 below await owner approval. Model: `src/schema/individual_awards.py`. Build: `tools/awards/`.
+
+Sources: MUFCInfo is primary where it has the award (Sir Matt Busby Player of the Year list from 1971-72; Ballon d'Or winners). Everything else comes from Wikipedia award lists (`/wiki/` pages only, CC BY-SA) and the Wikipedia article for each United final. Transfermarkt is not used. Credit MUFCInfo when the data is shared.
+
+### 11-1 — `mufc_award_types.csv` (dataset 33, reference)
+
+One row = one award that a United player or staff member can win. The catalogue also lists awards with no permitted source yet (`collection_status` = `not_collected`), so gaps are visible.
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `award_id` | text `AW###` | Required | None. | Unique. | AW001–AW019 club, AW020–AW069 domestic, AW070–AW099 European, AW100+ international. |
+| `award_name` | text | Required | None. | Current name. | |
+| `former_names` | text | Optional | None. | Earlier names with their seasons. | |
+| `awarding_body` | text | Required | None. | | |
+| `award_level` | enum {`club`, `domestic`, `european`, `international`} | Required | None. | | |
+| `award_category` | enum {`player_of_season`, `player_of_month`, `player_of_week`, `young_player`, `team_selection`, `top_scorer`, `top_assists`, `goalkeeper`, `goal_award`, `save_award`, `manager_award`, `match_award`, `tournament_award`, `hall_of_fame`, `lifetime_achievement`, `special`} | Required | None. | | |
+| `recipient_type` | enum {`player`, `manager`, `group`, `any`} | Required | None. | | |
+| `team_scope` | text team code | Required | None. | FK → `teams.csv` (`first_team`, `reserves`, `academy`, `women`). | |
+| `award_period` | enum {`season`, `calendar_year`, `month`, `week`, `match`, `tournament`} | Required | None. | | |
+| `first_awarded` | text `YYYY` or `YYYY-YY` / `YYYY-MM` | Optional | None. | Blank when unknown. | |
+| `last_awarded` | text | Optional | None. | Blank = still awarded. | |
+| `records_placings` | boolean | Required | None. | `true` when the source ranks runners-up. | |
+| `primary_source` | text | Optional | None. | `mufcinfo` or `wikipedia`. | |
+| `source_pages` | text | Optional | None. | `;`-separated page titles. Required unless `not_collected`. | |
+| `collection_status` | enum {`collected`, `partial`, `not_collected`} | Required | None. | `partial`/`not_collected` require `coverage_note`. | |
+| `coverage_note` | text | Optional | None. | Why coverage is incomplete. | |
+
+### 11-2 — `mufc_individual_awards.csv` (dataset 34)
+
+One row = one award won, one ranked placing, one team-of-the-year selection, or one hall-of-fame induction by a United player or staff member. Club-level awards list every winner; external awards list only rows where the source's club column names Manchester United, except career awards (hall of fame, lifetime/merit/tribute) which list United people whenever inducted, with `while_at_club` saying whether they were still at the club.
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `award_record_id` | text `AR#####` | Required | None. | Unique; reassigned on rebuild (sorted by season, award). | |
+| `award_id` | text `AW###` | Required | None. | FK → dataset 33. | |
+| `award_variant` | text | Optional | None. | Sub-award or name in use (e.g. "Best Goalkeeper", "Sharp Manchester United Player of the Year"). | |
+| `season_id` | text `YYYY-YY` | Required | None. | Season the award belongs to. | |
+| `season_id_status` | enum {`observed`, `calculated`} | Required | None. | `calculated` for calendar-year awards (season ending in that year, rule `AWARD_YEAR_TO_SEASON_ENDING_v1`) and month awards (August–December → season starting that year). | |
+| `award_year` | text `YYYY` | Optional | None. | Calendar year as printed. | |
+| `award_month` | text `YYYY-MM` | Optional | None. | Month awards only. | |
+| `award_date` | date | Optional | None. | Match awards: the match date. | |
+| `match_id` | text `M#####` | Optional | None. | FK → `mufc_matches.csv`. Set for match awards and for goal/save awards when the source dates the goal. | |
+| `team_code` | text | Required | None. | FK → `teams.csv`. | |
+| `recipient_type` | enum {`player`, `manager`, `group`} | Required | None. | `group` = a squad award (e.g. PFA Merit Award to the 1968 European Cup team). | |
+| `canonical_player_id` | text `P#####` | Optional | None. | FK → dataset 1. Blank for women's and staff awards. | Women's players are not in `mufc_players.csv` yet. |
+| `staff_id` | text `S#####` | Optional | None. | FK → `mufc_staff.csv`. Never both ids. | |
+| `recipient_name` | text | Required | None. | As printed by the source. | |
+| `recipient_link_method` | text | Optional | None. | `wiki_link`, `name`, `mufcinfo_player_page`, `mufcinfo_lineup`, `united_lineup_surname`, `not_in_players_table`, `group_award`, `unmatched`, `ambiguous`. | |
+| `while_at_club` | enum {`true`, `false`, `unknown`} | Required | None. | Players: season within first/last United season. Staff: overlaps a tenure. | |
+| `result` | enum {`winner`, `second`, `third`, `ranked`, `team_selection`, `inductee`, `special_award`} | Required | None. | `ranked` requires `placing_rank`. | |
+| `placing_rank` | integer | Optional | None. | | |
+| `position_in_award` | text | Optional | None. | Team selections: `goalkeeper`, `defender`, `midfielder`, `forward`. | |
+| `stat_value` | number | Optional | Value + `stat_value_status` ∈ {`observed`, `not_applicable`}. | Goals, clean sheets, assists or points behind the award, as printed. | |
+| `stat_unit` | text | Optional | None. | Required with a value. | |
+| `club_text` | text | Optional | None. | Club cell as printed (shows shared or mid-season moves). | |
+| `source` | text | Required | None. | `mufcinfo` or `wikipedia`. | |
+| `source_url` | text | Required | None. | | |
+| `secondary_source` | text | Optional | None. | | |
+| `secondary_source_url` | text | Optional | None. | | |
+| `data_origin` | enum (§3) | Required | None. | | |
+| `verification_status` | enum (§3) | Required | None. | `corroborated` when MUFCInfo and Wikipedia agree. | |
+| `needs_review` | boolean | Required | None. | Requires `review_reason`. Required when a first-team player row has no player id. | |
+| `review_reason` | text | Optional | None. | | |
+| `notes` | text | Optional | None. | | |
+
+### 11-3 — `mufc_player_of_the_match.csv` (dataset 35)
+
+One row = one player-of-the-match award found for a United match, including awards that went to an opponent. Coverage is partial: no permitted source lists a player of the match for every match (see 11-4 and P-11-4).
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `potm_record_id` | text `PM#####` | Required | None. | Unique. | |
+| `match_id` | text `M#####` | Required | None. | FK → `mufc_matches.csv`. | |
+| `match_date` | date | Required | None. | | |
+| `season_id` | text | Required | None. | | |
+| `competition_code` | text | Required | None. | | |
+| `award_label` | text | Required | None. | As printed ("Man of the Match", "UEFA Man of the Match", "Fans' Man of the Match", "MOTM (MUFCInfo match note)"). | |
+| `awarded_by` | text | Required | None. | `UEFA`, `fan vote` or `not stated`. | |
+| `recipient_name` | text | Optional | None. | | |
+| `recipient_club` | text | Optional | None. | | |
+| `is_mufc_player` | enum {`true`, `false`, `unknown`} | Required | None. | | |
+| `canonical_player_id` | text | Optional | None. | Only for United players in that match's line-up. | |
+| `source` | text | Required | None. | | |
+| `source_url` | text | Required | None. | | |
+| `verification_status` | enum (§3) | Required | None. | | |
+| `needs_review` | boolean | Required | None. | `true` for pre-1980 finals (may be retrospective picks) and for notes where the player was inferred. | |
+| `review_reason` | text | Optional | None. | | |
+
+### 11-4 — `mufc_award_coverage.csv` (dataset 36)
+
+One row = one award and one season in which the award existed (from `first_awarded` to `last_awarded` or 2025-26). Says whether a United person won it, nobody from United won it, or it was not collected, so "no row in dataset 34" is never mistaken for "no award".
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `award_id` | text | Required | None. | FK → dataset 33. Key with `season_id`. | |
+| `season_id` | text | Required | None. | | |
+| `coverage_status` | enum {`mufc_recipient`, `no_mufc_recipient`, `partial`, `not_collected`} | Required | None. | `mufc_recipient` ⇔ `mufc_records` ≥ 1. | |
+| `mufc_records` | integer | Required | None. | Rows in dataset 34 for this award and season. | |
+| `note` | text | Optional | None. | For player of the match: matches covered out of matches played. | |
+
+### 11-5 — Validation and cross-dataset rules
+
+1. Keys unique: `award_record_id`, `potm_record_id`, (`award_id`, `season_id`) in dataset 36.
+2. FKs: `award_id` → 33; `canonical_player_id` → 1; `staff_id` → `mufc_staff.csv`; `match_id` → `mufc_matches.csv`.
+3. Build check: per award, the count of United winners equals the source page's own "by club" total where it has one (checked 2026-12-05 for 24 awards; all equal).
+
+### Proposed decisions (Pass 11) — awaiting owner approval
+
+- **P-11-1** Scope: awards won while at United, plus career honours (halls of fame, lifetime/merit/tribute awards) for anyone who played for or managed United, flagged with `while_at_club`. Awards won at other clubs are not included.
+- **P-11-2** Calendar-year awards (Ballon d'Or to 2021, FIFA awards, halls of fame) take the season ending in that year (`calculated`).
+- **P-11-3** Ranked placings (2nd, 3rd, finalist ranks) are kept where the source ranks them.
+- **P-11-4** Player of the match for every match: no permitted source has it. Filled from Wikipedia final articles (48 of 83 finals) and MUFCInfo match notes that say "MOTM" (34 matches). Full coverage would need manutd.com or premierleague.com, which are not allowed domains.
+- **P-11-5** Women's, academy and reserve awards are included with blank `canonical_player_id` where the person is not in `mufc_players.csv`.
+- **P-11-6** FIFA World Cup and European Championship tournament awards are catalogued but not collected (their tables mix official and retrospective picks and have no club column).
