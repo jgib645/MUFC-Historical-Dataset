@@ -27,4 +27,14 @@ Environment variables for `build.py`:
 - `HOME_GROUND_FROM_MATCH_RUNS_v1`, `GROUND_NAME_FIRST_HOME_MATCH_v1`: home-ground periods and names from runs of home matches.
 - `LEAGUE_PARTICIPANTS_FROM_GAMES_v1`: league size = games played / 2 + 1.
 
+## Wikipedia cross-check (owner request 2026-12-05)
+
+| Step | Script | What it does |
+|---|---|---|
+| 5 | `fetch_wiki_seasons.sh`, `fetch_wiki_players.sh` | Fetch the Manchester United season pages and every player article they link to, from `/wiki/` only (robots.txt disallows `/w/` and `/api/`), one request a second. |
+| 6 | `parse_wiki.py WIKI_DIR OUT_JSONL` | Reads season "Squad statistics" tables, player club-career tables (Manchester United first-team rows only) and national-team tables. |
+| 7 | `build_wiki.py REPO_DIR WIKI_JSONL OUT_DIR` | Run after `build.py`. Writes `external_player_season_stats.csv` (dataset 32), `data/review/wiki_comparison.csv` (every player-season-group where Wikipedia and MUFCInfo differ), and replaces biography caps with Wikipedia national-team totals (`INTL_FROM_WIKIPEDIA_YEAR_TABLE_v1`). |
+
+Wikipedia text is CC BY-SA; figures are credited to Wikipedia in `sources.csv`.
+
 Not used: Transfermarkt (its robots.txt disallows Claude's crawlers), Wikipedia and Companies House (not reachable from the build environment).

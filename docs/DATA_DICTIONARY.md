@@ -1132,3 +1132,32 @@ One row = one player's participation in one competitive first-team match (starte
 | `substitution_detail` | text | Optional | None. | Raw source text, e.g. "ON for X 67'". | |
 | `sub_on_minute` | integer | Optional | None. | Substitutes only. | |
 | `minutes` | integer | Optional | Value + `minutes_status` + `minutes_precision` (D-05). | Calculated (rule `MINUTES_FROM_LINEUP_v1`): starters from 0, substitutes from `sub_on_minute`, to the minute substituted off or the end of the match (90, or 120 after extra time). Stoppage time is not counted. Sent-off players and substitutions without a minute → `unknown`. Cup matches where extra time is not recorded either way → precision `at_least`. | Season sums in dataset 2 use `partial` when any match's minutes are unknown. |
+
+
+## Part 10 — External player-season statistics (dataset 32)
+
+**Status:** Requested by the owner 2026-12-05 ("Create a new table (seasonal player data) if it makes sense"). Model: `src/schema/external_season_stats.py`.
+
+### 10-1 — `external_player_season_stats.csv` (new dataset 32)
+
+One row = one outside source's figures for one player, season and competition group, stored exactly as the source reports them. It is a cross-check table: datasets 2–4 are not overwritten from it. First source: Wikipedia season pages ("Squad statistics") and player pages (club career table, Manchester United first-team rows only). Key `(source, source_page_type, source_player_ref or source_player_name, season_id, raw_competition_label)`. Differences against the MUFCInfo-derived tables are listed for review in `wiki_comparison.csv`.
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `canonical_player_id` | text `P#####` | Optional | None. | Present exactly when `match_status` = `matched`. | FK → dataset 1. |
+| `match_status` | enum {`matched`, `unmatched`, `ambiguous`} | Required | None. | Matched on the linked article first, then name within the season's players. | Unmatched rows are mostly squad members with no competitive appearance. |
+| `source` | text | Required | None. | e.g. `wikipedia`. | |
+| `source_page_type` | enum {`season_page`, `player_page`} | Required | None. | | |
+| `source_url` | text (https) | Required | None. | | |
+| `source_player_ref` | text | Optional | None. | Source's own identifier (Wikipedia article title). | One of ref or name is required. |
+| `source_player_name` | text | Optional | None. | Name as printed. | |
+| `season_id` | text `YYYY-YY` | Required | None. | | |
+| `competition_group` | enum {`league`, `fa_cup`, `league_cup`, `europe`, `other`, `non_league`, `total`} | Required | None. | `non_league` = competitions outside this dataset's competitive scope (e.g. the Football Alliance). | |
+| `raw_competition_label` | text | Required | None. | Column heading as printed (e.g. "Rumbelows Cup"). | |
+| `appearances` | integer | Optional | Value + status + precision (D-05). | On season pages using the "starts(sub)" format, = starts + substitute appearances. | |
+| `starts` | integer | Optional | Value + status + precision. | Only where the source separates substitute appearances; else `not_tracked`. | |
+| `substitute_appearances` | integer | Optional | Value + status + precision. | As above. | |
+| `goals` | integer | Optional | Value + status + precision. | | |
+| `yellow_cards` | integer | Optional | Value + status + precision. | Season-page "Discipline" column, total rows only; else `not_tracked`. | |
+| `red_cards` | integer | Optional | Value + status + precision. | As above. | |
+| `needs_review` | boolean | Required | None. | `true` when the row is not matched. | |

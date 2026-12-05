@@ -11,10 +11,19 @@ Source: MUFCInfo (credit required). Build details: `tools/mufcinfo/README.md` in
 5. Maguire co-captaincy: deferred.
 6. Wikipedia and Companies House added to the network. Club identity dates now sourced: founded 5 March 1878, LYR dropped by 1892, renamed 24 April 1902, company incorporated 31 October 1907 (Companies House 00095489).
 
+## Wikipedia cross-check (2026-12-05)
+
+- New table `external_player_season_stats.csv` (22,464 rows): Wikipedia's per-season figures as printed, from 92 season pages and 742 player articles. Wikipedia has no assist tables, so assists are still missing.
+- Agreement with MUFCInfo: 10,717 of 10,963 player-season-group comparisons on season pages (97.8%) and 7,497 of 7,771 on player pages (96.5%).
+- 520 differences across 135 players are listed in `data/review/wiki_comparison.csv`. Notable: Alex and Sandy Robertson (1903-05) look swapped between the sources; some player articles label seasons a year off (e.g. William Anderson, Jimmy Ryan).
+- International careers now use Wikipedia national-team totals: 249 rows (was 66), with goals for 216.
+- Yellow cards: Wikipedia gives season totals for 872 player-seasons (in the new table only; not yet copied into the main stats).
+- 49 early seasons (mostly before 1945) have no Wikipedia squad statistics table.
+
 ## Known limits
 
 - **Transfermarkt not used**: its robots.txt bans Claude's crawlers. So there are no transfer fees, market values or minutes played.
-- **International careers**: only caps stated in MUFCInfo biographies (66 rows, low confidence). No debuts, goals or tournaments.
+- **International careers**: caps and goals from Wikipedia national-team tables (biography caps kept where Wikipedia has none). No debuts or tournaments.
 - **4 matches missing** from the match register (MUFCInfo pages returned 404: 1897-01-16, 1900-01-21, 1962-10-20, 1969-02-08). Player pages list some of these under a date one day earlier. Example effect: Bobby Charlton shows 756 apps, not 758.
 - **Minutes** are calculated from line-ups without stoppage time. 893 of 72,840 appearances have unknown minutes (sent off, or no substitution minute in the source). Cup matches where extra time is not recorded are marked `at_least`.
 - **Assists** stay `not_tracked`: MUFCInfo records them only in occasional match notes, and Transfermarkt (the usual source) bans Claude's crawlers.

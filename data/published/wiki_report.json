@@ -1,0 +1,118 @@
+{
+ "name_vs_title_conflict": [
+  "2011-12 Ritchie De Laet: name->P00848 title->P00837",
+  "2012-13 Will Keane: name->P00854 title->P00855",
+  "2014-15 Will Keane: name->P00854 title->P00855",
+  "2015-16 Joel Castro Pereira: name->P00875 title->P00901",
+  "2016-17 Andreas Pereira: name->P00901 title->P00875",
+  "2017-18 Andreas Pereira: name->P00901 title->P00875",
+  "2018-19 Joel Castro Pereira: name->P00875 title->P00901",
+  "2019-20 Joel Castro Pereira: name->P00875 title->P00901",
+  "2020-21 James Garner: name->P00917 title->P00915",
+  "2021-22 James Garner: name->P00917 title->P00915"
+ ],
+ "unknown_wiki_label": [
+  "State league",
+  "State league",
+  "State League",
+  "State League",
+  "State League",
+  "State League",
+  "State League",
+  "State League",
+  "State League",
+  "State League",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State League",
+  "State League"
+ ],
+ "duplicate_wiki_rows": [
+  "('player_page', 'Mike_Duxbury', '1989-90', 'League')",
+  "('player_page', 'Mike_Duxbury', '1989-90', 'FA Cup')",
+  "('player_page', 'Mike_Duxbury', '1989-90', 'League Cup')",
+  "('player_page', 'Mike_Duxbury', '1989-90', 'Europe')",
+  "('player_page', 'Mike_Duxbury', '1989-90', 'Other')",
+  "('player_page', 'Mike_Duxbury', '1989-90', 'Total')"
+ ],
+ "red_cards_wiki_vs_mufcinfo": [
+  "P00822 2010-11: wikipedia 0 mufcinfo 1"
+ ],
+ "comparison_summary": [
+  {
+   "season_page agree": 10717,
+   "player_page agree": 7497,
+   "player_page differ": 274,
+   "season_page differ": 246
+  }
+ ],
+ "mufcinfo_players_not_found_in_wiki_season_table": [
+  "1934-35 P00418 Thomas (1934-1935) Jones",
+  "1934-35 P00335 Thomas (1924-1937) Jones",
+  "1948-49 P00456 Jimmy Hanlon",
+  "1956-57 P00527 David Gaskell",
+  "1957-58 P00531 Ernest Jones",
+  "2014-15 P00842 Javier Hernández",
+  "2014-15 P00817 Luis Nani",
+  "2024-25 P00965 Ethan Wheatley",
+  "2024-25 P00939 Jadon Sancho",
+  "2024-25 P00953 Facundo Pellistri"
+ ],
+ "match_status_counts": [
+  {
+   "matched": 11937,
+   "unmatched": 473,
+   "ambiguous": 6
+  }
+ ],
+ "national_team_unmapped": [
+  "P00224 Great Britain",
+  "P00702 Wales XI"
+ ],
+ "caps_biography_vs_wikipedia": [
+  "P00779 SCO: biography 80 wikipedia 79 (Wikipedia used)"
+ ]
+}

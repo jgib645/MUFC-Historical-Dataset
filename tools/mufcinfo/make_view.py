@@ -3,7 +3,7 @@ import csv, html, json, os, sys
 MINE, P7, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
 GROUPS = [
  ("Players", ["mufc_players.csv", "player_source_identities.csv", "international_careers.csv", "nations.csv"]),
- ("Player statistics", ["mufc_competition_stats.csv", "mufc_seasonal_stats.csv", "mufc_seasonal_breakdown.csv", "mufc_match_appearances.csv", "mufc_squad_membership.csv"]),
+ ("Player statistics", ["external_player_season_stats.csv", "mufc_competition_stats.csv", "mufc_seasonal_stats.csv", "mufc_seasonal_breakdown.csv", "mufc_match_appearances.csv", "mufc_squad_membership.csv"]),
  ("Honours and captaincy", ["mufc_honors.csv", "mufc_finals.csv", "mufc_seasonal_captaincy.csv", "mufc_historical_notes.csv"]),
  ("Competitions and seasons", ["competitions.csv", "mufc_competition_progress.csv", "mufc_seasons.csv"]),
  ("Club history", ["mufc_club_identities.csv", "mufc_club_events.csv", "mufc_club_event_players.csv", "grounds.csv", "ground_names.csv", "mufc_home_grounds.csv"]),
