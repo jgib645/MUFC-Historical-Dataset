@@ -505,3 +505,126 @@ with open(os.path.join(OUT, "sources.csv"), "a", newline="", encoding="utf-8") a
         w.writerow({k: r.get(k, "") or "" for k in srcs[0].keys()})
 json.dump(REPORT, open(os.path.join(OUT, "_wiki_report.json"), "w"), indent=1, ensure_ascii=False)
 print("death:", REPORT["death_counts"], len(REPORT["death_date_mufcinfo_vs_wikipedia"]), len(REPORT["death_conflict_living_on_wikipedia"]))
+
+
+# ---------------------------------------------------------------------------
+# Captaincy gaps (owner request 2026-12-05): Wikipedia "List of Manchester United F.C. captains"
+# ---------------------------------------------------------------------------
+from src.schema.captaincy import SeasonalCaptaincy  # noqa: E402
+
+CAP_FILE = os.environ.get("MUFC_WIKI_CAPTAINS", "/tmp/claude-0/raw/wiki/captains.html")
+CAP_URL = "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._captains"
+CURRENT = max(r["season_id"] for r in read("mufc_seasons.csv"))
+caps = read("mufc_seasonal_captaincy.csv")
+cfields = list(SeasonalCaptaincy.model_fields)
+have_captain = collections.defaultdict(set)
+for r in caps:
+    if r["seasonal_captain"] == "Yes":
+        have_captain[r["season_id"]].add(r["canonical_player_id"])
+csoup = BeautifulSoup(open(CAP_FILE, encoding="utf-8").read(), "lxml")
+tables = csoup.select("table.wikitable")
+
+
+def seasons_of(span):
+    m = re.fullmatch(r"(\d{4})\s*[–-]\s*(\d{4}|present)?", span)
+    if not m:
+        return []
+    a = int(m.group(1))
+    b = int(CURRENT[:4]) + 1 if m.group(2) in (None, "present") else int(m.group(2))
+    return [f"{y}-{str(y + 1)[2:]}" for y in range(a, b)]
+
+
+def who(cell, sid):
+    for a in cell.find_all("a", href=True):
+        t = a["href"].split("/wiki/")[-1]
+        if t in TITLE:
+            return TITLE[t]
+    name = re.sub(r"\s*\[.*?\]", "", cell.get_text(" ", strip=True)).strip()
+    hits = [p for p in in_season.get(sid, ()) if " ".join(norm(players[p]["display_name"])) == " ".join(norm(name))
+            or (norm(name) and norm(name)[-1] in KEYS[p][1] and KEYS[p][2] == norm(name)[0][:1])]
+    if len(hits) == 1:
+        return hits[0]
+    toks = norm(name)
+    hits = [p for p in in_season.get(sid, ()) if toks and toks[-1] in KEYS[p][1]]   # nicknames: Lal, Bill, Bob, Sam
+    if len(hits) == 1:
+        REPORT["captains_matched_by_surname"].append(f"{sid} {name} -> {hits[0]} {players[hits[0]]['display_name']}")
+        return hits[0]
+    return None
+
+
+added = collections.Counter()
+for ti, t in enumerate(tables[:2]):
+    for tr in t.find_all("tr")[1:]:
+        cells = tr.find_all(["td", "th"])
+        if len(cells) < 2:
+            continue
+        span = cells[0].get_text(" ", strip=True)
+        sids = seasons_of(span)
+        if not sids:
+            if re.fullmatch(r"\d{4}", span):
+                REPORT["captains_wiki_single_year_skipped"].append(f"{span} {cells[1].get_text(' ', strip=True)}")
+            continue
+        role_cell = cells[1]
+        if "Unknown" in role_cell.get_text() or "No competitive" in role_cell.get_text() or "vacant" in role_cell.get_text():
+            continue
+        for sid in sids:
+            if sid not in in_season and sid != CURRENT:
+                continue
+            pid = who(role_cell, sid)
+            if pid is None:
+                REPORT["captains_wiki_unmatched"].append(f"{sid} {role_cell.get_text(' ', strip=True)}")
+                continue
+            role = "seasonal_captain" if ti == 0 else "seasonal_vice_captain"
+            ex = next((r for r in caps if r["canonical_player_id"] == pid and r["season_id"] == sid), None)
+            if role == "seasonal_captain" and have_captain[sid]:
+                if pid not in have_captain[sid]:
+                    REPORT["captains_wiki_vs_mufcinfo"].append(f"{sid}: MUFCInfo {sorted(have_captain[sid])}, Wikipedia {pid} {players[pid]['display_name']}")
+                continue
+            if ex is not None:
+                if ex[role] != "Yes":
+                    ex[role] = "Yes"
+                    ex["captaincy_notes"] = ((ex["captaincy_notes"] or "") + f" {role.replace('seasonal_', '').replace('_', '-')} per Wikipedia list of captains ({span}).").strip()
+                    added[role] += 1
+                    DEATH_SRC.append(("mufc_seasonal_captaincy", f"{pid}|{sid}", CAP_URL, pid, "wikipedia"))
+                continue
+            row = {f: "" for f in cfields}
+            row.update({"canonical_player_id": pid, "season_id": sid, "seasonal_captain": "Unknown", "seasonal_co_captain": "Unknown",
+                        "seasonal_vice_captain": "Unknown", "matches_as_acting_captain_status": "not_tracked",
+                        "captaincy_notes": f"Not on MUFCInfo's captains page; from the Wikipedia list of captains (tenure {span})."})
+            row[role] = "Yes"
+            clean = {k: (None if v == "" else v) for k, v in row.items()}
+            try:
+                SeasonalCaptaincy(**clean)
+            except Exception as exc:  # noqa: BLE001
+                REPORT["validation_errors"].append(f"captaincy {pid} {sid}: {exc}"[:300])
+                continue
+            caps.append(row)
+            if role == "seasonal_captain":
+                have_captain[sid].add(pid)
+            added[role] += 1
+            DEATH_SRC.append(("mufc_seasonal_captaincy", f"{pid}|{sid}", CAP_URL, pid, "wikipedia"))
+seasons_all = [r["season_id"] for r in read("mufc_seasons.csv")]
+REPORT["captaincy_added_from_wikipedia"].append(dict(added))
+REPORT["seasons_still_without_captain"] = [s for s in seasons_all if not have_captain[s]]
+caps.sort(key=lambda r: (r["season_id"], r["canonical_player_id"]))
+with open(os.path.join(OUT, "mufc_seasonal_captaincy.csv"), "w", newline="", encoding="utf-8") as f:
+    w = csv.DictWriter(f, fieldnames=cfields)
+    w.writeheader()
+    for r in caps:
+        w.writerow({k: ("" if r.get(k) is None else r[k]) for k in cfields})
+srcs = read("sources.csv")
+n = len(srcs)
+start = len([x for x in DEATH_SRC]) - sum(added.values())
+with open(os.path.join(OUT, "sources.csv"), "a", newline="", encoding="utf-8") as f:
+    w = csv.DictWriter(f, fieldnames=list(srcs[0].keys()))
+    for ds, key, url, pid, source in DEATH_SRC[start:]:
+        n += 1
+        r = {"observation_id": f"O{n:06d}", "canonical_player_id": pid, "target_dataset": ds, "target_row_key": key, "source": source,
+             "source_url": url, "retrieved_at": RETRIEVED, "data_origin": "normalized", "verification_status": "single_source",
+             "confidence": "medium", "conflict_status": "none"}
+        SourceObservation(**r)
+        w.writerow({k: r.get(k, "") or "" for k in srcs[0].keys()})
+json.dump(REPORT, open(os.path.join(OUT, "_wiki_report.json"), "w"), indent=1, ensure_ascii=False)
+print("captaincy:", dict(added), "still missing:", REPORT["seasons_still_without_captain"])
+print("conflicts:", REPORT["captains_wiki_vs_mufcinfo"])
+print("unmatched:", REPORT["captains_wiki_unmatched"], REPORT["captains_wiki_single_year_skipped"])

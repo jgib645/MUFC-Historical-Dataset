@@ -97,9 +97,9 @@
   "1957-58 P00531 Ernest Jones",
   "2014-15 P00842 Javier Hernández",
   "2014-15 P00817 Luis Nani",
-  "2024-25 P00965 Ethan Wheatley",
   "2024-25 P00953 Facundo Pellistri",
-  "2024-25 P00939 Jadon Sancho"
+  "2024-25 P00939 Jadon Sancho",
+  "2024-25 P00965 Ethan Wheatley"
  ],
  "match_status_counts": [
   {
@@ -158,5 +158,50 @@
    "date not_applicable": 390,
    "place not_applicable": 390
   }
+ ],
+ "captains_wiki_unmatched": [
+  "1886-87 Sam Black"
+ ],
+ "captains_matched_by_surname": [
+  "1891-92 Bob McFarlane -> P00036 Robert McFarlane",
+  "1919-20 Lal Hilditch -> P00274 Clarence Hilditch",
+  "1920-21 Lal Hilditch -> P00274 Clarence Hilditch",
+  "1921-22 Lal Hilditch -> P00274 Clarence Hilditch",
+  "1934-35 Bill McKay -> P00416 William McKay",
+  "1937-38 George Roughton -> P00439 William Roughton",
+  "1938-39 George Roughton -> P00439 William Roughton",
+  "1958-59 Bill Foulkes -> P00509 William Foulkes"
+ ],
+ "captains_wiki_vs_mufcinfo": [
+  "1896-97: MUFCInfo ['P00087'], Wikipedia P00091 Ceaser Jenkyns",
+  "1912-13: MUFCInfo ['P00181', 'P00215'], Wikipedia P00187 Charlie Roberts",
+  "1913-14: MUFCInfo ['P00266'], Wikipedia P00215 George Stacey",
+  "1914-15: MUFCInfo ['P00268'], Wikipedia P00266 George Hunter",
+  "1929-30: MUFCInfo ['P00351'], Wikipedia P00362 Charles Spencer",
+  "1930-31: MUFCInfo ['P00351'], Wikipedia P00277 Jack Silcock",
+  "1937-38: MUFCInfo ['P00427'], Wikipedia P00439 William Roughton",
+  "1938-39: MUFCInfo ['P00427'], Wikipedia P00439 William Roughton",
+  "1953-54: MUFCInfo ['P00450'], Wikipedia P00460 Allenby Chilton",
+  "1964-65: MUFCInfo ['P00559'], Wikipedia P00553 Noel Cantwell",
+  "1965-66: MUFCInfo ['P00559'], Wikipedia P00553 Noel Cantwell",
+  "1966-67: MUFCInfo ['P00559'], Wikipedia P00553 Noel Cantwell",
+  "1967-68: MUFCInfo ['P00526'], Wikipedia P00559 Denis Law",
+  "1973-74: MUFCInfo ['P00580'], Wikipedia P00597 George Graham",
+  "2010-11: MUFCInfo ['P00710'], Wikipedia P00807 Nemanja Vidic",
+  "2019-20: MUFCInfo ['P00918'], Wikipedia P00850 Ashley Young"
+ ],
+ "captains_wiki_single_year_skipped": [
+  "1932 Louis Page",
+  "1953 Stan Pearson"
+ ],
+ "captaincy_added_from_wikipedia": [
+  {
+   "seasonal_captain": 12,
+   "seasonal_vice_captain": 16
+  }
+ ],
+ "seasons_still_without_captain": [
+  "1886-87",
+  "1939-40"
  ]
 }

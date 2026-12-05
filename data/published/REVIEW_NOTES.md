@@ -27,6 +27,12 @@ Source: MUFCInfo (credit required). Build details: `tools/mufcinfo/README.md` in
 - 390 players are marked `not_applicable` (alive: Wikipedia shows their current age). 148 stay `unknown`.
 - MUFCInfo lists Reg Hunter and Wilfred Tranter as having died, but their Wikipedia pages still show them as living; MUFCInfo's dates are used.
 
+## Captaincy gaps (added 2026-12-05)
+
+- 12 captain-seasons missing from MUFCInfo's captains page were filled from the Wikipedia "List of Manchester United F.C. captains": 1890-91 Jack Powell, 1891-92 Bob McFarlane, 1894-96 James McNaught, 1903-04 John Willie Sutcliffe, 1919-22 Lal Hilditch, 1932-34 Jack Silcock, 1934-35 Bill McKay, 1945-46 Johnny Carey. 16 vice-captain seasons (2010 onwards) were also added.
+- Still no captain: 1886-87 (Wikipedia names Sam Black, who has no MUFCInfo player page) and 1939-40 (abandoned season).
+- 16 seasons where MUFCInfo and Wikipedia name different captains are listed in `data/review/captaincy_conflicts.csv`. MUFCInfo is kept. Most look like the two sources splitting a handover across different seasons.
+
 ## Known limits
 
 - **Transfermarkt not used**: its robots.txt bans Claude's crawlers. So there are no transfer fees, market values or minutes played.
