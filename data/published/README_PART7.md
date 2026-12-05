@@ -7,7 +7,7 @@ Match and manager data is from **MUFCInfo.com** (© Mark Graham), used with the 
 | File | Rows | What one row is | Main source |
 |---|---|---|---|
 | `mufc_matches.csv` | 6,090 | One first-team match, 30 Oct 1886 to 2 Dec 2026 (M00001 to M06063 from the original crawl; M06064 onward appended: 7 MUFCInfo matches missed by the sitemap, plus expunged 1939-40 league games and minor cups from mufc1878.com) | MUFCInfo match pages; mufc1878.com |
-| `mufc_match_staff.csv` | 8,533 | One person in a first-team role for one match | MUFCInfo (manager in charge, documented); tenures (coaching staff, derived) |
+| `mufc_match_staff.csv` | 8534 | One person in a first-team role for one match | MUFCInfo (manager in charge, documented); tenures (coaching staff, derived) |
 | `mufc_staff.csv` | 85 | One person who held a role | Built from the tenures and MUFCInfo |
 | `mufc_staff_tenures.csv` | 110 | One spell in one role for one team | MUFCInfo managers page, Wikipedia, club and press pages |
 | `staff_roles.csv`, `teams.csv` | 13, 8 | Reference lists | Project-defined |
@@ -29,4 +29,5 @@ Conventions follow Part 1 of the data dictionary. Unknown values are left blank 
 - **Pre-1950s owners and chairmen:** a few rows rest on summaries of Wikipedia text and are flagged `needs_review`.
 - **`competition_code`:** these values are provisional until `competitions.csv` is populated.
 
-- **Staff and executives updated to 5 Dec 2026** from current press (Irish Times, manutd.com, Al Jazeera, Inside World Football, readmanutd, SI, Yardbarker): Carrick's January 2026 staff and their November exit, Pochettino's staff from 18 Nov 2026, Wilcox's exit on 1 Dec 2026 and Sam Erith's. Analysts (for example Alec Scott) are out of scope. Whether Connor King, Charlie Owen and Michael Clegg stayed under Pochettino is not reported.
+- **Staff and executives updated to 5 Dec 2026** from current press (Irish Times, manutd.com, Al Jazeera, Inside World Football, readmanutd, SI, Yardbarker): Carrick's January 2026 staff and their November exit, Pochettino's staff from 18 Nov 2026, Wilcox's exit on 1 Dec 2026 and Sam Erith's. Analysts (for example Alec Scott) are out of scope. The owner confirmed that Connor King stayed on, and that Charlie Owen and Michael Clegg are still listed, though their roles under Pochettino have not been detailed. Sam Wilson (fitness coach, reported to have started mid-November 2026) and Edward Leng are added from press reports.
+- **Not added (unconfirmed):** Silvia Tuyà, a strength and conditioning specialist who was with the USMNT, is widely reported (Manchester Evening News, O Jogo, FourFourTwo, 15 to 23 Nov 2026) as joining Pochettino's staff as the men's first team's first female coach. As of 23 Nov 2026 the club had not confirmed her appointment and no start date was reported. Add her once it is confirmed.
