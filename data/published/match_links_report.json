@@ -1,11 +1,11 @@
 {
- "matches": 6234,
+ "matches": 6637,
  "matches_per_period": {
   "OP01": 142,
   "OP02": 347,
-  "OP03": 916,
+  "OP03": 1060,
   "OP04": 185,
-  "OP05": 586,
+  "OP05": 845,
   "OP06": 596,
   "OP07": 865,
   "OP08": 598,
@@ -15,21 +15,30 @@
   "OP12": 136
  },
  "ownership_period_status": {
-  "derived": 6210,
+  "derived": 6613,
   "boundary_uncertain": 23,
   "derived_partial_date": 1
+ },
+ "match_category": {
+  "official": 6203,
+  "expunged": 3,
+  "wartime": 405,
+  "preseason": 4,
+  "friendly": 18,
+  "abandoned": 1,
+  "void": 3
  },
  "captain_observed": {
   "mufcinfo": 22,
   "wikipedia": 82
  },
  "derived_captain_basis": {
-  "no_season_captain_recorded": 42,
+  "no_season_captain_recorded": 403,
   "season_captain_started": 4026,
   "season_captain_did_not_play": 1713,
   "multiple_season_captains": 235,
   "season_captain_came_off_bench": 99,
-  "no_line_up": 119
+  "no_line_up": 161
  },
  "captain_problems": [
   [

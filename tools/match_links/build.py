@@ -98,6 +98,24 @@ def period_for(date, periods):
             return p['ownership_period_id'], status
     return '', 'unknown'
 
+# ---------------------------------------------------------------- match category
+# Owner ruling 2026-12-05: expunged, void and wartime matches are kept "to honour the effort of those players", but
+# they are not official. counts_as_competitive is false for every category except `official`, so official totals do
+# not change; filter on match_category to include any of them on purpose.
+WAR_WINDOWS = [('1915-09-01', '1919-08-30'), ('1939-09-03', '1946-08-31')]
+CATEGORIES = ('official', 'expunged', 'void', 'abandoned', 'wartime', 'friendly', 'preseason')
+
+def match_category(m):
+    if m['match_status'] in ('expunged', 'void', 'abandoned'):
+        return m['match_status']
+    if m['competition_code'] == 'FRIENDLY':
+        return 'friendly'
+    if any(a <= m['match_date'] < b for a, b in WAR_WINDOWS) and m['competition_code'] != 'FA_CUP':
+        return 'wartime'   # the 1945-46 FA Cup was a full official competition
+    if m['counts_as_competitive'] == 'false':
+        return 'preseason'  # Watney Cup (owner ruling: pre-season matches are not official)
+    return 'official'
+
 # ---------------------------------------------------------------- helpers
 def read(path):
     with open(path, encoding='utf-8') as f:
@@ -251,22 +269,28 @@ def main(pub, ptd, finals_dir, jsonl):
     periods = build_periods(pub)
     path = os.path.join(pub, 'mufc_matches.csv')
     matches = read(path)
-    added = ('ownership_period_id', 'ownership_period_status', 'opponent_id')
+    added = ('ownership_period_id', 'ownership_period_status', 'opponent_id', 'match_category')
     hdr = [h for h in matches[0].keys() if h not in added]
     i = hdr.index('season_id') + 1
     hdr = hdr[:i] + ['ownership_period_id', 'ownership_period_status'] + hdr[i:]
+    i = hdr.index('counts_as_competitive') + 1
+    hdr = hdr[:i] + ['match_category'] + hdr[i:]
     i = hdr.index('opponent_name')
     hdr = hdr[:i] + ['opponent_id'] + hdr[i:]
     opp = build_opponents(pub, matches)
     for m in matches:
         m['ownership_period_id'], m['ownership_period_status'] = period_for(m['match_date'], periods)
         m['opponent_id'] = opp[m['opponent_name']]
+        m['match_category'] = match_category(m)
+        if m['match_category'] != 'official':
+            m['counts_as_competitive'] = 'false'
     write(path, matches, hdr)
     caps, problems = build_captains(pub, ptd, finals_dir, jsonl, matches)
     rep = {
         'matches': len(matches),
         'matches_per_period': collections.Counter(m['ownership_period_id'] for m in matches),
         'ownership_period_status': collections.Counter(m['ownership_period_status'] for m in matches),
+        'match_category': collections.Counter(m['match_category'] for m in matches),
         'captain_observed': collections.Counter(c['captain_source'] for c in caps if c['captain_status'] == 'observed'),
         'derived_captain_basis': collections.Counter(c['derived_captain_basis'] for c in caps),
         'captain_problems': problems,
@@ -283,7 +307,9 @@ def main(pub, ptd, finals_dir, jsonl):
 LINEAGE = {  # name in mufc_matches.opponent_name -> lineage (canonical current) name
     'Ardwick': 'Manchester City', 'Small Heath': 'Birmingham City', 'The Wednesday': 'Sheffield Wednesday',
     'Stoke': 'Stoke City', 'Burslem Port Vale': 'Port Vale', 'Walsall Town Swifts': 'Walsall',
-    'Southport Central': 'Southport', 'Croatia Zagreb': 'Dinamo Zagreb', 'FCSB': 'FCSB (Steaua Bucharest)',
+    'Southport Central': 'Southport', 'Southport Vulcan': 'Southport', 'Chester': 'Chester City',
+    'Bradford': 'Bradford Park Avenue',  # wartime pages link "Bradford" to Bradford Park Avenue A.F.C.
+    'Croatia Zagreb': 'Dinamo Zagreb', 'FCSB': 'FCSB (Steaua Bucharest)',
 }
 LINEAGE_NOTE = {
     'Wimbledon': 'Original Wimbledon FC; relocated in 2003 and became Milton Keynes Dons in 2004. Kept as a separate opponent because the lineage is disputed (AFC Wimbledon claims the heritage).',
@@ -329,7 +355,13 @@ COUNTRY = {
 def build_opponents(pub, matches):
     names = sorted({m['opponent_name'] for m in matches})
     lineages = sorted({LINEAGE.get(n, n) for n in names})
-    lid = {n: f'OPP{i:04d}' for i, n in enumerate(lineages, 1)}
+    # Stable ids: keep the id already published for a lineage; new lineages get the next free number.
+    path = os.path.join(pub, 'mufc_opponents.csv')
+    lid = {r['lineage_name']: r['opponent_id'] for r in read(path)} if os.path.exists(path) else {}
+    nxt = max([int(v[3:]) for v in lid.values()] + [0]) + 1
+    for n in lineages:
+        if n not in lid:
+            lid[n] = f'OPP{nxt:04d}'; nxt += 1
     first, last, count = {}, {}, collections.Counter()
     for m in matches:
         n = m['opponent_name']; count[n] += 1

@@ -53,3 +53,17 @@ def test_observed_captain_played():
     for c in load('mufc_match_captains.csv'):
         if c['captain_player_id']:
             assert c['captain_player_id'] in apps[c['match_id']]
+
+def test_match_category_controls_official_flag():
+    for m in load('mufc_matches.csv'):
+        assert m['match_category'] in ('official', 'expunged', 'void', 'abandoned', 'wartime', 'friendly', 'preseason')
+        assert (m['counts_as_competitive'] == 'true') == (m['match_category'] == 'official'), m['match_id']
+        if m['competition_code'].startswith(('WARTIME_', 'WAR_')):
+            assert m['match_category'] == 'wartime'
+
+@pytest.mark.skipif(not (D / 'mufc_wartime_scorers.csv').exists(), reason='wartime matches not built')
+def test_wartime_scorers_reference_wartime_matches():
+    cat = {m['match_id']: m['match_category'] for m in load('mufc_matches.csv')}
+    for r in load('mufc_wartime_scorers.csv'):
+        assert cat[r['match_id']] == 'wartime'
+        assert (r['canonical_player_id'] != '') == r['canonical_player_id_status'].startswith('matched')

@@ -30,9 +30,13 @@ def test_references():
         assert r['owner_id'] in owners
 
 def test_one_person_in_charge_per_match():
-    c = collections.Counter(r['match_id'] for r in load('mufc_match_staff.csv') if r['in_charge_of_team'] == 'true')
+    rows = [r for r in load('mufc_match_staff.csv') if r['in_charge_of_team'] == 'true']
+    c = collections.Counter(r['match_id'] for r in rows)
+    named = {r['match_id'] for r in load('mufc_matches.csv') if r['mufcinfo_manager']}
     # Matches with no documented manager (the 1880s, before the club named a secretary) have no in-charge row.
-    assert set(c) == {r['match_id'] for r in load('mufc_matches.csv') if r['mufcinfo_manager']}
+    # Wartime matches (not on MUFCInfo) take the manager from the tenure in force, marked derived_from_tenure.
+    assert named <= set(c)
+    assert all(r['link_basis'] == 'derived_from_tenure' for r in rows if r['match_id'] not in named)
     assert all(v == 1 for v in c.values())
 
 def test_unknown_is_not_zero():
