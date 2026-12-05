@@ -12,9 +12,9 @@ Match and manager data is from **MUFCInfo.com** (© Mark Graham), used with the 
 | `mufc_staff_tenures.csv` | 104 | One spell in one role for one team | MUFCInfo managers page, Wikipedia, club and press pages |
 | `staff_roles.csv`, `teams.csv` | 13, 8 | Reference lists | Project-defined |
 | `mufc_owners.csv` | 18 | One owning person, family, company or public float | Wikipedia, City AM, ThePrint/Reuters |
-| `mufc_ownership_stakes.csv` | 28 | One owner's holding over a period with a stable percentage | Wikipedia (Glazer ownership of Manchester United) |
-| `mufc_finance_events.csv` | 23 | One investment, share purchase, debt or dividend event | Wikipedia; club results releases |
-| `mufc_club_finances.csv` | 14 | One financial year (FY2013 to FY2026) | Manchester United plc results releases and SEC filings |
+| `mufc_ownership_stakes.csv` | 29 | One owner's holding over a period with a stable percentage | Wikipedia (Glazer ownership of Manchester United) |
+| `mufc_finance_events.csv` | 24 | One investment, share purchase, debt or dividend event | Wikipedia; club results releases |
+| `mufc_club_finances.csv` | 27 | One financial year for one reporting entity (FY2006 to FY2026) | Manchester United plc results releases and SEC filings; Companies House group accounts for Red Football Ltd and Red Football Joint Venture Ltd (FY2006 to FY2012, OCR of scanned filings) |
 
 Conventions follow Part 1 of the data dictionary. Unknown values are left blank with a `_status` column and are never stored as zero. Money is in whole British pounds, nominal, with no inflation adjustment. A figure derived from the source (for example a sum of current and non-current borrowings) is marked `calculated`. Every row carries its source URL.
 
@@ -24,7 +24,7 @@ Conventions follow Part 1 of the data dictionary. Unknown values are left blank 
 - **`decided_by`:** this is blank (status `unknown`) for cup matches unless the MUFCInfo notes mention extra time or a shootout.
 - **Coaching staff:** coverage is thin before the Ferguson era, and many current staff have no start date, so they get no match links. Of 104 tenures, 19 are flagged `needs_review`.
 - **Manager links:** 90 matches name a manager outside that manager's recorded tenure. These are mostly 1886 to 1892 (Albut) and the 1900 to 1903 year-only dates (West). They are flagged and not corrected.
-- **Finances:** FY2005 to FY2012 annual figures were not found in a reachable source. The 2005 to 2010 holding-company debt appears only as events.
+- **Finances:** FY2006 to FY2012 come from the Glazer holding companies' group accounts. Two entities are shown: Red Football Ltd, which holds the club-level debt, and Red Football Joint Venture Ltd, which also holds the PIK loans. There is no FY2013 gross debt, and FY2005 has no accounts because the takeover came mid-year. Figures were read by OCR from scanned filings and checked against each filing's stated net debt.
 - **Ownership percentages:** these are not available before 1964 or for the Glazer family between 2012 and 2024.
 - **Pre-1950s owners and chairmen:** a few rows rest on summaries of Wikipedia text and are flagged `needs_review`.
 - **`competition_code`:** these values are provisional until `competitions.csv` is populated.

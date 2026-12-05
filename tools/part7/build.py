@@ -225,9 +225,10 @@ def main(jsonl, out):
           'party_name', 'amount_gbp', 'amount_gbp_status', 'amount_gbp_precision', 'reported_amount', 'reported_currency',
           'debt_borrower_entity', 'event_note', 'needs_review', 'source_url', 'retrieved_at'], erows)
     frows = []
-    for f in rows(C.FIN, 11):
-        (fy, pe, ssn, gross, gst, cash, net, nst, fc, src, note) = f
-        frows.append([fy, 'Manchester United plc (consolidated)', pe, ssn, gross, gst or 'unknown', cash,
+    fin = [['Manchester United plc (consolidated)'] + f for f in rows(C.FIN, 11)] + rows(C.FIN_CH, 12)
+    for f in fin:
+        (ent, fy, pe, ssn, gross, gst, cash, net, nst, fc, src, note) = f
+        frows.append([fy, ent, pe, ssn, gross, gst or 'unknown', cash,
                       'observed' if cash else 'unknown', net, nst or 'unknown', fc, 'observed' if fc else 'unknown',
                       '', 'unknown', 'GBP', note, 'true' if not gross else 'false', srcs(src), RETRIEVED])
     write(f'{out}/mufc_club_finances.csv', ['fiscal_year_id', 'reporting_entity', 'period_end_date', 'season_id', 'gross_debt',

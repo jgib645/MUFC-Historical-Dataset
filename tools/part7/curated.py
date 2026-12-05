@@ -89,7 +89,7 @@ Ruud van Nistelrooy|caretaker_manager|first_team|Interim manager|interim|2024-10
 Ruben Amorim|manager|first_team|Head coach|permanent|2024-11-11||2026-01-05||dismissed|MI|
 Darren Fletcher|caretaker_manager|first_team|Interim head coach|interim|2026-01-05||2026-01-13||moved_role|MI|
 Michael Carrick|manager|first_team|Head coach|interim|2026-01-13||2026-11-12||dismissed|MI;NST|Reuters (12 Nov 2026) confirms dismissal; Wikipedia (as of 10 Sep 2026): interim until 22 May 2026, then permanent; MUFCInfo: sacked 12 Nov 2026
-Mauricio Pochettino|manager|first_team|Manager|permanent|2026-11-13||||current|MI|MUFCInfo only; not yet confirmed by a second source
+Mauricio Pochettino|manager|first_team|Head coach|permanent|2026-11-13||||current|MI;CLUB|Wikipedia infobox (Dec 2026) lists him as head coach
 Jimmy Murphy|manager|reserves|Reserves manager|permanent|1946|year|1964|year|unknown|RESOLD|Wikipedia also calls him first-team assistant manager
 Wilf McGuinness|manager|reserves|Reserves manager|permanent|1964|year|1969|year|moved_role|RESOLD|
 John Aston Sr.|manager|reserves|Reserves manager|permanent|1969|year|1970|year|unknown|RESOLD|
@@ -168,7 +168,7 @@ Lancashire and Yorkshire Railway|company|||GLZ|Newton Heath LYR was the works te
 Newton Heath (limited company shareholders)|other_institution|||PRINT|Club became a limited company in 1892
 John Henry Davies|individual|||CLUB|Rescued the club in 1902 with three other local businessmen; principal benefactor until his death in Oct 1927
 James W. Gibson|individual|||CLUB|Invested in and took control of the club in Dec 1931; died 1951
-Violet Gibson|individual|||GLZ|Inherited the Gibson holding in 1951 (one source names her Lillian)
+Lillian Gibson|individual|||CLUB;GLZ|Widow of James Gibson; inherited the holding in 1951 and died Jan 1971 (the Glazer-ownership article names her Violet)
 Alan Gibson|individual|||GLZ|Son of James Gibson; sold shares to Martin Edwards
 Louis Edwards|individual|||GLZ|
 Martin Edwards|individual|||GLZ|
@@ -188,8 +188,9 @@ STAKES='''
 Lancashire and Yorkshire Railway|Newton Heath LYR (works club)|1878|year|1892|year|||controlling|GLZ|Works team; no share capital
 John Henry Davies|Manchester United Football Club Ltd|1902|year|1927-10|month|||controlling|CLUB|Shares held with three other businessmen; percentages not in sources
 James W. Gibson|Manchester United Football Club Ltd|1931-12|month|1951|year|||controlling|CLUB|
-Violet Gibson|Manchester United Football Club Ltd|1951|year||||| significant_minority|GLZ|Ownership passed to widow, control to Harold Hardman; end not in sources
-Louis Edwards|Manchester United Football Club Ltd|1964|year|1980|year|54|exact|controlling|CLUB;PRINT|54% (Jan 1964) from a summary of the Wikipedia article; needs review. One source says 1965
+Lillian Gibson|Manchester United Football Club Ltd|1951|year|1971-01|month|||significant_minority|CLUB;GLZ|Ownership passed to widow, chairmanship to Harold Hardman
+Alan Gibson|Manchester United Football Club Ltd|1971-01|month|||||minority|CLUB|Inherited his mother's shares; sold part to Martin Edwards in 1978
+Louis Edwards|Manchester United Football Club Ltd|1964-01|month|1980|year|54|exact|controlling|CLUB;PRINT|Accumulated 54% for about £40,000 and took control Jan 1964 (Wikipedia)
 Martin Edwards|Manchester United Football Club Ltd|1980|year|||||controlling|GLZ|Majority shareholder from 1980; percentage and end not in sources
 London Stock Exchange public shareholders|Manchester United plc|1991|year|2005-06-22|day|||public_float|GLZ|Delisted 22 Jun 2005
 Cubic Expression|Manchester United plc|2001|year|2005-05-12|day|28.7|exact|significant_minority|GLZ;PRINT|Percentage is at sale
@@ -218,6 +219,7 @@ Glazer family|Manchester United plc (NYSE)|2024-12-31|day|||71.06|exact|controll
 EVENTS='''
 1902|year|equity_investment|John Henry Davies|2000|exact|||Manchester United Football Club Ltd|CLUB|Four businessmen each willing to invest £500 (total of four); club debts were £2,670
 1931-12|month|equity_investment|James W. Gibson|2000|exact|||Manchester United Football Club Ltd|CLUB|
+1964-01|month|share_purchase|Louis Edwards|40000|exact|||Manchester United Football Club Ltd|CLUB|About £40,000 to accumulate a 54% holding
 1991|year|share_issue_to_public|London Stock Exchange public shareholders|6700000|exact|||Manchester United plc|CLUB|Figure from a summary of the Wikipedia article; needs review
 2003-03-02|day|share_purchase|Red Football|9000000|exact|||Red Football|GLZ|About £9 million for 2.9%
 2005-05-12|day|share_purchase|Red Football|||||Red Football|GLZ|Bought Cubic Expression's 28.7%; price not stated
@@ -258,3 +260,34 @@ FY2025|2025-06-30|2024-25|637000000|calculated|86100000|550900000|calculated|212
 FY2026|2026-06-30|2025-26|689000000|calculated|67200000|621800000|calculated|69600000|FY26|Gross = 577.6m + 111.4m
 '''
 SRC.update({'BR':'https://bleacherreport.com/articles/1697966-the-importance-of-manchester-united-coaches-from-murphy-to-phelan','RFFH':'https://redflagflyinghigh.com/2011/02/blogs/sir-alex%E2%80%99s-fergusons-assistants-where-are-they-now/','KNOX':'https://en.wikipedia.org/wiki/Archie_Knox','PHELAN':'https://en.wikipedia.org/wiki/Mike_Phelan','MCC':'https://wikiwand.com/en/Steve_McClaren','MEUL':'https://www.manutd.com/en/news/detail/utd-unscripted-rene-meulensteen-on-coaching-under-sir-alex-ferguson','NST':'https://www.nst.com.my/amp/sports/football/2026/11/1576346/list-manchester-united-managers-ferguson-retired','PRINT':PRINT,'CITYAM':CITYAM,'F17':F17,'FY15':FY15,'FY16':FY16,'FY18':FY18,'FY19':FY19,'FY20':FY20,'FY21':FY21,'FY22':FY22,'FY24':FY24,'FY25':FY25,'FY26':FY26})
+
+# Holding-company group accounts filed at Companies House (OCR of scanned filings; figures in £'000 x 1000).
+CH = 'https://find-and-update.company-information.service.gov.uk/company/'
+SRC.update({
+ 'RF06': CH + '05370076/filing-history/MTc5NjczNTQwYWRpcXprY3g/document?format=pdf&download=0',
+ 'RF08': CH + '05370076/filing-history/MjAyOTkwNzE2MmFkaXF6a2N4/document?format=pdf&download=0',
+ 'RF09': CH + '05370076/filing-history/MzAwNzE2OTQyOWFkaXF6a2N4/document?format=pdf&download=0',
+ 'RF11': CH + '05370076/filing-history/MzA0OTQwNDg5MWFkaXF6a2N4/document?format=pdf&download=0',
+ 'RF12': CH + '05370076/filing-history/MzA3NDk2NDYyOGFkaXF6a2N4/document?format=pdf&download=0',
+ 'JV07': CH + '05321166/filing-history/MjAwNDMyNTA5NmFkaXF6a2N4/document?format=pdf&download=0',
+ 'JV08': CH + '05321166/filing-history/MjAyOTkwNzE3MWFkaXF6a2N4/document?format=pdf&download=0',
+ 'JV09': CH + '05321166/filing-history/MzAwNzE2OTUxM2FkaXF6a2N4/document?format=pdf&download=0',
+ 'JV06': CH + '05321166/filing-history/MTc5NjY5NTY2YWRpcXprY3g/document?format=pdf&download=0',
+ 'JV11': CH + '05321166/filing-history/MzA0OTQxNjQyM2FkaXF6a2N4/document?format=pdf&download=0',
+})
+# entity|fy|period_end|season|gross|gross_status|cash|net|net_status|fin_costs|source|note
+FIN_CH = '''
+Red Football Limited (group; Companies House 05370076)|FY2006|2006-06-30|2005-06|271000000|calculated|6029000|264971000|observed|40259000|RF06|14-month period from incorporation; first year after the takeover. Gross = 9,190k + 261,810k. UK GAAP
+Red Football Limited (group; Companies House 05370076)|FY2007|2007-06-30|2006-07|514545000|calculated|62129000|452416000|observed|42977000|RF08|From FY2008 comparatives (FY2007 filing OCR unreadable). UK GAAP
+Red Football Limited (group; Companies House 05370076)|FY2008|2008-06-30|2007-08|523695000|calculated|49745000|473950000|observed|45496000|RF08;RF09|UK GAAP
+Red Football Limited (group; Companies House 05370076)|FY2009|2009-06-30|2008-09|514492000|calculated|150530000|363962000|observed|41889000|RF09;RF11|UK GAAP
+Red Football Limited (group; Companies House 05370076)|FY2010|2010-06-30|2009-10|540741000|calculated|163833000|376908000|observed|78100000|RF11|IFRS restated in FY2011 accounts (UK GAAP FY2010 accounts gave net debt £357.8m); finance costs include bond refinancing costs. FY2012 accounts restate 1 July 2010 net debt as £609.5m (conflict)
+Red Football Limited (group; Companies House 05370076)|FY2011|2011-06-30|2010-11|458903000|calculated|150645000|308258000|observed|34700000|RF11;RF12|IFRS
+Red Football Limited (group; Companies House 05370076)|FY2012|2012-06-30|2011-12|436875000|calculated|70603000|366272000|observed|49500000|RF12|IFRS; year ends before the Aug 2012 NYSE IPO
+Red Football Joint Venture Limited (group incl. PIK loans; Companies House 05321166)|FY2006|2006-06-30|2005-06|603895000|calculated|6029000|597866000|observed|112987000|JV06;JV07|Includes PIK loans and redeemable preferred securities. Gross = 9,190k + 594,705k
+Red Football Joint Venture Limited (group incl. PIK loans; Companies House 05321166)|FY2007|2007-06-30|2006-07|666731000|calculated|62129000|604602000|observed|81181000|JV07;JV08|Includes PIK loans. UK GAAP
+Red Football Joint Venture Limited (group incl. PIK loans; Companies House 05321166)|FY2008|2008-06-30|2007-08|699174000|calculated|49745000|649429000|observed|68839000|JV08;JV09|Includes PIK loans. UK GAAP
+Red Football Joint Venture Limited (group incl. PIK loans; Companies House 05321166)|FY2009|2009-06-30|2008-09|716586000|calculated|150530000|566056000|observed|68504000|JV09;JV11|Includes PIK loans. UK GAAP
+Red Football Joint Venture Limited (group incl. PIK loans; Companies House 05321166)|FY2010|2010-06-30|2009-10|773335000|calculated|163833000|609502000|observed|108600000|JV11|Includes PIK loans; IFRS restated (UK GAAP FY2010 accounts gave £590.4m)
+Red Football Joint Venture Limited (group incl. PIK loans; Companies House 05321166)|FY2011|2011-06-30|2010-11|458903000|calculated|150645000|308258000|observed|51300000|JV11|PIK loans repaid Nov 2010. IFRS
+'''
