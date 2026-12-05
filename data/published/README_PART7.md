@@ -6,8 +6,8 @@ Match and manager data is from **MUFCInfo.com** (© Mark Graham), used with the 
 
 | File | Rows | What one row is | Main source |
 |---|---|---|---|
-| `mufc_matches.csv` | 6,090 | One first-team match, 30 Oct 1886 to 2 Dec 2026 (M00001 to M06063 from the original crawl; M06064 onward appended: 7 MUFCInfo matches missed by the sitemap, plus expunged 1939-40 league games and minor cups from mufc1878.com) | MUFCInfo match pages; mufc1878.com |
-| `mufc_match_staff.csv` | 8,534 | One person in a first-team role for one match | MUFCInfo (manager in charge, documented); tenures (coaching staff, derived) |
+| `mufc_matches.csv` | 6,234 | One first-team match, 20 Nov 1880 to 2 Dec 2026 (M00001 to M06063 from the original crawl; M06064 to M06090 appended: 7 MUFCInfo matches missed by the sitemap, plus expunged 1939-40 league games and minor cups from mufc1878.com; M06091 to M06234: early Newton Heath matches from Wikipedia, see `README_EARLY_MATCHES.md`) | MUFCInfo match pages; mufc1878.com; Wikipedia |
+| `mufc_match_staff.csv` | 8,623 | One person in a first-team role for one match | MUFCInfo (manager in charge, documented); tenures (coaching staff, derived) |
 | `mufc_staff.csv` | 87 | One person who held a role | Built from the tenures and MUFCInfo |
 | `mufc_staff_tenures.csv` | 112 | One spell in one role for one team | MUFCInfo managers page, Wikipedia, club and press pages |
 | `staff_roles.csv`, `teams.csv` | 13, 8 | Reference lists | Project-defined |
@@ -20,7 +20,7 @@ Conventions follow Part 1 of the data dictionary. Unknown values are left blank 
 
 ## Known gaps
 
-- **Missing matches:** the four sitemap dates that returned 404 are now filled from MUFCInfo under their correct dates (M06064 onward). Football Alliance (1889 to 1892) and most wartime matches are still not included. Match IDs are stable: new matches are appended, not renumbered.
+- **Missing matches:** the four sitemap dates that returned 404 are now filled from MUFCInfo under their correct dates (M06064 onward). Football Alliance, Combination and local cup matches from 1880 to 1902 are now included (M06091 onward); most wartime matches are still not included. Match IDs are stable: new matches are appended, not renumbered.
 - **`decided_by`:** this is blank (status `unknown`) for cup matches unless the MUFCInfo notes mention extra time or a shootout.
 - **Coaching staff:** coverage is thin before the Ferguson era, and many current staff have no start date, so they get no match links. Of 112 tenures, 15 are flagged `needs_review`.
 - **Manager links:** 91 matches name a manager outside that manager's recorded tenure. These are mostly 1886 to 1892 (Albut) and the 1900 to 1903 year-only dates (West). They are flagged and not corrected.
