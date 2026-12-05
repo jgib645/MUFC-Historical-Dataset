@@ -22,7 +22,7 @@ Conventions follow Part 1 of the data dictionary. Unknown values are left blank 
 
 - **Missing matches:** the four sitemap dates that returned 404 are now filled from MUFCInfo under their correct dates (M06064 onward). Football Alliance (1889 to 1892) and most wartime matches are still not included. Match IDs are stable: new matches are appended, not renumbered.
 - **`decided_by`:** this is blank (status `unknown`) for cup matches unless the MUFCInfo notes mention extra time or a shootout.
-- **Coaching staff:** coverage is thin before the Ferguson era, and many current staff have no start date, so they get no match links. Of 112 tenures, 20 are flagged `needs_review`.
+- **Coaching staff:** coverage is thin before the Ferguson era, and many current staff have no start date, so they get no match links. Of 112 tenures, 15 are flagged `needs_review`.
 - **Manager links:** 91 matches name a manager outside that manager's recorded tenure. These are mostly 1886 to 1892 (Albut) and the 1900 to 1903 year-only dates (West). They are flagged and not corrected.
 - **Finances:** FY2006 to FY2012 come from the Glazer holding companies' group accounts. Two entities are shown: Red Football Ltd, which holds the club-level debt, and Red Football Joint Venture Ltd, which also holds the PIK loans. There is no FY2013 gross debt, and FY2005 has no accounts because the takeover came mid-year. Figures were read by OCR from scanned filings and checked against each filing's stated net debt.
 - **Ownership percentages:** these are not available before 1964 or for the Glazer family between 2012 and 2024.
