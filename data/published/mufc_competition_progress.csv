@@ -218,10 +218,8 @@ season_id,competition_code,competition_format,progress_outcome,progress_outcome_
 1969-70,LEAGUE_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 3-4),,not_applicable,,not_applicable,,false
 1970-71,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
 1970-71,LEAGUE_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 2-3),,not_applicable,,not_applicable,,false
-1970-71,WATNEY_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
 1971-72,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
 1971-72,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round - 2nd Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
-1971-72,WATNEY_CUP,knockout,eliminated,calculated,earlier_round,calculated,Round 1,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
 1972-73,ANGLO_ITALIAN_CUP,group_and_knockout,eliminated,calculated,group_stage,calculated,Group stage,,not_applicable,,not_applicable,,true
 1972-73,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
 1972-73,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false

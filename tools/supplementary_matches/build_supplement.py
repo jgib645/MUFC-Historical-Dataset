@@ -24,7 +24,7 @@ M1878 = 'https://www.mufc1878.com'
 COMP = {
     'League Division One': ('FIRST_DIV', 'true', 'expunged', 'First_Division'),   # only 1939-40 rows reach here
     'Lancashire Cup': ('LANCASHIRE_CUP', 'false', 'played', None),
-    'Watney Cup': ('WATNEY_CUP', 'true', 'played', 'Watney_Cup'),
+    'Watney Cup': ('WATNEY_CUP', 'false', 'played', 'Watney_Cup'),   # pre-season: not an official match (owner 2026-12-05)
     'Anglo-Italian Cup': ('ANGLO_ITALIAN_CUP', 'true', 'played', 'Anglo-Italian_Cup'),
     'Screen Sports Super Cup': ('FOOTBALL_LEAGUE_SUPER_CUP', 'true', 'played', 'Football_League_Super_Cup'),
     'Football League Centenary Tournament': ('CENTENARY_TROPHY', 'true', 'played', 'Football_League_Centenary_Trophy'),
@@ -127,6 +127,8 @@ def m1878_row(r, wiki_dir):
         review.append('not found on the Wikipedia season page')
     if code == 'FIRST_DIV':
         notes.append('1939-40 Football League season abandoned after three matches when war broke out; results expunged.')
+    if code == 'WATNEY_CUP':
+        notes.append('Pre-season tournament; does not count toward official matches (owner ruling 2026-12-05).')
     if code == 'LANCASHIRE_CUP':
         notes.append('Wartime regional competition; wartime matches are outside the official first-team record.')
         review.append('wartime match from a single source; season set by date')
