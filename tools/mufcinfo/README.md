@@ -37,4 +37,4 @@ Environment variables for `build.py`:
 
 Wikipedia text is CC BY-SA; figures are credited to Wikipedia in `sources.csv`.
 
-Not used: Transfermarkt (its robots.txt disallows Claude's crawlers), Wikipedia and Companies House (not reachable from the build environment).
+Not used: Transfermarkt (its robots.txt disallows Claude's crawlers).
