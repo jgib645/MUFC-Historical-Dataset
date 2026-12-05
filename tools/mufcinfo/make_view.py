@@ -24,7 +24,10 @@ for g, names in GROUPS:
             continue
         with open(p, encoding="utf-8") as f:
             r = list(csv.reader(f))
-        tables.append({"g": g, "n": n, "cols": r[0], "rows": r[1:11], "total": len(r) - 1})
+        rows = r[1:11]
+        if n == "mufc_matches.csv":   # also show the matches added on 2026-12-05 (M06064 onward)
+            rows = r[1:4] + [x for x in r[1:] if x[0] >= "M06064"]
+        tables.append({"g": g, "n": n, "cols": r[0], "rows": rows, "total": len(r) - 1})
 missing = [n for g, ns in GROUPS for n in ns if not path(n)]
 json.dump({"tables": tables, "missing": missing}, open(OUT, "w"), ensure_ascii=False)
 print(len(tables), "tables; missing:", missing)
