@@ -40,6 +40,8 @@ def test_field_names_match_dictionary_order():
         "full_name", "full_name_status",
         "date_of_birth", "date_of_birth_status", "date_of_birth_approximate",
         "place_of_birth", "place_of_birth_status",
+        "date_of_death", "date_of_death_status", "date_of_death_approximate",
+        "place_of_death", "place_of_death_status",
         "nationality", "nationality_status",
         "position_group", "position_group_status",
         "primary_position", "primary_position_status",
@@ -275,6 +277,7 @@ def test_academy_graduate_tri_state():
 @pytest.mark.parametrize("field", [
     "academy_needs_review",
     "date_of_birth_approximate",
+    "date_of_death_approximate",
     "mufc_debut_date_approximate",
     "mufc_last_appearance_date_approximate",
     "academy_start_date_approximate",
@@ -496,3 +499,21 @@ def test_mismatch_flag_inconclusive_returns_false():
     assert _position_row("centre_half", "forward").position_group_mismatch() is False
     player = MufcPlayer(**_base(position_group="forward", position_group_status="observed"))
     assert player.position_group_mismatch() is False
+
+
+def test_death_fields_valid_and_ordered():
+    p = MufcPlayer(**_base(date_of_birth="1900-01-01", date_of_birth_status="observed",
+                           date_of_death="1975-05-25", date_of_death_status="observed", date_of_death_approximate=False,
+                           place_of_death="Fixture Town", place_of_death_status="observed"))
+    assert p.date_of_death == "1975-05-25"
+    with pytest.raises(ValidationError, match="date_of_death"):
+        MufcPlayer(**_base(date_of_birth="1900", date_of_birth_status="observed",
+                           date_of_death="1899", date_of_death_status="observed"))
+
+
+def test_living_player_death_not_applicable():
+    p = MufcPlayer(**_base(date_of_death=None, date_of_death_status="not_applicable",
+                           place_of_death=None, place_of_death_status="not_applicable"))
+    assert p.date_of_death is None
+    with pytest.raises(ValidationError):
+        MufcPlayer(**_base(date_of_death="1999", date_of_death_status="not_applicable"))

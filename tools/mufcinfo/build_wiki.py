@@ -80,6 +80,7 @@ recs = [json.loads(line) for line in open(WIKI, encoding="utf-8")]
 season_recs = [r for r in recs if r["source"] == "season_page"]
 
 TITLE = {}
+DEATH_SRC = []
 
 
 def match(rec):
@@ -367,3 +368,140 @@ json.dump(REPORT, open(os.path.join(OUT, "_wiki_report.json"), "w"), indent=1, e
 print("external rows", len(rows), "comparison differences", len(cmp_rows), "intl rows", len(old))
 print({k: (len(v) if isinstance(v, list) else v) for k, v in REPORT.items()})
 print(REPORT["comparison_summary"], REPORT["match_status_counts"])
+
+
+# ---------------------------------------------------------------------------
+# Date and place of death (owner request 2026-12-05): MUFCInfo "Passed Away" + Wikipedia infobox
+# ---------------------------------------------------------------------------
+from bs4 import BeautifulSoup  # noqa: E402
+from src.schema.players import MufcPlayer  # noqa: E402
+
+PLAYERS_JSONL = os.environ.get("MUFC_PLAYERS_JSONL", "/tmp/claude-0/work/players.jsonl")
+WIKI_PLAYERS = os.environ.get("MUFC_WIKI_PLAYERS", "/tmp/claude-0/raw/wiki/players")
+pid_by_slug = {v: k for k, v in slug.items()}
+passed = {}
+for line in open(PLAYERS_JSONL, encoding="utf-8"):
+    p = json.loads(line)
+    v = ((p.get("info") or {}).get("Passed Away") or "").strip()
+    if v and p["slug"] in pid_by_slug:
+        passed[pid_by_slug[p["slug"]]] = v
+
+
+def mufc_death(v):
+    """Return (date or None, place or None, deceased flag)."""
+    m = re.match(r"(\d{2})/(\d{2})/(\d{4})", v)
+    if m:
+        return f"{m.group(3)}-{m.group(2)}-{m.group(1)}", None, True
+    m = re.match(r"(\d{2})/(\d{4})$", v)
+    if m:
+        return f"{m.group(2)}-{m.group(1)}", None, True
+    m = re.match(r"(\d{4})$", v)
+    if m:
+        return v, None, True
+    m = re.match(r"In (.+)$", v)
+    if m:
+        return None, m.group(1).strip(), True
+    return None, None, True   # 'PA' = passed away, date not given
+
+
+def wiki_death(title):
+    f = os.path.join(WIKI_PLAYERS, title + ".html")
+    if not os.path.exists(f):
+        return None
+    ib = BeautifulSoup(open(f, encoding="utf-8").read(), "lxml").select_one("table.infobox")
+    if ib is None:
+        return None
+    out = {"living": False, "date": None, "place": None, "has_death": False}
+    for tr in ib.find_all("tr"):
+        th, td = tr.find("th"), tr.find("td")
+        if not th or not td:
+            continue
+        label = th.get_text(" ", strip=True)
+        text = re.sub(r"\s+", " ", td.get_text(" ", strip=True))
+        if label == "Date of birth" and re.search(r"\(age \d+\)", text):
+            out["living"] = True
+        elif label == "Date of death":
+            out["has_death"] = True
+            m = re.search(r"\((\d{4}-\d{2}-\d{2})\)", text)
+            if m:
+                out["date"] = re.sub(r"(-00)+$", "", m.group(1))   # 1926-11-00 means November 1926
+            else:
+                m = re.search(r"\b(1[89]\d{2}|20\d{2})\b", text)
+                out["date"] = m.group(1) if m else None
+        elif label == "Place of death":
+            out["place"] = re.sub(r"\s+,", ",", re.sub(r"\[\s*\d+\s*\]", "", text)).strip() or None
+    return out
+
+
+TITLE_BY_PID = {}
+for t, p in TITLE.items():
+    TITLE_BY_PID.setdefault(p, t)
+prow = read("mufc_players.csv")
+pfields = list(MufcPlayer.model_fields)
+counts = collections.Counter()
+for r in prow:
+    pid = r["canonical_player_id"]
+    md = mufc_death(passed[pid]) if pid in passed else None
+    wd = wiki_death(TITLE_BY_PID[pid]) if pid in TITLE_BY_PID else None
+    date = place = None
+    dstat = pstat = "unknown"
+    approx = None
+    if md and md[0]:
+        date, dstat = md[0], "observed"
+        if wd and wd["date"] and not (wd["date"].startswith(md[0]) or md[0].startswith(wd["date"])):
+            dstat = "disputed"
+            REPORT["death_date_mufcinfo_vs_wikipedia"].append(f"{pid} {r['display_name']}: MUFCInfo {md[0]}, Wikipedia {wd['date']}")
+        elif wd and wd["date"] and len(wd["date"]) > len(md[0]):
+            date = wd["date"]   # Wikipedia gives the fuller date that agrees with MUFCInfo
+    elif wd and wd["date"]:
+        date, dstat = wd["date"], "observed"
+    if md and md[1]:
+        place, pstat = md[1], "observed"
+    if wd and wd["place"]:
+        place, pstat = wd["place"], "observed"
+    if date is not None:
+        approx = False
+    deceased = bool(md) or bool(wd and wd["has_death"])
+    if not deceased and wd and wd["living"]:
+        dstat = pstat = "not_applicable"
+    if md and not wd and pid not in passed:
+        pass
+    if wd and wd["living"] and md:
+        REPORT["death_conflict_living_on_wikipedia"].append(f"{pid} {r['display_name']}: MUFCInfo '{passed[pid]}', Wikipedia shows age")
+    r["date_of_death"], r["date_of_death_status"], r["date_of_death_approximate"] = date, dstat, approx
+    r["place_of_death"], r["place_of_death_status"] = place, pstat
+    counts[("date", dstat)] += 1
+    counts[("place", pstat)] += 1
+    clean = {k: (None if r.get(k) in ("", None) else r[k]) for k in pfields}
+    try:
+        MufcPlayer(**clean)
+    except Exception as exc:  # noqa: BLE001
+        REPORT["validation_errors"].append(f"player {pid} death: {exc}"[:300])
+        r["date_of_death"] = r["place_of_death"] = r["date_of_death_approximate"] = None
+        r["date_of_death_status"] = r["place_of_death_status"] = "unknown"
+        continue
+    if date or place:
+        if md:
+            src_rows_death = ("mufc_players", f"{pid}|date_of_death", f"https://www.mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/{slug[pid]}.html")
+            DEATH_SRC.append(src_rows_death + (pid, "mufcinfo"))
+        if wd and (wd["date"] or wd["place"]):
+            DEATH_SRC.append(("mufc_players", f"{pid}|place_of_death", f"https://en.wikipedia.org/wiki/{TITLE_BY_PID[pid]}", pid, "wikipedia"))
+REPORT["death_counts"].append({f"{a} {b}": n for (a, b), n in counts.items()})
+with open(os.path.join(OUT, "mufc_players.csv"), "w", newline="", encoding="utf-8") as f:
+    w = csv.DictWriter(f, fieldnames=pfields)
+    w.writeheader()
+    for r in prow:
+        w.writerow({k: ("" if r.get(k) is None else (str(r[k]).lower() if isinstance(r[k], bool) else r[k])) for k in pfields})
+srcs = read("sources.csv")
+n = len(srcs)
+with open(os.path.join(OUT, "sources.csv"), "a", newline="", encoding="utf-8") as f:
+    w = csv.DictWriter(f, fieldnames=list(srcs[0].keys()))
+    for ds, key, url, pid, source in DEATH_SRC:
+        n += 1
+        r = {"observation_id": f"O{n:06d}", "canonical_player_id": pid, "target_dataset": ds, "target_row_key": key, "source": source,
+             "source_url": url, "retrieved_at": RETRIEVED, "data_origin": "normalized", "verification_status": "single_source",
+             "confidence": "medium", "conflict_status": "none"}
+        SourceObservation(**r)
+        w.writerow({k: r.get(k, "") or "" for k in srcs[0].keys()})
+json.dump(REPORT, open(os.path.join(OUT, "_wiki_report.json"), "w"), indent=1, ensure_ascii=False)
+print("death:", REPORT["death_counts"], len(REPORT["death_date_mufcinfo_vs_wikipedia"]), len(REPORT["death_conflict_living_on_wikipedia"]))

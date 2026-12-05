@@ -20,6 +20,13 @@ Source: MUFCInfo (credit required). Build details: `tools/mufcinfo/README.md` in
 - Yellow cards: Wikipedia gives season totals for 872 player-seasons (in the new table only; not yet copied into the main stats).
 - 49 early seasons (mostly before 1945) have no Wikipedia squad statistics table.
 
+## Date and place of death (added 2026-12-05)
+
+- `mufc_players.csv` now has `date_of_death` (+ status, approximate) and `place_of_death` (+ status). Dates come from MUFCInfo's "Passed Away" field, filled out to the full day from Wikipedia where the two agree; places come from the Wikipedia infobox.
+- 450 players have a death date (27 of them `disputed`, where MUFCInfo and Wikipedia differ; MUFCInfo's date is kept and both are listed in `data/review/death_date_conflicts.csv`). 126 have a place of death.
+- 390 players are marked `not_applicable` (alive: Wikipedia shows their current age). 148 stay `unknown`.
+- MUFCInfo lists Reg Hunter and Wilfred Tranter as having died, but their Wikipedia pages still show them as living; MUFCInfo's dates are used.
+
 ## Known limits
 
 - **Transfermarkt not used**: its robots.txt bans Claude's crawlers. So there are no transfer fees, market values or minutes played.
