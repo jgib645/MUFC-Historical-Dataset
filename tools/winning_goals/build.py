@@ -66,6 +66,81 @@ def parse_scorers(text):
     return goals, problems
 
 
+OWN_GOAL = 'own goal'
+
+# Kicking order where MUFCInfo's list cannot settle whose kick ended the shootout.
+# Wikipedia is a secondary source; it only fills this field, never the taker.
+CLINCHER_WIKIPEDIA = {
+    'M04176': ('opponent_failed_kick', 'https://en.wikipedia.org/wiki/1993_FA_Charity_Shield'),
+    'M04753': ('opponent_failed_kick', 'https://en.wikipedia.org/wiki/2003_FA_Community_Shield'),
+    'M04985': ('mufc_kick', 'https://en.wikipedia.org/wiki/2007_FA_Community_Shield'),
+    'M05041': ('opponent_failed_kick', 'https://en.wikipedia.org/wiki/2008_UEFA_Champions_League_final'),
+    'M05886': ('mufc_kick', 'https://en.wikipedia.org/wiki/2022%E2%80%9323_Manchester_United_F.C._season'),
+}
+
+
+def parse_shootout(text):
+    """Penalty takers from MUFCInfo notes, e.g. 'MUFC: Paul Ince (+), Denis Irwin (X Saved), ...'.
+
+    Returns {'mufc': [(name, scored)], 'opp': [...]}, each list in kicking order. A list with
+    no label before the first labelled opponent list is United's (as on the 1993 page).
+    """
+    i = text.lower().find('shootout')
+    if i < 0:
+        return {}
+    seg = text[i + len('shootout'):]
+    out, side, unlabelled = {'mufc': [], 'opp': []}, None, []
+    pat = (r"[\s\-,.]*(?:(MUFC)\s*[:\-]|([A-Z][A-Za-z .'&]+?)\s*:)?[\s\-]*"
+           r"([^,():]+?)\s*\((\+|X[^)]*)\)")
+    for m in re.finditer(pat, seg):
+        if m.group(1):
+            side = 'mufc'
+        elif m.group(2):
+            side = 'opp'
+        kick = (m.group(3).strip(' -.'), m.group(4) == '+')
+        if side:
+            out[side].append(kick)
+        else:
+            unlabelled.append(kick)
+    if unlabelled and not out['mufc']:
+        out['mufc'] = unlabelled
+    return out
+
+
+def _ends_exactly(first, second):
+    """True if a shootout with these kicks, `first` side kicking first, ends on the last kick."""
+    seq = []
+    for i in range(max(len(first), len(second))):
+        if i < len(first):
+            seq.append((0, first[i][1]))
+        if i < len(second):
+            seq.append((1, second[i][1]))
+    goals, taken = [0, 0], [0, 0]
+    for n, (side, ok) in enumerate(seq):
+        goals[side] += ok
+        taken[side] += 1
+        if taken[0] <= 5 and taken[1] <= 5 and max(taken) <= 5:
+            decided = any(goals[x] > goals[1 - x] + (5 - taken[1 - x]) for x in (0, 1))
+        else:
+            decided = taken[0] == taken[1] and goals[0] != goals[1]
+        if decided:
+            return n == len(seq) - 1
+    return False
+
+
+def shootout_clincher(kicks):
+    """Whose kick ended the shootout, found by trying both kicking orders."""
+    u, o = kicks.get('mufc', []), kicks.get('opp', [])
+    if not u or not o:
+        return 'unknown'
+    ends = set()
+    if _ends_exactly(u, o):   # United first: last kick is United's only if they took more
+        ends.add('mufc_kick' if len(u) > len(o) else 'opponent_failed_kick')
+    if _ends_exactly(o, u):
+        ends.add('opponent_failed_kick' if len(o) > len(u) else 'mufc_kick')
+    return ends.pop() if len(ends) == 1 else 'unknown'
+
+
 def rank_candidates(goals, k):
     """Goals that could be the k-th (0-based) goal in time order."""
     known = [g for g in goals if g['minute'] is not None]
@@ -123,32 +198,53 @@ def main(matches_csv, jsonls, ident_csv, apps_csv, out_dir):
                    decided_by=mt['decided_by'], winning_goal_number='',
                    winning_goal_status='', canonical_player_id='', scorer_name='',
                    scorer_type='', winning_goal_minute='', winning_goal_added_time='',
-                   winning_goal_minute_status='', is_penalty='', scored_in_extra_time='',
-                   is_last_minute_winner='', candidate_scorers='', review_reason='',
+                   winning_goal_minute_status='', is_penalty='', winning_goal_type='',
+                   is_last_minute_winner='', shootout_score='', shootout_clinched_by='',
+                   candidate_scorers='', review_reason='',
                    mufc_scorers=mt['mufc_scorers'], source_url=mt['source_url'],
                    data_origin='calculated')
+        rec = recs.get(mt['source_url'])
+        lineup = rec['lineup'] if rec else []
         if mt['result'] == 'draw':
-            row['winning_goal_status'] = 'not_applicable_shootout'
-            row['review_reason'] = (f"drawn {mt['mufc_goals']}-{mt['opponent_goals']}, "
-                                    f"won {mt['shootout_mufc']}-{mt['shootout_opponent']} on penalties")
-            rows.append(row); report[row['winning_goal_status']] += 1
+            row['winning_goal_type'] = 'penalty_shootout'
+            row['shootout_score'] = f"{mt['shootout_mufc']}-{mt['shootout_opponent']}"
+            note = (f"shootout winner: drawn {mt['mufc_goals']}-{mt['opponent_goals']}, "
+                    f"won {row['shootout_score']} on penalties")
+            kicks = parse_shootout(rec['misc_info'] if rec else '')
+            scored = [n for n, ok in kicks.get('mufc', []) if ok]
+            if scored:
+                row['scorer_name'], row['scorer_type'] = scored[-1], 'player'
+                row['winning_goal_status'] = 'determined'
+                row['shootout_clinched_by'] = shootout_clincher(kicks)
+                if row['shootout_clinched_by'] == 'unknown' and mt['match_id'] in CLINCHER_WIKIPEDIA:
+                    row['shootout_clinched_by'], url = CLINCHER_WIKIPEDIA[mt['match_id']]
+                    note += f'; kicking order from Wikipedia ({url})'
+                pid = resolve(scored[-1], lineup, ident, {}, players)
+                row['canonical_player_id'] = pid
+                if not pid:
+                    note += f'; could not link "{scored[-1]}" to a player id'
+            else:
+                row['winning_goal_status'] = 'unknown'
+                note += '; no penalty takers listed'
+            row['review_reason'] = note
+            rows.append(row); report['shootout_' + row['winning_goal_status']] += 1
             continue
         mg, og = int(mt['mufc_goals']), int(mt['opponent_goals'])
         k = og  # 0-based index of goal number og+1
         row['winning_goal_number'] = k + 1
         goals, problems = parse_scorers(mt['mufc_scorers'])
-        rec = recs.get(mt['source_url'])
-        lineup = rec['lineup'] if rec else []
         reasons = list(problems)
         if len(goals) != mg:
             reasons.append(f'scorer list has {len(goals)} goals, score says {mg}')
         cands = rank_candidates(goals, k) if len(goals) == mg else []
         keys = {scorer_key(g) for g in cands}
         if len(goals) != mg or not cands:
+            row['winning_goal_type'] = 'unknown'
             status = 'unknown'
         elif len(keys) > 1:
             status = 'ambiguous_order'
-            names = sorted({('own goal: ' if g['og'] else '') + g['name'] for g in cands})
+            row['winning_goal_type'] = 'unknown'
+            names = sorted({OWN_GOAL if g['og'] else g['name'] for g in cands})
             row['candidate_scorers'] = '; '.join(names)
             unk = sum(1 for g in goals if g['minute'] is None)
             reasons.append(f'{unk} United goal(s) without a minute' if unk else 'two goals in the same minute')
@@ -157,7 +253,7 @@ def main(matches_csv, jsonls, ident_csv, apps_csv, out_dir):
             exact = len(cands) == 1 or all(g['minute'] is not None and
                                            (g['minute'], g['added']) == (g0['minute'], g0['added']) for g in cands)
             status = 'determined' if exact and g0['minute'] is not None else 'scorer_determined_minute_unknown'
-            row['scorer_name'] = g0['name']
+            row['scorer_name'] = OWN_GOAL if g0['og'] else g0['name']
             row['scorer_type'] = 'own_goal' if g0['og'] else 'player'
             if exact and g0['minute'] is not None:
                 row['winning_goal_minute'] = g0['minute']
@@ -165,11 +261,12 @@ def main(matches_csv, jsonls, ident_csv, apps_csv, out_dir):
                 row['winning_goal_minute_status'] = 'observed'
                 row['is_penalty'] = 'true' if g0['pen'] else 'false'
                 et = g0['minute'] > 90 or (g0['minute'] == 105 and g0['added'] > 0)
-                row['scored_in_extra_time'] = 'true' if et else 'false'
+                row['winning_goal_type'] = 'extra_time' if et else 'normal_time'
                 # winner in the 90th or 120th minute, including its added time
                 row['is_last_minute_winner'] = 'true' if g0['minute'] in (90, 120) else 'false'
             else:
                 row['winning_goal_minute_status'] = 'unknown'
+                row['winning_goal_type'] = 'unknown'
                 reasons.append('scorer known, but not which of their goals')
             if not g0['og']:
                 pid = resolve(g0['name'], lineup, ident, app_goals.get(mt['match_id'], {}), players)
@@ -193,18 +290,22 @@ def main(matches_csv, jsonls, ident_csv, apps_csv, out_dir):
         if r['canonical_player_id'] and r['winning_goal_status'] in ('determined', 'scorer_determined_minute_unknown'):
             a = agg[r['canonical_player_id']]
             names.setdefault(r['canonical_player_id'], r['scorer_name'])
+            if r['winning_goal_type'] == 'penalty_shootout':
+                a['shootout_winning_kicks'] += 1
+                continue
             a['winning_goals'] += 1
             a['winning_goals_competitive_1_0'] += r['mufc_goals'] == '1' and r['opponent_goals'] == '0'
             a['winning_penalties'] += r['is_penalty'] == 'true'
-            a['extra_time_winners'] += r['scored_in_extra_time'] == 'true'
+            a['extra_time_winners'] += r['winning_goal_type'] == 'extra_time'
             a['last_minute_winners'] += r['is_last_minute_winner'] == 'true'
     with open(f'{out_dir}/mufc_player_winning_goals.csv', 'w', newline='', encoding='utf-8') as f:
         w = csv.writer(f)
         w.writerow(['canonical_player_id', 'scorer_name', 'winning_goals', 'one_nil_winners',
-                    'winning_penalties', 'extra_time_winners', 'last_minute_winners', 'data_origin'])
+                    'winning_penalties', 'extra_time_winners', 'last_minute_winners', 'shootout_winning_kicks', 'data_origin'])
         for pid, a in sorted(agg.items(), key=lambda x: (-x[1]['winning_goals'], x[0])):
             w.writerow([pid, names[pid], a['winning_goals'], a['winning_goals_competitive_1_0'],
-                        a['winning_penalties'], a['extra_time_winners'], a['last_minute_winners'], 'calculated'])
+                        a['winning_penalties'], a['extra_time_winners'], a['last_minute_winners'], a['shootout_winning_kicks'],
+                        'calculated'])
     json.dump(dict(report), open(f'{out_dir}/winning_goals_report.json', 'w'), indent=1)
     print(dict(report), len(rows))
 

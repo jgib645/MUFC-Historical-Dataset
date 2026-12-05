@@ -50,13 +50,17 @@ def test_table():
     for r in rows:
         m = matches[r['match_id']]
         assert m['counts_as_competitive'] == 'true' and m['match_status'] == 'played'
-        if r['winning_goal_status'] == 'not_applicable_shootout':
-            assert m['result'] == 'draw' and not r['scorer_name']
+        if r['winning_goal_type'] == 'penalty_shootout':
+            assert m['result'] == 'draw' and m['decided_by'] == 'penalty_shootout'
+            assert r['scorer_name'] and r['canonical_player_id'] and not r['winning_goal_minute']
+            assert r['shootout_clinched_by'] in ('mufc_kick', 'opponent_failed_kick', 'unknown')
             continue
         assert m['result'] == 'win'
         assert int(r['winning_goal_number']) == int(m['opponent_goals']) + 1
         if r['winning_goal_status'] in ('determined', 'scorer_determined_minute_unknown'):
             assert r['scorer_name'] and r['scorer_type'] in ('player', 'own_goal')
+            if r['scorer_type'] == 'own_goal':
+                assert r['scorer_name'] == 'own goal' and not r['canonical_player_id']
         else:
             assert not r['scorer_name'] and not r['canonical_player_id']
         if r['winning_goal_status'] == 'determined':
@@ -68,4 +72,21 @@ def test_known_winners():
     rows = {r['match_id']: r for r in load('mufc_match_winning_goals.csv')}
     final_1999 = rows['M04515']   # 1999 European Cup final v Bayern Munich
     assert final_1999['scorer_name'].startswith('Ole Gunnar') and final_1999['winning_goal_added_time'] == '3'
-    assert rows['M05041']['winning_goal_status'] == 'not_applicable_shootout'   # 2008 final, Moscow
+    moscow = rows['M05041']   # 2008 final: Giggs scored United's last kick, Anelka's save ended it
+    assert moscow['winning_goal_type'] == 'penalty_shootout' and moscow['scorer_name'] == 'Ryan Giggs'
+    assert moscow['shootout_clinched_by'] == 'opponent_failed_kick'
+
+
+def test_shootout_parse():
+    k = build.parse_shootout("MUFC win 5-4 in penalty shootout. Paul Ince (+), Denis Irwin (X Saved), "
+                             "Bryan Robson (+). Arsenal: Nigel Winterburn (+), David Seaman (X Saved).")
+    assert [n for n, _ in k['mufc']] == ['Paul Ince', 'Denis Irwin', 'Bryan Robson']
+    k = build.parse_shootout("shootout. Arsenal: Martin Odegaard (+) - MUFC - Bruno Fernandes (+), Leny Yoro (+).")
+    assert k['mufc'][0][0] == 'Bruno Fernandes' and len(k['opp']) == 1
+
+
+def test_clincher():
+    yes, no = ('a', True), ('b', False)
+    assert build.shootout_clincher({'mufc': [yes] * 4, 'opp': [no, yes, no]}) == 'mufc_kick'
+    assert build.shootout_clincher({'mufc': [yes] * 3, 'opp': [no, yes, no, no]}) == 'opponent_failed_kick'
+    assert build.shootout_clincher({'mufc': [yes] * 3, 'opp': [no] * 3}) == 'unknown'
