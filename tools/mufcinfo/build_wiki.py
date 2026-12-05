@@ -32,7 +32,8 @@ GROUP = {"League": "league", "First Division": "league", "Second Division": "lea
 OUR_GROUP = {"FIRST_DIV": "league", "SECOND_DIV": "league", "PREMIER_LEAGUE": "league", "FA_CUP": "fa_cup",
              "LEAGUE_CUP": "league_cup", "EUROPEAN_CUP": "europe", "UEFA_CUP": "europe", "CUP_WINNERS_CUP": "europe",
              "FAIRS_CUP": "europe", "UEFA_SUPER_CUP": "other", "CHARITY_SHIELD": "other", "INTERCONTINENTAL_CUP": "other",
-             "CLUB_WORLD_CUP": "other", "TEST_MATCH": "other"}
+             "CLUB_WORLD_CUP": "other", "TEST_MATCH": "other", "WATNEY_CUP": "other", "ANGLO_ITALIAN_CUP": "other",
+             "FOOTBALL_LEAGUE_SUPER_CUP": "other", "CENTENARY_TROPHY": "other", "LANCASHIRE_CUP": "other"}
 TRANS = str.maketrans({"ø": "o", "Ø": "O", "æ": "ae", "Æ": "AE", "ß": "ss", "đ": "d", "ł": "l", "ı": "i"})
 
 
@@ -553,6 +554,7 @@ def who(cell, sid):
 
 
 added = collections.Counter()
+CAP_START = len(DEATH_SRC)
 for ti, t in enumerate(tables[:2]):
     for tr in t.find_all("tr")[1:]:
         cells = tr.find_all(["td", "th"])
@@ -579,6 +581,25 @@ for ti, t in enumerate(tables[:2]):
             if role == "seasonal_captain" and have_captain[sid]:
                 if pid not in have_captain[sid]:
                     REPORT["captains_wiki_vs_mufcinfo"].append(f"{sid}: MUFCInfo {sorted(have_captain[sid])}, Wikipedia {pid} {players[pid]['display_name']}")
+                    # Owner ruling 2026-12-05: MUFCInfo stays the authority; Wikipedia is kept as a secondary source.
+                    mi = ", ".join(players[x]["display_name"] for x in sorted(have_captain[sid]))
+                    note = (f"Wikipedia's list of captains names him captain (tenure {span}); MUFCInfo names {mi}, "
+                            "which is kept (MUFCInfo is the authority).")
+                    if ex is None:
+                        ex = {f: "" for f in cfields}
+                        ex.update({"canonical_player_id": pid, "season_id": sid, "seasonal_captain": "Unknown",
+                                   "seasonal_co_captain": "Unknown", "seasonal_vice_captain": "Unknown",
+                                   "matches_as_acting_captain_status": "not_tracked", "captaincy_notes": note})
+                        try:
+                            SeasonalCaptaincy(**{k: (None if v == "" else v) for k, v in ex.items()})
+                        except Exception as exc:  # noqa: BLE001
+                            REPORT["validation_errors"].append(f"captaincy {pid} {sid}: {exc}"[:300])
+                            continue
+                        caps.append(ex)
+                    else:
+                        ex["captaincy_notes"] = ((ex["captaincy_notes"] or "") + " " + note).strip()
+                    added["secondary_captain_note"] += 1
+                    DEATH_SRC.append(("mufc_seasonal_captaincy", f"{pid}|{sid}", CAP_URL, pid, "wikipedia", "resolved"))
                 continue
             if ex is not None:
                 if ex[role] != "Yes":
@@ -614,17 +635,99 @@ with open(os.path.join(OUT, "mufc_seasonal_captaincy.csv"), "w", newline="", enc
         w.writerow({k: ("" if r.get(k) is None else r[k]) for k in cfields})
 srcs = read("sources.csv")
 n = len(srcs)
-start = len([x for x in DEATH_SRC]) - sum(added.values())
 with open(os.path.join(OUT, "sources.csv"), "a", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=list(srcs[0].keys()))
-    for ds, key, url, pid, source in DEATH_SRC[start:]:
+    for ds, key, url, pid, source, *cs in DEATH_SRC[CAP_START:]:
         n += 1
         r = {"observation_id": f"O{n:06d}", "canonical_player_id": pid, "target_dataset": ds, "target_row_key": key, "source": source,
              "source_url": url, "retrieved_at": RETRIEVED, "data_origin": "normalized", "verification_status": "single_source",
-             "confidence": "medium", "conflict_status": "none"}
+             "confidence": "medium", "conflict_status": cs[0] if cs else "none"}
         SourceObservation(**r)
         w.writerow({k: r.get(k, "") or "" for k in srcs[0].keys()})
 json.dump(REPORT, open(os.path.join(OUT, "_wiki_report.json"), "w"), indent=1, ensure_ascii=False)
 print("captaincy:", dict(added), "still missing:", REPORT["seasons_still_without_captain"])
 print("conflicts:", REPORT["captains_wiki_vs_mufcinfo"])
 print("unmatched:", REPORT["captains_wiki_unmatched"], REPORT["captains_wiki_single_year_skipped"])
+
+
+# ---------------------------------------------------------------------------
+# Wikipedia as a secondary source in the main statistics (owner ruling 2026-12-05):
+# "MUFCInfo should stay the authority. Wikipedia info can be copied into the main stats as a secondary
+# source, not primary." MUFCInfo values are never overwritten. Wikipedia fills only fields MUFCInfo does not
+# track (yellow cards, season totals from the season pages), corroborates MUFCInfo where the two agree, and
+# is recorded as a resolved conflict (MUFCInfo kept) where they differ.
+# ---------------------------------------------------------------------------
+from src.schema.stats import SeasonalStats  # noqa: E402
+
+yellow, yellow_url, yellow_clash = {}, {}, set()
+for r in rows:
+    if (r["canonical_player_id"] and r["source_page_type"] == "season_page" and r["competition_group"] == "total"
+            and r["yellow_cards_status"] in ("observed", "zero")):
+        k = (r["canonical_player_id"], r["season_id"])
+        if k in yellow and yellow[k] != r["yellow_cards"]:
+            yellow_clash.add(k)
+        yellow[k], yellow_url[k] = r["yellow_cards"], r["source_url"]
+for k in yellow_clash:
+    REPORT["yellow_cards_two_wiki_rows_differ"].append(f"{k[0]} {k[1]}")
+    yellow.pop(k)
+conflict_groups = collections.defaultdict(list)
+for c in cmp_rows:
+    conflict_groups[(c["canonical_player_id"], c["season_id"])].append(f"{c['competition_group']}/{c['wikipedia_page_type']}")
+agree_total = {(k[0], k[1]): d["url"] for k, d in by.items()
+               if k[2] == "total" and k[3] == "season_page" and d.get("appearances") is not None}
+sstats = read("mufc_seasonal_stats.csv")
+sfields2 = list(sstats[0].keys())
+SEC = []   # (target_dataset, key, url, pid, record_id, verification, conflict)
+filled = corroborated = 0
+for r in sstats:
+    k = (r["canonical_player_id"], r["season_id"])
+    if k in yellow and r["yellow_cards_status"] == "not_tracked":
+        v = yellow[k]
+        trial = dict(r, yellow_cards=str(v), yellow_cards_status="observed" if v else "zero", yellow_cards_precision="exact")
+        clean = {f: (None if x == "" else (int(x) if re.fullmatch(r"-?\d+", x or "") else x)) for f, x in trial.items()}
+        try:
+            SeasonalStats(**clean)
+        except Exception as exc:  # noqa: BLE001
+            REPORT["validation_errors"].append(f"seasonal yellow {k}: {exc}"[:300])
+        else:
+            r.update(yellow_cards=str(v), yellow_cards_status=trial["yellow_cards_status"], yellow_cards_precision="exact")
+            filled += 1
+            SEC.append(("mufc_seasonal_stats", f"{k[0]}|{k[1]}", yellow_url[k], k[0], "yellow_cards", "single_source", "none"))
+    if k in conflict_groups:
+        SEC.append(("mufc_seasonal_stats", f"{k[0]}|{k[1]}", agree_total.get(k) or next(c["wikipedia_url"] for c in cmp_rows
+                    if (c["canonical_player_id"], c["season_id"]) == k), k[0],
+                    "differs:" + ";".join(sorted(conflict_groups[k])), "single_source", "resolved"))
+    elif k in agree_total:
+        SEC.append(("mufc_seasonal_stats", f"{k[0]}|{k[1]}", agree_total[k], k[0], "apps_and_goals_agree", "corroborated", "none"))
+        corroborated += 1
+with open(os.path.join(OUT, "mufc_seasonal_stats.csv"), "w", newline="", encoding="utf-8") as f:
+    w = csv.DictWriter(f, fieldnames=sfields2)
+    w.writeheader()
+    w.writerows(sstats)
+# update the MUFCInfo provenance rows of the same targets, then append the Wikipedia rows
+srcs = read("sources.csv")
+sfields = list(srcs[0].keys())
+mark = {(ds, key): (ver, cs) for ds, key, url, pid, rid, ver, cs in SEC if rid != "yellow_cards"}
+for r in srcs:
+    m = mark.get((r["target_dataset"], r["target_row_key"]))
+    if m and r["source"] == "mufcinfo":
+        if m[0] == "corroborated":
+            r["verification_status"] = "corroborated"
+        if m[1] == "resolved":
+            r["conflict_status"] = "resolved"
+n = len(srcs)
+for ds, key, url, pid, rid, ver, cs in SEC:
+    n += 1
+    r = {"observation_id": f"O{n:06d}", "canonical_player_id": pid, "target_dataset": ds, "target_row_key": key, "source": "wikipedia",
+         "source_url": url, "source_record_id": rid, "retrieved_at": RETRIEVED, "data_origin": "raw_observation",
+         "verification_status": ver, "confidence": "medium", "conflict_status": cs}
+    SourceObservation(**r)
+    srcs.append({k: r.get(k, "") or "" for k in sfields})
+with open(os.path.join(OUT, "sources.csv"), "w", newline="", encoding="utf-8") as f:
+    w = csv.DictWriter(f, fieldnames=sfields)
+    w.writeheader()
+    w.writerows(srcs)
+REPORT["secondary_source_summary"] = {"yellow_cards_filled": filled, "player_seasons_corroborated": corroborated,
+                                      "player_seasons_with_resolved_conflict": len(conflict_groups)}
+json.dump(REPORT, open(os.path.join(OUT, "_wiki_report.json"), "w"), indent=1, ensure_ascii=False)
+print("secondary:", REPORT["secondary_source_summary"], "validation errors:", len(REPORT["validation_errors"]))

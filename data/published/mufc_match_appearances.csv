@@ -467,6 +467,7 @@ M00188,P00042,1897-98,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
 M00189,P00042,1897-98,SECOND_DIV,starter,8,2,false,,,90,calculated,exact
 M00190,P00042,1897-98,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
 M00191,P00042,1897-98,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
+M06064,P00042,1896-97,FA_CUP,starter,9,1,false,,,90,calculated,at_least
 M00008,P00043,1892-93,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
 M00009,P00043,1892-93,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
 M00010,P00043,1892-93,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
@@ -774,6 +775,8 @@ M00352,P00043,1901-02,SECOND_DIV,starter,3,1,false,,,90,calculated,exact
 M00353,P00043,1901-02,SECOND_DIV,starter,3,0,false,,,90,calculated,exact
 M00354,P00043,1901-02,SECOND_DIV,starter,3,0,false,,,90,calculated,exact
 M00355,P00043,1901-02,SECOND_DIV,starter,3,0,false,,,90,calculated,exact
+M06064,P00043,1896-97,FA_CUP,starter,3,0,false,,,90,calculated,at_least
+M06065,P00043,1899-00,SECOND_DIV,starter,3,0,false,,,90,calculated,exact
 M00008,P00044,1892-93,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
 M00009,P00044,1892-93,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
 M00010,P00044,1892-93,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
@@ -1233,6 +1236,8 @@ M00277,P00055,1899-00,SECOND_DIV,starter,11,3,false,,,90,calculated,exact
 M00278,P00055,1899-00,SECOND_DIV,starter,11,0,false,,,90,calculated,exact
 M00279,P00055,1899-00,SECOND_DIV,starter,11,0,false,,,90,calculated,exact
 M00280,P00055,1899-00,SECOND_DIV,starter,11,0,false,,,90,calculated,exact
+M06064,P00055,1896-97,FA_CUP,starter,11,0,false,,,90,calculated,at_least
+M06065,P00055,1899-00,SECOND_DIV,starter,11,0,false,,,90,calculated,exact
 M00041,P00056,1893-94,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
 M00042,P00056,1893-94,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
 M00043,P00056,1893-94,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
@@ -1466,6 +1471,7 @@ M00210,P00058,1897-98,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
 M00211,P00058,1897-98,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
 M00212,P00058,1897-98,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
 M00213,P00058,1897-98,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
+M06064,P00058,1896-97,FA_CUP,starter,4,0,false,,,90,calculated,at_least
 M00041,P00059,1893-94,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
 M00042,P00059,1893-94,FIRST_DIV,starter,11,1,false,,,90,calculated,exact
 M00043,P00059,1893-94,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
@@ -1887,6 +1893,7 @@ M00288,P00072,1900-01,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
 M00289,P00072,1900-01,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
 M00290,P00072,1900-01,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
 M00292,P00072,1900-01,SECOND_DIV,starter,4,0,false,,,90,calculated,exact
+M06064,P00072,1896-97,FA_CUP,starter,8,0,false,,,90,calculated,at_least
 M00089,P00073,1894-95,SECOND_DIV,starter,9,1,false,,,90,calculated,exact
 M00090,P00073,1894-95,SECOND_DIV,starter,9,1,false,,,90,calculated,exact
 M00091,P00073,1894-95,SECOND_DIV,starter,9,1,false,,,90,calculated,exact
@@ -2154,6 +2161,8 @@ M00416,P00078,1903-04,FA_CUP,starter,6,0,false,,,90,calculated,at_least
 M00421,P00078,1903-04,FA_CUP,starter,6,0,false,,,90,calculated,at_least
 M00423,P00078,1903-04,FA_CUP,starter,6,0,false,,,90,calculated,at_least
 M00429,P00078,1903-04,SECOND_DIV,starter,6,0,false,,,90,calculated,exact
+M06064,P00078,1896-97,FA_CUP,starter,6,0,false,,,90,calculated,at_least
+M06065,P00078,1899-00,SECOND_DIV,starter,6,0,false,,,90,calculated,exact
 M00107,P00079,1895-96,SECOND_DIV,starter,4,0,false,,,90,calculated,exact
 M00108,P00079,1895-96,SECOND_DIV,starter,4,0,false,,,90,calculated,exact
 M00109,P00079,1895-96,SECOND_DIV,starter,4,0,false,,,90,calculated,exact
@@ -2525,6 +2534,8 @@ M00380,P00087,1902-03,SECOND_DIV,starter,2,0,false,,,90,calculated,exact
 M00381,P00087,1902-03,FA_CUP,starter,2,0,true,,,,unknown,
 M00382,P00087,1902-03,SECOND_DIV,starter,2,0,false,,,90,calculated,exact
 M00385,P00087,1902-03,SECOND_DIV,starter,2,0,false,,,90,calculated,exact
+M06064,P00087,1896-97,FA_CUP,starter,2,0,false,,,90,calculated,at_least
+M06065,P00087,1899-00,SECOND_DIV,starter,2,0,false,,,90,calculated,exact
 M00140,P00088,1896-97,SECOND_DIV,starter,9,0,false,,,90,calculated,exact
 M00141,P00088,1896-97,SECOND_DIV,starter,9,1,false,,,90,calculated,exact
 M00142,P00088,1896-97,SECOND_DIV,starter,9,0,false,,,90,calculated,exact
@@ -2656,6 +2667,8 @@ M00267,P00089,1899-00,SECOND_DIV,starter,7,0,false,,,90,calculated,exact
 M00269,P00089,1899-00,SECOND_DIV,starter,7,1,false,,,90,calculated,exact
 M00271,P00089,1899-00,SECOND_DIV,starter,7,0,false,,,90,calculated,exact
 M00274,P00089,1899-00,SECOND_DIV,starter,7,0,false,,,90,calculated,exact
+M06064,P00089,1896-97,FA_CUP,starter,7,0,false,,,90,calculated,at_least
+M06065,P00089,1899-00,SECOND_DIV,starter,7,0,false,,,90,calculated,exact
 M00140,P00090,1896-97,SECOND_DIV,starter,4,0,false,,,90,calculated,exact
 M00141,P00090,1896-97,SECOND_DIV,starter,4,1,false,,,90,calculated,exact
 M00142,P00090,1896-97,SECOND_DIV,starter,4,0,false,,,90,calculated,exact
@@ -2796,6 +2809,7 @@ M00188,P00091,1897-98,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
 M00189,P00091,1897-98,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
 M00190,P00091,1897-98,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
 M00191,P00091,1897-98,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
+M06064,P00091,1896-97,FA_CUP,starter,5,0,false,,,90,calculated,at_least
 M00145,P00092,1896-97,SECOND_DIV,starter,1,0,false,,,90,calculated,exact
 M00148,P00092,1896-97,SECOND_DIV,starter,1,0,false,,,90,calculated,exact
 M00146,P00093,1896-97,SECOND_DIV,starter,1,0,false,,,90,calculated,exact
@@ -2932,6 +2946,8 @@ M00280,P00093,1899-00,SECOND_DIV,starter,1,0,false,,,90,calculated,exact
 M00281,P00093,1899-00,SECOND_DIV,starter,1,0,false,,,90,calculated,exact
 M00282,P00093,1899-00,SECOND_DIV,starter,1,0,false,,,90,calculated,exact
 M00283,P00093,1899-00,SECOND_DIV,starter,1,0,false,,,90,calculated,exact
+M06064,P00093,1896-97,FA_CUP,starter,1,0,false,,,90,calculated,at_least
+M06065,P00093,1899-00,SECOND_DIV,starter,1,0,false,,,90,calculated,exact
 M00153,P00094,1896-97,SECOND_DIV,starter,10,0,false,,,90,calculated,exact
 M00154,P00094,1896-97,FA_CUP,starter,10,2,false,,,90,calculated,at_least
 M00155,P00094,1896-97,SECOND_DIV,starter,10,0,false,,,90,calculated,exact
@@ -3018,6 +3034,8 @@ M00280,P00094,1899-00,SECOND_DIV,starter,8,1,false,,,90,calculated,exact
 M00281,P00094,1899-00,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
 M00282,P00094,1899-00,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
 M00283,P00094,1899-00,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
+M06064,P00094,1896-97,FA_CUP,starter,10,1,false,,,90,calculated,at_least
+M06065,P00094,1899-00,SECOND_DIV,starter,8,3,false,,,90,calculated,exact
 M00164,P00095,1896-97,SECOND_DIV,starter,9,1,false,,,90,calculated,exact
 M00165,P00095,1896-97,FA_CUP,starter,9,0,false,,,90,calculated,at_least
 M00166,P00095,1896-97,FA_CUP,starter,9,0,false,,,90,calculated,at_least
@@ -3229,6 +3247,7 @@ M00375,P00096,1902-03,SECOND_DIV,starter,6,0,false,,,90,calculated,exact
 M00376,P00096,1902-03,SECOND_DIV,starter,4,0,false,,,90,calculated,exact
 M00377,P00096,1902-03,SECOND_DIV,starter,4,0,false,,,90,calculated,exact
 M00378,P00096,1902-03,SECOND_DIV,starter,4,0,false,,,90,calculated,exact
+M06065,P00096,1899-00,SECOND_DIV,starter,4,0,false,,,90,calculated,exact
 M00181,P00097,1897-98,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
 M00182,P00097,1897-98,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
 M00183,P00097,1897-98,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
@@ -3499,6 +3518,7 @@ M00434,P00115,1903-04,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
 M00437,P00115,1903-04,SECOND_DIV,starter,5,1,false,,,90,calculated,exact
 M00464,P00115,1904-05,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
 M00466,P00115,1904-05,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
+M06065,P00115,1899-00,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
 M00247,P00116,1898-99,SECOND_DIV,starter,7,0,false,,,90,calculated,exact
 M00250,P00117,1899-00,SECOND_DIV,starter,11,0,false,,,90,calculated,exact
 M00251,P00117,1899-00,SECOND_DIV,starter,11,1,false,,,90,calculated,exact
@@ -3572,6 +3592,7 @@ M00316,P00118,1900-01,SECOND_DIV,starter,10,0,false,,,90,calculated,exact
 M00317,P00118,1900-01,SECOND_DIV,starter,10,0,false,,,90,calculated,exact
 M00318,P00118,1900-01,SECOND_DIV,starter,10,1,false,,,90,calculated,exact
 M00319,P00118,1900-01,SECOND_DIV,starter,10,0,false,,,90,calculated,exact
+M06065,P00118,1899-00,SECOND_DIV,starter,10,0,false,,,90,calculated,exact
 M00252,P00119,1899-00,SECOND_DIV,starter,9,1,false,,,90,calculated,exact
 M00253,P00119,1899-00,SECOND_DIV,starter,9,0,false,,,90,calculated,exact
 M00259,P00120,1899-00,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
@@ -3604,6 +3625,7 @@ M00270,P00123,1899-00,SECOND_DIV,starter,9,0,false,,,90,calculated,exact
 M00271,P00123,1899-00,SECOND_DIV,starter,9,1,false,,,90,calculated,exact
 M00272,P00123,1899-00,SECOND_DIV,starter,9,0,false,,,90,calculated,exact
 M00273,P00123,1899-00,SECOND_DIV,starter,9,0,false,,,90,calculated,exact
+M06065,P00123,1899-00,SECOND_DIV,starter,9,1,false,,,90,calculated,exact
 M00263,P00124,1899-00,SECOND_DIV,starter,8,0,false,,,90,calculated,exact
 M00306,P00124,1900-01,FA_CUP,starter,10,0,false,,,90,calculated,at_least
 M00307,P00124,1900-01,SECOND_DIV,starter,10,0,false,,,90,calculated,exact
@@ -25204,6 +25226,7 @@ M02920,P00509,1968-69,FIRST_DIV,starter,5,0,false,,,90,calculated,exact
 M02921,P00509,1969-70,FIRST_DIV,starter,5,0,false,,,90,calculated,exact
 M02922,P00509,1969-70,FIRST_DIV,starter,5,0,false,,,,unknown,
 M02923,P00509,1969-70,FIRST_DIV,starter,5,0,false,,,90,calculated,exact
+M06071,P00509,1962-63,FIRST_DIV,starter,5,0,false,,,90,calculated,exact
 M02101,P00510,1952-53,FIRST_DIV,starter,9,2,false,,,90,calculated,exact
 M02102,P00510,1952-53,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
 M02103,P00510,1952-53,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
@@ -27423,6 +27446,8 @@ M03128,P00526,1972-73,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
 M03129,P00526,1972-73,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
 M03130,P00526,1972-73,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
 M03131,P00526,1972-73,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
+M06071,P00526,1962-63,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
+M06072,P00526,1968-69,FA_CUP,starter,9,0,false,,,90,calculated,at_least
 M02259,P00527,1956-57,CHARITY_SHIELD,substitute,12,0,false,ON for Wood 40',40,50,calculated,at_least
 M02322,P00527,1957-58,FIRST_DIV,starter,1,0,false,,,90,calculated,exact
 M02351,P00527,1957-58,FIRST_DIV,starter,1,0,false,,,90,calculated,exact
@@ -27886,6 +27911,7 @@ M02763,P00532,1965-66,FIRST_DIV,starter,1,0,false,,,90,calculated,exact
 M02764,P00532,1965-66,FIRST_DIV,starter,1,0,false,,,90,calculated,exact
 M02769,P00532,1966-67,FIRST_DIV,starter,1,0,false,,,90,calculated,exact
 M02770,P00532,1966-67,FIRST_DIV,starter,1,0,false,,,90,calculated,exact
+M06071,P00532,1962-63,FIRST_DIV,starter,1,0,false,,,90,calculated,exact
 M02326,P00533,1957-58,FIRST_DIV,starter,7,0,false,,,90,calculated,exact
 M02327,P00533,1957-58,FIRST_DIV,starter,7,0,false,,,90,calculated,exact
 M02329,P00533,1957-58,FIRST_DIV,starter,7,0,false,,,90,calculated,exact
@@ -28267,6 +28293,7 @@ M02945,P00534,1969-70,FIRST_DIV,starter,2,0,false,,,90,calculated,exact
 M02951,P00534,1969-70,FIRST_DIV,starter,2,0,false,,,90,calculated,exact
 M02954,P00534,1969-70,FIRST_DIV,starter,3,0,false,,,90,calculated,exact
 M02955,P00534,1969-70,FA_CUP,starter,3,0,false,,,90,calculated,at_least
+M06071,P00534,1962-63,FIRST_DIV,starter,2,0,false,,,90,calculated,exact
 M02337,P00535,1957-58,FA_CUP,starter,6,0,false,,,90,calculated,at_least
 M02338,P00535,1957-58,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
 M02339,P00535,1957-58,FA_CUP,starter,6,0,false,,,90,calculated,at_least
@@ -28594,6 +28621,7 @@ M02614,P00540,1963-64,CUP_WINNERS_CUP,starter,7,0,false,,,90,calculated,at_least
 M02615,P00540,1963-64,FIRST_DIV,starter,7,0,false,,,90,calculated,exact
 M02616,P00540,1963-64,CUP_WINNERS_CUP,starter,7,0,false,,,90,calculated,at_least
 M02619,P00540,1963-64,FIRST_DIV,starter,7,0,false,,,90,calculated,exact
+M06071,P00540,1962-63,FIRST_DIV,starter,8,1,false,,,90,calculated,exact
 M02376,P00541,1958-59,FIRST_DIV,starter,7,0,false,,,90,calculated,exact
 M02377,P00541,1958-59,FIRST_DIV,starter,7,0,false,,,90,calculated,exact
 M02378,P00541,1958-59,FIRST_DIV,starter,7,1,false,,,90,calculated,exact
@@ -28847,6 +28875,7 @@ M02588,P00544,1962-63,FIRST_DIV,starter,8,0,false,,,90,calculated,exact
 M02589,P00544,1962-63,FIRST_DIV,starter,10,1,false,,,90,calculated,exact
 M02590,P00544,1962-63,FA_CUP,starter,7,0,false,,,90,calculated,at_least
 M02591,P00544,1963-64,CHARITY_SHIELD,starter,7,0,false,,,90,calculated,at_least
+M06071,P00544,1962-63,FIRST_DIV,starter,7,0,false,,,90,calculated,exact
 M02428,P00545,1959-60,FIRST_DIV,starter,4,0,false,,,90,calculated,exact
 M02429,P00545,1959-60,FIRST_DIV,starter,4,0,false,,,90,calculated,exact
 M02430,P00545,1959-60,FA_CUP,starter,4,0,false,,,90,calculated,at_least
@@ -29040,6 +29069,7 @@ M02653,P00545,1964-65,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
 M02655,P00545,1964-65,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
 M02656,P00545,1964-65,FAIRS_CUP,starter,10,0,false,,,90,calculated,at_least
 M02662,P00545,1964-65,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
+M06071,P00545,1962-63,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
 M02441,P00546,1959-60,FIRST_DIV,starter,10,0,false,,,90,calculated,exact
 M02442,P00546,1959-60,FIRST_DIV,starter,10,0,false,,,90,calculated,exact
 M02443,P00546,1959-60,FIRST_DIV,starter,10,0,false,,,90,calculated,exact
@@ -29596,6 +29626,8 @@ M03012,P00550,1970-71,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
 M03022,P00550,1970-71,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
 M03023,P00550,1970-71,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
 M03024,P00550,1970-71,FIRST_DIV,starter,6,0,false,,,90,calculated,exact
+M06071,P00550,1962-63,FIRST_DIV,starter,4,0,false,,,90,calculated,exact
+M06072,P00550,1968-69,FA_CUP,starter,6,0,false,,,90,calculated,at_least
 M02457,P00551,1960-61,FIRST_DIV,starter,3,0,false,,,90,calculated,exact
 M02460,P00551,1960-61,FIRST_DIV,starter,2,0,false,,,90,calculated,exact
 M02461,P00551,1960-61,LEAGUE_CUP,starter,2,0,false,,,90,calculated,at_least
@@ -30130,6 +30162,7 @@ M03111,P00551,1972-73,FIRST_DIV,starter,3,0,false,,,90,calculated,exact
 M03112,P00551,1972-73,FIRST_DIV,starter,3,0,false,,,46,calculated,exact
 M03114,P00551,1972-73,FA_CUP,substitute,12,0,true,ON for Kidd 57',57,,unknown,
 M03119,P00551,1972-73,FIRST_DIV,starter,3,0,false,,,90,calculated,exact
+M06072,P00551,1968-69,FA_CUP,starter,3,0,false,,,90,calculated,at_least
 M02463,P00552,1960-61,LEAGUE_CUP,starter,4,0,false,,,90,calculated,at_least
 M02467,P00553,1960-61,FIRST_DIV,starter,3,0,false,,,90,calculated,exact
 M02468,P00553,1960-61,FIRST_DIV,starter,3,0,false,,,90,calculated,exact
@@ -30276,6 +30309,7 @@ M02776,P00553,1966-67,FIRST_DIV,starter,5,0,false,,,90,calculated,exact
 M02777,P00553,1966-67,FIRST_DIV,starter,5,0,false,,,90,calculated,exact
 M02778,P00553,1966-67,FIRST_DIV,starter,5,0,false,,,90,calculated,exact
 M02781,P00553,1966-67,FIRST_DIV,starter,5,0,false,,,,unknown,
+M06071,P00553,1962-63,FIRST_DIV,starter,3,0,false,,,90,calculated,exact
 M02476,P00554,1960-61,FIRST_DIV,starter,1,0,false,,,90,calculated,exact
 M02477,P00554,1960-61,FA_CUP,starter,1,0,false,,,90,calculated,at_least
 M02478,P00554,1960-61,FA_CUP,starter,1,0,false,,,90,calculated,at_least
@@ -30555,6 +30589,7 @@ M02850,P00556,1967-68,FIRST_DIV,starter,8,1,false,,,90,calculated,exact
 M02851,P00556,1967-68,FIRST_DIV,starter,11,0,false,,,,unknown,
 M02852,P00556,1967-68,FIRST_DIV,starter,10,0,false,,,,unknown,
 M02853,P00556,1967-68,FIRST_DIV,starter,10,0,false,,,90,calculated,exact
+M06071,P00556,1962-63,FIRST_DIV,starter,9,1,false,,,90,calculated,exact
 M02509,P00557,1961-62,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
 M02510,P00557,1961-62,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
 M02511,P00557,1961-62,FIRST_DIV,starter,11,1,false,,,90,calculated,exact
@@ -31019,6 +31054,8 @@ M03113,P00559,1972-73,FIRST_DIV,starter,10,0,false,,,90,calculated,exact
 M03114,P00559,1972-73,FA_CUP,starter,4,0,false,,,90,calculated,at_least
 M03115,P00559,1972-73,FIRST_DIV,starter,4,0,false,,,55,calculated,exact
 M03125,P00559,1972-73,FIRST_DIV,starter,10,0,false,,,90,calculated,exact
+M06071,P00559,1962-63,FIRST_DIV,starter,10,0,false,,,90,calculated,exact
+M06072,P00559,1968-69,FA_CUP,starter,10,1,false,,,90,calculated,at_least
 M02566,P00560,1962-63,FIRST_DIV,starter,4,0,false,,,90,calculated,exact
 M02567,P00560,1962-63,FIRST_DIV,starter,4,0,false,,,90,calculated,exact
 M02569,P00560,1962-63,FIRST_DIV,starter,4,0,false,,,90,calculated,exact
@@ -31415,6 +31452,7 @@ M03026,P00560,1970-71,FIRST_DIV,starter,4,0,false,,,90,calculated,exact
 M03027,P00560,1970-71,FIRST_DIV,starter,4,0,false,,,90,calculated,exact
 M03028,P00560,1970-71,FIRST_DIV,starter,4,0,true,,,,unknown,
 M03029,P00560,1970-71,FIRST_DIV,starter,4,0,false,,,90,calculated,exact
+M06072,P00560,1968-69,FA_CUP,starter,4,0,false,,,90,calculated,at_least
 M02589,P00561,1962-63,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
 M02592,P00562,1963-64,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
 M02593,P00562,1963-64,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
@@ -32220,6 +32258,7 @@ M03152,P00563,1973-74,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
 M03153,P00563,1973-74,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
 M03154,P00563,1973-74,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
 M03155,P00563,1973-74,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
+M06072,P00563,1968-69,FA_CUP,starter,11,1,false,,,90,calculated,at_least
 M02610,P00564,1963-64,FIRST_DIV,starter,8,0,false,,,90,calculated,exact
 M02611,P00564,1963-64,FIRST_DIV,starter,8,0,false,,,90,calculated,exact
 M02612,P00564,1963-64,FIRST_DIV,starter,8,0,false,,,90,calculated,exact
@@ -32580,6 +32619,7 @@ M03090,P00570,1972-73,FIRST_DIV,starter,8,0,false,,,90,calculated,exact
 M03093,P00570,1972-73,FIRST_DIV,starter,4,0,false,,,90,calculated,exact
 M03094,P00570,1972-73,LEAGUE_CUP,starter,2,0,false,,,90,calculated,at_least
 M03095,P00570,1972-73,FIRST_DIV,starter,4,0,false,,,90,calculated,exact
+M06072,P00570,1968-69,FA_CUP,starter,2,0,false,,,90,calculated,at_least
 M02696,P00571,1964-65,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
 M02707,P00571,1965-66,CHARITY_SHIELD,starter,11,0,false,,,90,calculated,at_least
 M02708,P00571,1965-66,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
@@ -33365,6 +33405,7 @@ M03386,P00574,1977-78,FIRST_DIV,starter,1,0,false,,,90,calculated,exact
 M03387,P00574,1977-78,FIRST_DIV,starter,1,0,false,,,90,calculated,exact
 M03388,P00574,1977-78,FIRST_DIV,starter,1,0,false,,,90,calculated,exact
 M03390,P00574,1977-78,FIRST_DIV,starter,1,0,false,,,90,calculated,exact
+M06072,P00574,1968-69,FA_CUP,starter,1,0,false,,,90,calculated,at_least
 M02810,P00575,1967-68,CHARITY_SHIELD,starter,10,0,false,,,90,calculated,at_least
 M02811,P00575,1967-68,FIRST_DIV,starter,10,0,false,,,90,calculated,exact
 M02812,P00575,1967-68,FIRST_DIV,starter,10,0,false,,,90,calculated,exact
@@ -33630,6 +33671,7 @@ M03161,P00575,1973-74,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
 M03162,P00575,1973-74,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
 M03163,P00575,1973-74,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
 M03167,P00575,1973-74,FIRST_DIV,starter,9,0,false,,,46,calculated,exact
+M06072,P00575,1968-69,FA_CUP,starter,8,0,false,,,90,calculated,at_least
 M02814,P00576,1967-68,FIRST_DIV,starter,3,0,false,,,90,calculated,exact
 M02815,P00576,1967-68,FIRST_DIV,starter,3,0,false,,,90,calculated,exact
 M02816,P00576,1967-68,FIRST_DIV,starter,3,1,false,,,90,calculated,exact
@@ -34226,6 +34268,7 @@ M03222,P00580,1974-75,SECOND_DIV,starter,4,1,false,,,90,calculated,exact
 M03223,P00580,1974-75,SECOND_DIV,starter,4,0,false,,,90,calculated,exact
 M03224,P00580,1974-75,SECOND_DIV,starter,7,0,false,,,90,calculated,exact
 M03225,P00580,1974-75,SECOND_DIV,starter,6,0,false,,,90,calculated,exact
+M06072,P00580,1968-69,FA_CUP,starter,7,0,false,,,90,calculated,at_least
 M02878,P00581,1968-69,FIRST_DIV,substitute,12,0,false,ON for Burns,,,unknown,
 M02879,P00581,1968-69,FIRST_DIV,starter,11,0,false,,,90,calculated,exact
 M02880,P00581,1968-69,INTERCONTINENTAL_CUP,substitute,12,0,false,ON for Law 43',43,47,calculated,at_least
@@ -34442,6 +34485,7 @@ M03221,P00582,1974-75,SECOND_DIV,starter,5,0,false,,,25,calculated,exact
 M03225,P00582,1974-75,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
 M03226,P00582,1974-75,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
 M03227,P00582,1974-75,SECOND_DIV,starter,5,0,false,,,90,calculated,exact
+M06072,P00582,1968-69,FA_CUP,starter,5,0,false,,,90,calculated,at_least
 M02921,P00583,1969-70,FIRST_DIV,substitute,12,0,false,ON for Dunne,,,unknown,
 M02922,P00583,1969-70,FIRST_DIV,substitute,12,0,false,ON for Foulkes,,,unknown,
 M02924,P00583,1969-70,FIRST_DIV,starter,9,0,false,,,90,calculated,exact
@@ -66453,6 +66497,7 @@ M06051,P00881,2026-27,PREMIER_LEAGUE,starter,23,0,false,,,84,calculated,exact
 M06052,P00881,2026-27,PREMIER_LEAGUE,starter,23,0,false,,,,unknown,
 M06062,P00881,2026-27,PREMIER_LEAGUE,substitute,23,0,false,ON for Martínez 46',46,44,calculated,exact
 M06063,P00881,2026-27,PREMIER_LEAGUE,starter,23,1,false,,,90,calculated,exact
+M06090,P00881,2025-26,PREMIER_LEAGUE,starter,23,0,false,,,90,calculated,exact
 M05393,P00882,2014-15,PREMIER_LEAGUE,substitute,39,0,false,ON for Di Maria 90'+4,90,,unknown,
 M05429,P00883,2014-15,PREMIER_LEAGUE,substitute,32,0,false,ON for de Gea 64',64,26,calculated,exact
 M05430,P00883,2014-15,PREMIER_LEAGUE,starter,32,0,false,,,90,calculated,exact
@@ -68375,6 +68420,7 @@ M06001,P00907,2024-25,UEFA_CUP,starter,2,0,false,,,81,calculated,exact
 M06002,P00907,2024-25,PREMIER_LEAGUE,substitute,2,0,false,ON for Shaw 52',52,38,calculated,exact
 M06003,P00907,2024-25,PREMIER_LEAGUE,starter,2,0,false,,,90,calculated,exact
 M06005,P00907,2024-25,PREMIER_LEAGUE,starter,2,0,false,,,90,calculated,exact
+M06089,P00907,2024-25,PREMIER_LEAGUE,starter,2,0,false,,,90,calculated,exact
 M05554,P00908,2017-18,UEFA_SUPER_CUP,starter,9,1,false,,,90,calculated,at_least
 M05555,P00908,2017-18,PREMIER_LEAGUE,starter,9,2,false,,,90,calculated,exact
 M05556,P00908,2017-18,PREMIER_LEAGUE,starter,9,1,false,,,90,calculated,exact
@@ -69179,6 +69225,9 @@ M06060,P00912,2026-27,PREMIER_LEAGUE,starter,2,0,false,,,90,calculated,exact
 M06061,P00912,2026-27,EUROPEAN_CUP,substitute,2,0,false,ON for Mazraoui 64',64,26,calculated,at_least
 M06062,P00912,2026-27,PREMIER_LEAGUE,starter,2,0,false,,,90,calculated,exact
 M06063,P00912,2026-27,PREMIER_LEAGUE,substitute,2,0,false,ON for Martínez 75',75,15,calculated,exact
+M06088,P00912,2024-25,PREMIER_LEAGUE,starter,20,0,false,,,90,calculated,exact
+M06089,P00912,2024-25,PREMIER_LEAGUE,starter,20,0,false,,,90,calculated,exact
+M06090,P00912,2025-26,PREMIER_LEAGUE,starter,2,0,false,,,90,calculated,exact
 M05617,P00913,2018-19,LEAGUE_CUP,substitute,13,0,false,ON for Mata 70',70,50,calculated,exact
 M05682,P00913,2019-20,UEFA_CUP,starter,13,0,false,,,90,calculated,at_least
 M05638,P00914,2018-19,FA_CUP,substitute,44,0,false,ON for Mata 62',62,28,calculated,at_least
@@ -69693,6 +69742,7 @@ M06059,P00918,2026-27,PREMIER_LEAGUE,starter,5,0,false,,,46,calculated,exact
 M06060,P00918,2026-27,PREMIER_LEAGUE,substitute,5,0,false,ON for Mbeumo 22',22,68,calculated,exact
 M06061,P00918,2026-27,EUROPEAN_CUP,starter,5,0,false,,,90,calculated,at_least
 M06062,P00918,2026-27,PREMIER_LEAGUE,starter,5,0,false,,,90,calculated,exact
+M06088,P00918,2024-25,PREMIER_LEAGUE,starter,5,0,false,,,90,calculated,exact
 M05663,P00919,2019-20,PREMIER_LEAGUE,starter,29,0,false,,,90,calculated,exact
 M05664,P00919,2019-20,PREMIER_LEAGUE,starter,29,0,false,,,90,calculated,exact
 M05665,P00919,2019-20,PREMIER_LEAGUE,starter,29,0,false,,,90,calculated,exact
@@ -70283,6 +70333,9 @@ M06060,P00927,2026-27,PREMIER_LEAGUE,starter,8,0,false,,,90,calculated,exact
 M06061,P00927,2026-27,EUROPEAN_CUP,starter,8,2,false,,,,unknown,
 M06062,P00927,2026-27,PREMIER_LEAGUE,starter,8,0,false,,,90,calculated,exact
 M06063,P00927,2026-27,PREMIER_LEAGUE,starter,8,0,false,,,90,calculated,exact
+M06088,P00927,2024-25,PREMIER_LEAGUE,starter,8,0,false,,,90,calculated,exact
+M06089,P00927,2024-25,PREMIER_LEAGUE,starter,8,1,false,,,90,calculated,exact
+M06090,P00927,2025-26,PREMIER_LEAGUE,starter,8,0,false,,,61,calculated,exact
 M05702,P00928,2019-20,PREMIER_LEAGUE,substitute,25,0,false,ON for Martial 90 +1',1,,unknown,
 M05703,P00928,2019-20,UEFA_CUP,substitute,25,0,false,ON for Martial 67',67,23,calculated,at_least
 M05704,P00928,2019-20,PREMIER_LEAGUE,substitute,25,0,false,ON for Martial 80',80,10,calculated,exact
@@ -70615,6 +70668,7 @@ M06059,P00934,2026-27,PREMIER_LEAGUE,starter,16,0,false,,,66,calculated,exact
 M06061,P00934,2026-27,EUROPEAN_CUP,starter,16,0,false,,,77,calculated,exact
 M06062,P00934,2026-27,PREMIER_LEAGUE,starter,16,0,false,,,46,calculated,exact
 M06063,P00934,2026-27,PREMIER_LEAGUE,starter,16,0,false,,,61,calculated,exact
+M06088,P00934,2024-25,PREMIER_LEAGUE,starter,16,0,false,,,90,calculated,exact
 M05762,P00935,2020-21,PREMIER_LEAGUE,substitute,74,0,false,ON for Rashford 89',89,1,calculated,exact
 M05763,P00935,2020-21,UEFA_CUP,substitute,74,0,false,ON for Greenwood 76',76,14,calculated,at_least
 M05783,P00935,2020-21,PREMIER_LEAGUE,substitute,74,0,false,ON for Diallo 82',82,8,calculated,exact
@@ -71014,6 +71068,8 @@ M06001,P00944,2024-25,UEFA_CUP,starter,17,0,false,,,63,calculated,exact
 M06002,P00944,2024-25,PREMIER_LEAGUE,substitute,17,0,false,ON for Mount 59',59,31,calculated,exact
 M06003,P00944,2024-25,PREMIER_LEAGUE,substitute,17,0,false,ON for Mount 70',70,20,calculated,exact
 M06004,P00944,2024-25,UEFA_CUP,substitute,17,0,false,ON for Mount 71',71,19,calculated,at_least
+M06088,P00944,2024-25,PREMIER_LEAGUE,starter,17,0,false,,,81,calculated,exact
+M06089,P00944,2024-25,PREMIER_LEAGUE,starter,17,1,false,,,69,calculated,exact
 M05834,P00945,2022-23,PREMIER_LEAGUE,starter,14,0,false,,,90,calculated,exact
 M05835,P00945,2022-23,PREMIER_LEAGUE,starter,14,0,false,,,87,calculated,exact
 M05836,P00945,2022-23,PREMIER_LEAGUE,starter,14,0,false,,,86,calculated,exact
@@ -71120,6 +71176,7 @@ M05998,P00945,2024-25,PREMIER_LEAGUE,substitute,14,0,false,ON for Dorgu 90',90,0
 M06000,P00945,2024-25,PREMIER_LEAGUE,substitute,14,0,false,ON for Mount 57',57,33,calculated,exact
 M06002,P00945,2024-25,PREMIER_LEAGUE,substitute,14,0,false,ON for Diallo 83',83,7,calculated,exact
 M06005,P00945,2024-25,PREMIER_LEAGUE,substitute,14,1,false,ON for Mount 66',66,24,calculated,exact
+M06089,P00945,2024-25,PREMIER_LEAGUE,starter,14,0,false,,,69,calculated,exact
 M05834,P00946,2022-23,PREMIER_LEAGUE,substitute,12,0,false,ON for Shaw 90',90,0,calculated,exact
 M05835,P00946,2022-23,PREMIER_LEAGUE,substitute,12,0,false,ON for Shaw 45',45,45,calculated,exact
 M05836,P00946,2022-23,PREMIER_LEAGUE,starter,12,0,false,,,90,calculated,exact
@@ -71169,6 +71226,7 @@ M05982,P00946,2024-25,UEFA_CUP,starter,12,0,false,,,46,calculated,exact
 M06024,P00946,2025-26,PREMIER_LEAGUE,substitute,12,0,false,ON for Shaw 88',88,2,calculated,exact
 M06035,P00946,2025-26,PREMIER_LEAGUE,substitute,12,0,false,ON for Mazraoui 85',85,5,calculated,exact
 M06044,P00946,2025-26,PREMIER_LEAGUE,substitute,12,0,false,ON for Shaw 82',82,8,calculated,exact
+M06088,P00946,2024-25,PREMIER_LEAGUE,substitute,12,0,false,ON for Mazraoui 81',81,9,calculated,exact
 M05834,P00947,2022-23,PREMIER_LEAGUE,starter,6,0,false,,,90,calculated,exact
 M05835,P00947,2022-23,PREMIER_LEAGUE,starter,6,0,false,,,45,calculated,exact
 M05836,P00947,2022-23,PREMIER_LEAGUE,starter,6,0,false,,,90,calculated,exact
@@ -71292,6 +71350,8 @@ M06060,P00947,2026-27,PREMIER_LEAGUE,starter,6,0,false,,,90,calculated,exact
 M06061,P00947,2026-27,EUROPEAN_CUP,starter,6,0,false,,,90,calculated,at_least
 M06062,P00947,2026-27,PREMIER_LEAGUE,starter,6,0,false,,,46,calculated,exact
 M06063,P00947,2026-27,PREMIER_LEAGUE,starter,6,0,false,,,75,calculated,exact
+M06088,P00947,2024-25,PREMIER_LEAGUE,starter,6,1,false,,,90,calculated,exact
+M06090,P00947,2025-26,PREMIER_LEAGUE,starter,6,0,false,,,90,calculated,exact
 M05837,P00948,2022-23,PREMIER_LEAGUE,substitute,18,0,false,ON for Elanga 80',80,10,calculated,exact
 M05838,P00948,2022-23,PREMIER_LEAGUE,substitute,18,0,false,ON for Elanga 59',59,31,calculated,exact
 M05839,P00948,2022-23,PREMIER_LEAGUE,substitute,18,0,false,ON for Rashford 80',80,10,calculated,exact
@@ -71450,6 +71510,8 @@ M06039,P00948,2025-26,PREMIER_LEAGUE,starter,18,0,false,,,90,calculated,exact
 M06040,P00948,2025-26,PREMIER_LEAGUE,starter,18,1,false,,,90,calculated,exact
 M06041,P00948,2025-26,PREMIER_LEAGUE,starter,18,0,false,,,90,calculated,exact
 M06043,P00948,2025-26,PREMIER_LEAGUE,starter,18,0,false,,,81,calculated,exact
+M06089,P00948,2024-25,PREMIER_LEAGUE,substitute,18,0,false,ON for Ugarte 69',69,21,calculated,exact
+M06090,P00948,2025-26,PREMIER_LEAGUE,starter,18,0,false,,,74,calculated,exact
 M05839,P00949,2022-23,PREMIER_LEAGUE,starter,21,1,false,,,58,calculated,exact
 M05840,P00949,2022-23,UEFA_CUP,starter,21,0,false,,,71,calculated,exact
 M05841,P00949,2022-23,UEFA_CUP,starter,21,0,false,,,90,calculated,exact
@@ -71664,6 +71726,8 @@ M06060,P00952,2026-27,PREMIER_LEAGUE,starter,37,0,false,,,87,calculated,exact
 M06061,P00952,2026-27,EUROPEAN_CUP,starter,37,0,false,,,90,calculated,at_least
 M06062,P00952,2026-27,PREMIER_LEAGUE,starter,37,0,false,,,90,calculated,exact
 M06063,P00952,2026-27,PREMIER_LEAGUE,starter,37,0,false,,,90,calculated,exact
+M06088,P00952,2024-25,PREMIER_LEAGUE,substitute,37,0,false,ON for Garnacho 81',81,9,calculated,exact
+M06090,P00952,2025-26,PREMIER_LEAGUE,substitute,37,0,false,ON for Casemiro 74',74,16,calculated,exact
 M05860,P00953,2022-23,LEAGUE_CUP,substitute,28,0,false,ON for Elanga 84',84,6,calculated,at_least
 M05864,P00953,2022-23,LEAGUE_CUP,substitute,28,0,false,ON for Antony 71',71,19,calculated,at_least
 M05865,P00953,2022-23,FA_CUP,substitute,28,0,false,ON for Fernandes 68',68,22,calculated,at_least
@@ -71822,6 +71886,7 @@ M06059,P00956,2026-27,PREMIER_LEAGUE,substitute,7,0,false,ON for Tielemans 66',6
 M06060,P00956,2026-27,PREMIER_LEAGUE,substitute,7,0,false,ON for Tielemans 65',65,25,calculated,exact
 M06061,P00956,2026-27,EUROPEAN_CUP,substitute,7,0,false,ON for Mbeumo 90'+2,90,,unknown,
 M06062,P00956,2026-27,PREMIER_LEAGUE,substitute,7,0,false,ON for Tielemans 83',83,7,calculated,exact
+M06090,P00956,2025-26,PREMIER_LEAGUE,substitute,7,0,false,ON for Fernandes 61',61,29,calculated,exact
 M05896,P00957,2023-24,PREMIER_LEAGUE,starter,24,0,false,,,90,calculated,exact
 M05897,P00957,2023-24,PREMIER_LEAGUE,starter,24,0,false,,,90,calculated,exact
 M05898,P00957,2023-24,PREMIER_LEAGUE,starter,24,0,false,,,90,calculated,exact
@@ -71922,6 +71987,8 @@ M06001,P00957,2024-25,UEFA_CUP,starter,24,0,false,,,90,calculated,at_least
 M06003,P00957,2024-25,PREMIER_LEAGUE,starter,24,0,false,,,90,calculated,exact
 M06004,P00957,2024-25,UEFA_CUP,starter,24,0,false,,,90,calculated,at_least
 M06008,P00957,2025-26,LEAGUE_CUP,starter,24,0,false,,,120,calculated,exact
+M06088,P00957,2024-25,PREMIER_LEAGUE,starter,24,0,false,,,90,calculated,exact
+M06089,P00957,2024-25,PREMIER_LEAGUE,starter,24,0,false,,,90,calculated,exact
 M05899,P00958,2023-24,PREMIER_LEAGUE,substitute,11,0,false,ON for Martial 67',67,23,calculated,exact
 M05900,P00958,2023-24,PREMIER_LEAGUE,starter,11,0,false,,,64,calculated,exact
 M05901,P00958,2023-24,EUROPEAN_CUP,starter,11,1,false,,,81,calculated,exact
@@ -72015,6 +72082,8 @@ M06002,P00958,2024-25,PREMIER_LEAGUE,starter,9,0,false,,,90,calculated,exact
 M06003,P00958,2024-25,PREMIER_LEAGUE,starter,9,0,false,,,90,calculated,exact
 M06004,P00958,2024-25,UEFA_CUP,starter,9,0,false,,,71,calculated,exact
 M06005,P00958,2024-25,PREMIER_LEAGUE,starter,9,0,false,,,81,calculated,exact
+M06088,P00958,2024-25,PREMIER_LEAGUE,starter,9,0,false,,,58,calculated,exact
+M06089,P00958,2024-25,PREMIER_LEAGUE,starter,9,1,false,,,85,calculated,exact
 M05900,P00959,2023-24,PREMIER_LEAGUE,starter,15,0,false,,,85,calculated,exact
 M05901,P00959,2023-24,EUROPEAN_CUP,starter,15,0,false,,,90,calculated,at_least
 M05902,P00959,2023-24,PREMIER_LEAGUE,starter,15,0,false,,,79,calculated,exact
@@ -72108,6 +72177,8 @@ M05982,P00966,2024-25,UEFA_CUP,starter,43,0,false,,,46,calculated,exact
 M05989,P00966,2024-25,UEFA_CUP,substitute,43,0,false,ON for Zirkzee 88',88,2,calculated,at_least
 M05990,P00966,2024-25,PREMIER_LEAGUE,substitute,43,0,false,ON for Eriksen 76',76,14,calculated,exact
 M05991,P00966,2024-25,UEFA_CUP,substitute,43,0,false,ON for Casemiro 79',79,11,calculated,at_least
+M06088,P00966,2024-25,PREMIER_LEAGUE,substitute,43,0,false,ON for Ugarte 76',76,14,calculated,exact
+M06089,P00966,2024-25,PREMIER_LEAGUE,substitute,43,0,false,ON for Heaven 51',51,39,calculated,exact
 M05949,P00967,2024-25,PREMIER_LEAGUE,substitute,4,0,false,ON for Mazraoui 81',81,9,calculated,exact
 M05950,P00967,2024-25,PREMIER_LEAGUE,substitute,4,0,false,ON for Maguire 79',79,11,calculated,exact
 M05951,P00967,2024-25,PREMIER_LEAGUE,starter,4,0,false,,,69,calculated,exact
@@ -72166,6 +72237,8 @@ M06055,P00967,2026-27,EUROPEAN_CUP,starter,4,0,false,,,79,calculated,exact
 M06058,P00967,2026-27,EUROPEAN_CUP,substitute,4,0,false,ON for Maguire 88',88,2,calculated,at_least
 M06060,P00967,2026-27,PREMIER_LEAGUE,starter,4,0,false,,,90,calculated,exact
 M06063,P00967,2026-27,PREMIER_LEAGUE,starter,4,0,false,,,81,calculated,exact
+M06088,P00967,2024-25,PREMIER_LEAGUE,starter,4,0,false,,,58,calculated,exact
+M06089,P00967,2024-25,PREMIER_LEAGUE,starter,4,0,false,,,90,calculated,exact
 M05949,P00968,2024-25,PREMIER_LEAGUE,starter,3,0,false,,,81,calculated,exact
 M05950,P00968,2024-25,PREMIER_LEAGUE,starter,3,0,false,,,90,calculated,exact
 M05951,P00968,2024-25,PREMIER_LEAGUE,starter,3,0,false,,,90,calculated,exact
@@ -72251,6 +72324,8 @@ M06055,P00968,2026-27,EUROPEAN_CUP,starter,3,0,false,,,90,calculated,at_least
 M06059,P00968,2026-27,PREMIER_LEAGUE,starter,3,0,false,,,90,calculated,exact
 M06060,P00968,2026-27,PREMIER_LEAGUE,substitute,3,0,false,ON for Dorgu 65',65,25,calculated,exact
 M06061,P00968,2026-27,EUROPEAN_CUP,starter,3,0,false,,,64,calculated,exact
+M06088,P00968,2024-25,PREMIER_LEAGUE,starter,3,0,false,,,81,calculated,exact
+M06089,P00968,2024-25,PREMIER_LEAGUE,starter,3,0,false,,,90,calculated,exact
 M05949,P00969,2024-25,PREMIER_LEAGUE,substitute,11,1,false,ON for Mount 61',61,29,calculated,exact
 M05950,P00969,2024-25,PREMIER_LEAGUE,substitute,11,0,false,ON for Mount 45',45,45,calculated,exact
 M05951,P00969,2024-25,PREMIER_LEAGUE,starter,11,0,false,,,86,calculated,exact
@@ -72337,6 +72412,9 @@ M06060,P00969,2026-27,PREMIER_LEAGUE,substitute,11,0,false,ON for Cunha 46',46,4
 M06061,P00969,2026-27,EUROPEAN_CUP,starter,11,0,false,,,64,calculated,exact
 M06062,P00969,2026-27,PREMIER_LEAGUE,starter,11,0,false,,,63,calculated,exact
 M06063,P00969,2026-27,PREMIER_LEAGUE,starter,11,0,false,,,90,calculated,exact
+M06088,P00969,2024-25,PREMIER_LEAGUE,substitute,11,0,false,ON for Hojlund 58',58,32,calculated,exact
+M06089,P00969,2024-25,PREMIER_LEAGUE,substitute,11,0,false,ON for Eriksen 69',69,21,calculated,exact
+M06090,P00969,2025-26,PREMIER_LEAGUE,substitute,11,0,false,ON for Cunha 74',74,16,calculated,exact
 M05952,P00970,2024-25,PREMIER_LEAGUE,substitute,25,0,false,ON for Eriksen 73',73,17,calculated,exact
 M05953,P00970,2024-25,LEAGUE_CUP,starter,25,0,false,,,62,calculated,exact
 M05954,P00970,2024-25,PREMIER_LEAGUE,substitute,25,0,false,ON for Eriksen 76',76,14,calculated,exact
@@ -72403,6 +72481,9 @@ M06035,P00970,2025-26,PREMIER_LEAGUE,substitute,25,0,false,ON for Shaw 61',61,29
 M06036,P00970,2025-26,PREMIER_LEAGUE,substitute,25,0,false,ON for Casemiro 90'+1,90,,unknown,
 M06037,P00970,2025-26,PREMIER_LEAGUE,substitute,25,0,false,ON for Casemiro 82',82,8,calculated,exact
 M06038,P00970,2025-26,PREMIER_LEAGUE,starter,25,0,false,,,90,calculated,exact
+M06088,P00970,2024-25,PREMIER_LEAGUE,starter,25,0,false,,,76,calculated,exact
+M06089,P00970,2024-25,PREMIER_LEAGUE,starter,25,0,false,,,69,calculated,exact
+M06090,P00970,2025-26,PREMIER_LEAGUE,starter,25,0,false,,,84,calculated,exact
 M05969,P00971,2024-25,PREMIER_LEAGUE,substitute,15,0,false,ON for Maguire 59',59,31,calculated,exact
 M05970,P00971,2024-25,PREMIER_LEAGUE,starter,15,0,false,,,66,calculated,exact
 M05972,P00971,2024-25,PREMIER_LEAGUE,substitute,15,0,false,ON for de Ligt 79',79,11,calculated,exact
@@ -72482,6 +72563,8 @@ M06060,P00971,2026-27,PREMIER_LEAGUE,starter,15,0,true,,,,unknown,
 M06061,P00971,2026-27,EUROPEAN_CUP,starter,15,0,false,,,90,calculated,at_least
 M06062,P00971,2026-27,PREMIER_LEAGUE,starter,15,0,false,,,90,calculated,exact
 M06063,P00971,2026-27,PREMIER_LEAGUE,starter,15,0,false,,,90,calculated,exact
+M06088,P00971,2024-25,PREMIER_LEAGUE,substitute,15,0,false,ON for de Ligt 58',58,32,calculated,exact
+M06090,P00971,2025-26,PREMIER_LEAGUE,substitute,15,0,false,ON for Heaven 61',61,29,calculated,exact
 M05984,P00972,2024-25,FA_CUP,starter,13,0,false,,,46,calculated,exact
 M05985,P00972,2024-25,PREMIER_LEAGUE,starter,13,0,false,,,90,calculated,exact
 M05986,P00972,2024-25,PREMIER_LEAGUE,starter,13,0,false,,,90,calculated,exact
@@ -72540,6 +72623,7 @@ M06060,P00972,2026-27,PREMIER_LEAGUE,starter,13,0,false,,,65,calculated,exact
 M06061,P00972,2026-27,EUROPEAN_CUP,substitute,13,0,false,ON for Zirkzee 64',64,26,calculated,at_least
 M06062,P00972,2026-27,PREMIER_LEAGUE,starter,13,0,false,,,70,calculated,exact
 M06063,P00972,2026-27,PREMIER_LEAGUE,starter,13,0,false,,,46,calculated,exact
+M06090,P00972,2025-26,PREMIER_LEAGUE,starter,13,0,false,,,90,calculated,exact
 M05985,P00973,2024-25,PREMIER_LEAGUE,substitute,56,0,false,ON for Casemiro 90'+1,90,,unknown,
 M05986,P00973,2024-25,PREMIER_LEAGUE,substitute,56,0,false,ON for Hojlund 70',70,20,calculated,exact
 M05988,P00973,2024-25,FA_CUP,substitute,56,0,false,ON for Hojlund 68',68,52,calculated,exact
@@ -72547,6 +72631,7 @@ M05997,P00973,2024-25,PREMIER_LEAGUE,substitute,56,0,false,ON for Hojlund 70',70
 M05998,P00973,2024-25,PREMIER_LEAGUE,substitute,56,0,false,ON for Mazraoui 75',75,15,calculated,exact
 M06000,P00973,2024-25,PREMIER_LEAGUE,starter,56,0,false,,,90,calculated,exact
 M06005,P00973,2024-25,PREMIER_LEAGUE,substitute,56,0,false,ON for Hojlund 81',81,9,calculated,exact
+M06089,P00973,2024-25,PREMIER_LEAGUE,substitute,56,0,false,ON for Hojlund 85',85,5,calculated,exact
 M05988,P00974,2024-25,FA_CUP,substitute,26,0,false,ON for Maguire 90',90,30,calculated,exact
 M05990,P00974,2024-25,PREMIER_LEAGUE,substitute,26,0,false,ON for Yoro 46',46,44,calculated,exact
 M05991,P00974,2024-25,UEFA_CUP,starter,26,0,false,,,90,calculated,at_least
@@ -72578,6 +72663,8 @@ M06057,P00974,2026-27,PREMIER_LEAGUE,substitute,26,0,false,ON for Santos 66',66,
 M06058,P00974,2026-27,EUROPEAN_CUP,starter,26,0,false,,,75,calculated,exact
 M06059,P00974,2026-27,PREMIER_LEAGUE,substitute,26,0,false,ON for Maguire 46',46,44,calculated,exact
 M06063,P00974,2026-27,PREMIER_LEAGUE,substitute,26,0,false,ON for de Ligt 81',81,9,calculated,exact
+M06089,P00974,2024-25,PREMIER_LEAGUE,starter,26,0,false,,,51,calculated,exact
+M06090,P00974,2025-26,PREMIER_LEAGUE,starter,26,0,false,,,61,calculated,exact
 M05995,P00975,2024-25,PREMIER_LEAGUE,starter,41,0,false,,,55,calculated,exact
 M05996,P00975,2024-25,UEFA_CUP,substitute,41,0,false,ON for Dorgu 100',100,20,calculated,exact
 M05997,P00975,2024-25,PREMIER_LEAGUE,starter,41,0,false,,,90,calculated,exact
@@ -72586,6 +72673,7 @@ M06001,P00975,2024-25,UEFA_CUP,substitute,41,0,false,ON for Lindelof 81',81,9,ca
 M06002,P00975,2024-25,PREMIER_LEAGUE,starter,41,0,false,,,90,calculated,exact
 M06048,P00975,2026-27,EUROPEAN_CUP,substitute,41,0,false,ON for Dorgu 72',72,18,calculated,at_least
 M06055,P00975,2026-27,EUROPEAN_CUP,substitute,41,0,false,ON for de Ligt 79',79,11,calculated,at_least
+M06089,P00975,2024-25,PREMIER_LEAGUE,substitute,41,0,false,ON for Garnacho 69',69,21,calculated,exact
 M05997,P00976,2024-25,PREMIER_LEAGUE,starter,55,0,false,,,90,calculated,exact
 M06000,P00976,2024-25,PREMIER_LEAGUE,starter,55,0,false,,,76,calculated,exact
 M06008,P00976,2025-26,LEAGUE_CUP,starter,33,0,false,,,46,calculated,exact
@@ -72642,6 +72730,7 @@ M06059,P00977,2026-27,PREMIER_LEAGUE,starter,10,0,false,,,90,calculated,exact
 M06060,P00977,2026-27,PREMIER_LEAGUE,starter,10,0,false,,,46,calculated,exact
 M06062,P00977,2026-27,PREMIER_LEAGUE,substitute,10,0,false,ON for Zirkzee 63',63,27,calculated,exact
 M06063,P00977,2026-27,PREMIER_LEAGUE,substitute,10,0,false,ON for Diallo 61',61,29,calculated,exact
+M06090,P00977,2025-26,PREMIER_LEAGUE,starter,10,0,false,,,74,calculated,exact
 M06006,P00978,2025-26,PREMIER_LEAGUE,starter,19,0,false,,,90,calculated,exact
 M06007,P00978,2025-26,PREMIER_LEAGUE,starter,19,0,false,,,90,calculated,exact
 M06008,P00978,2025-26,LEAGUE_CUP,substitute,19,1,false,ON for Dorgu 46',46,74,calculated,exact
@@ -72732,6 +72821,7 @@ M06047,P00979,2026-27,PREMIER_LEAGUE,substitute,30,1,false,ON for Cunha 70',70,2
 M06048,P00979,2026-27,EUROPEAN_CUP,starter,30,1,false,,,64,calculated,exact
 M06049,P00979,2026-27,PREMIER_LEAGUE,substitute,30,0,false,ON for Tielemans 67',67,23,calculated,exact
 M06050,P00979,2026-27,LEAGUE_CUP,starter,30,0,false,,,66,calculated,exact
+M06090,P00979,2025-26,PREMIER_LEAGUE,starter,30,2,false,,,90,calculated,exact
 M06013,P00980,2025-26,PREMIER_LEAGUE,starter,31,0,false,,,90,calculated,exact
 M06014,P00980,2025-26,PREMIER_LEAGUE,starter,31,0,false,,,90,calculated,exact
 M06015,P00980,2025-26,PREMIER_LEAGUE,starter,31,0,false,,,90,calculated,exact
@@ -72782,6 +72872,7 @@ M06060,P00980,2026-27,PREMIER_LEAGUE,starter,1,0,false,,,90,calculated,exact
 M06061,P00980,2026-27,EUROPEAN_CUP,starter,1,0,false,,,90,calculated,at_least
 M06062,P00980,2026-27,PREMIER_LEAGUE,starter,1,0,false,,,90,calculated,exact
 M06063,P00980,2026-27,PREMIER_LEAGUE,starter,1,0,false,,,90,calculated,exact
+M06090,P00980,2025-26,PREMIER_LEAGUE,starter,31,0,false,,,90,calculated,exact
 M06023,P00981,2025-26,PREMIER_LEAGUE,substitute,38,0,false,ON for Šeško 73',73,17,calculated,exact
 M06024,P00981,2025-26,PREMIER_LEAGUE,substitute,38,0,false,ON for Mount 46',46,44,calculated,exact
 M06025,P00981,2025-26,PREMIER_LEAGUE,substitute,38,0,false,ON for Zirkzee 46',46,44,calculated,exact
@@ -72797,6 +72888,7 @@ M06058,P00982,2026-27,EUROPEAN_CUP,substitute,31,0,false,ON for Diallo 75',75,15
 M06059,P00982,2026-27,PREMIER_LEAGUE,substitute,31,0,false,ON for Diallo 66',66,24,calculated,exact
 M06061,P00982,2026-27,EUROPEAN_CUP,substitute,31,0,false,ON for Diallo 77',77,13,calculated,at_least
 M06062,P00982,2026-27,PREMIER_LEAGUE,substitute,31,0,false,ON for Dorgu 70',70,20,calculated,exact
+M06090,P00982,2025-26,PREMIER_LEAGUE,substitute,61,0,false,ON for Ugarte 84',84,6,calculated,exact
 M06025,P00983,2025-26,PREMIER_LEAGUE,substitute,70,0,false,ON for Ugarte 75',75,15,calculated,exact
 M06031,P00984,2025-26,PREMIER_LEAGUE,substitute,39,0,false,ON for Mainoo 90+2',2,0,calculated,exact
 M06044,P00984,2025-26,PREMIER_LEAGUE,substitute,39,0,false,ON for Mount 74',74,16,calculated,exact

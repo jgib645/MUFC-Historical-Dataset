@@ -83,10 +83,10 @@
  ],
  "comparison_summary": [
   {
-   "season_page agree": 10717,
-   "player_page agree": 7497,
-   "player_page differ": 274,
-   "season_page differ": 246
+   "season_page agree": 10837,
+   "player_page agree": 7599,
+   "player_page differ": 172,
+   "season_page differ": 126
   }
  ],
  "mufcinfo_players_not_found_in_wiki_season_table": [
@@ -95,11 +95,11 @@
   "1948-49 P00456 Jimmy Hanlon",
   "1956-57 P00527 David Gaskell",
   "1957-58 P00531 Ernest Jones",
-  "2014-15 P00842 Javier Hernández",
   "2014-15 P00817 Luis Nani",
-  "2024-25 P00953 Facundo Pellistri",
+  "2014-15 P00842 Javier Hernández",
   "2024-25 P00939 Jadon Sancho",
-  "2024-25 P00965 Ethan Wheatley"
+  "2024-25 P00965 Ethan Wheatley",
+  "2024-25 P00953 Facundo Pellistri"
  ],
  "match_status_counts": [
   {
@@ -197,11 +197,22 @@
  "captaincy_added_from_wikipedia": [
   {
    "seasonal_captain": 12,
+   "secondary_captain_note": 16,
    "seasonal_vice_captain": 16
   }
  ],
  "seasons_still_without_captain": [
   "1886-87",
   "1939-40"
- ]
+ ],
+ "yellow_cards_two_wiki_rows_differ": [
+  "P00822 2008-09",
+  "P00822 2010-11",
+  "P00822 2009-10"
+ ],
+ "secondary_source_summary": {
+  "yellow_cards_filled": 666,
+  "player_seasons_corroborated": 2262,
+  "player_seasons_with_resolved_conflict": 139
+ }
 }

@@ -106,6 +106,13 @@ COMPS = {
     "Intercontinental Cup": ("INTERCONTINENTAL_CUP", "Intercontinental Cup", "cup", "international", "UEFA and CONMEBOL", "1968-69", "1999-00"),
     "Club World Cup": ("CLUB_WORLD_CUP", "FIFA Club World Cup", "cup", "international", "FIFA", "1999-00", None),
     "World Clubs Cup": ("CLUB_WORLD_CUP", "FIFA Club World Cup", "cup", "international", "FIFA", "1999-00", None),
+    # Competitions MUFCInfo does not cover; matches from mufc1878.com (owner request 2026-12-05). Years and
+    # governing bodies from the Wikipedia competition articles; None where the article does not name one.
+    "Watney Cup": ("WATNEY_CUP", "Watney Cup (Watney Mann Invitation Cup)", "preseason_trophy", "domestic", None, "1970-71", "1973-74"),
+    "Anglo-Italian Cup": ("ANGLO_ITALIAN_CUP", "Anglo-Italian Cup", "cup", "european", None, "1969-70", "1995-96"),
+    "Screen Sports Super Cup": ("FOOTBALL_LEAGUE_SUPER_CUP", "Football League Super Cup (Screen Sport Super Cup)", "cup", "domestic", "The Football League", "1985-86", "1985-86"),
+    "Football League Centenary Tournament": ("CENTENARY_TROPHY", "Football League Centenary Trophy", "cup", "domestic", "The Football League", "1988-89", "1988-89"),
+    "Lancashire Cup": ("LANCASHIRE_CUP", "Lancashire Senior Cup", "cup", "domestic", "Lancashire FA", "1879-80", None),
 }
 CODEMETA = {v[0]: v for v in COMPS.values()}
 # Season-table column group per competition code (to cross-check match lists)
@@ -239,6 +246,15 @@ MATCH_URL = "https://www.mufcinfo.com/manupag/match_data/match_sql.php?my_match_
 # ---- match register (Part 7 thread) + line-ups -----------------------------
 P7 = os.environ.get("MUFC_MATCH_DIR", "/mnt/project-files/data_exchange/part7_published")
 MATCH_BY_DATE = {r["match_date"]: r for r in csv.DictReader(open(os.path.join(P7, "mufc_matches.csv"), encoding="utf-8"))}
+for _r in MATCH_BY_DATE.values():
+    if _r["raw_competition_name"] in COMPS and COMPS[_r["raw_competition_name"]][0] != _r["competition_code"]:
+        REPORT["competition_code_mismatch"].append(f"{_r['match_id']} {_r['raw_competition_name']} -> {_r['competition_code']}")
+    COMPS.setdefault(_r["raw_competition_name"], CODEMETA.get(_r["competition_code"]) or (_r["competition_code"], _r["raw_competition_name"], None, "domestic", None, "1886-87", None))
+
+
+def counted(m):
+    """Matches that count toward club records: played or awarded, and competitive (Part 7 rules)."""
+    return m["match_status"] in ("played", "awarded") and m["counts_as_competitive"] == "true"
 # Owner ruling 2026-12-04: the trophy room is the authority for title seasons. MUFCInfo's trophy room lists
 # the 1908 Charity Shield (drawn 27 Apr 1908, replay won 29 Aug 1908) as 1908/09.
 SEASON_OVERRIDE = {"1908-04-27": "1908-09", "1908-08-29": "1908-09"}
@@ -250,7 +266,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from minutes import minutes_for_match  # noqa: E402
 LINEUPS = collections.defaultdict(list)   # slug -> [(match_row, entry)]
 unmatched_lineup = collections.Counter()
-for line in open(os.environ.get("MUFC_LINEUPS", "/mnt/project-files/data_exchange/mufcinfo_matches.jsonl"), encoding="utf-8"):
+_LINES = [ln for path in os.environ.get("MUFC_LINEUPS", "/mnt/project-files/data_exchange/mufcinfo_matches.jsonl").split(os.pathsep)
+          for ln in open(path, encoding="utf-8")]
+for line in _LINES:
     m = json.loads(line)
     mr = MATCH_BY_DATE.get(m["source_match_date"])
     if mr is None:
@@ -653,7 +671,7 @@ TITLES = TROPHY
 won = collections.defaultdict(set)
 WIN_DATE = {}
 LAST_MATCH = {}
-for mr in MATCH_BY_DATE.values():
+for mr in filter(counted, MATCH_BY_DATE.values()):
     k = (mr["competition_code"], mr["season_id"])
     if k not in LAST_MATCH or mr["match_date"] > LAST_MATCH[k]["match_date"]:
         LAST_MATCH[k] = mr
@@ -749,7 +767,7 @@ for (code, sid), mr in sorted(LAST_MATCH.items(), key=lambda kv: (kv[0][1], kv[0
     else:
         outcome = "eliminated"
     fmt = "group_and_knockout" if any(stage_of(m["raw_round_name"]) in ("group_stage", "second_group_stage", "league_phase")
-                                      for m in MATCH_BY_DATE.values() if m["competition_code"] == code and m["season_id"] == sid) else "knockout"
+                                      for m in filter(counted, MATCH_BY_DATE.values()) if m["competition_code"] == code and m["season_id"] == sid) else "knockout"
     shared = code == "CHARITY_SHIELD" and sid in SHARED
     row = {"season_id": sid, "competition_code": code, "competition_format": fmt, "progress_outcome": outcome,
            "progress_outcome_status": "calculated", "stage_reached": "final" if code in ("CHARITY_SHIELD", "UEFA_SUPER_CUP") else st,
@@ -1078,7 +1096,7 @@ def next_day(d):
     return (dt.date.fromisoformat(d) + dt.timedelta(days=1)).isoformat()
 
 
-home = sorted((m for m in MATCH_BY_DATE.values() if m["venue_type"] == "home" and m["ground_name"]), key=lambda m: m["match_date"])
+home = sorted((m for m in MATCH_BY_DATE.values() if counted(m) and m["venue_type"] == "home" and m["ground_name"]), key=lambda m: m["match_date"])
 runs = []
 for m in home:
     if runs and runs[-1]["g"] == m["ground_name"]:
