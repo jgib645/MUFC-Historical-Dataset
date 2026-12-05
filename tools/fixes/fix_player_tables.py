@@ -5,7 +5,8 @@ Edits the CSVs in place and is idempotent (each fix checks whether it is already
 
 1. competitions.csv: add the four codes used by the 1880-1902 matches (FOOTBALL_ALLIANCE, THE_COMBINATION,
    MANCHESTER_SENIOR_CUP, FRIENDLY).
-2. mufc_seasons.csv: add the eight seasons that matches use but the table lacks, and replace the pre-1892 note
+   It also adds the five wartime competition codes used by tools/wartime_matches/build.py.
+2. mufc_seasons.csv: add the seasons that matches use but the table lacks, and replace the pre-1892 note
    "only FA Cup matches are recorded as competitive" (owner ruling 2026-12-05: Alliance and Combination are official leagues).
 3. Stoppage-time goals: goal times written 90'+2' were counted as two goals. Correct the six affected player-match rows
    and the competition, season, breakdown and finals rows built from them.
@@ -27,6 +28,12 @@ NEW_COMPS = [
     ('THE_COMBINATION', 'The Combination', 'The Combination', 'league', 'domestic', 'The Combination', '1888-89', '1910-11'),
     ('MANCHESTER_SENIOR_CUP', 'Manchester Senior Cup', 'Manchester and District Senior Cup', 'cup', 'domestic', 'Manchester FA', '1884-85', ''),
     ('FRIENDLY', 'Friendly', 'Friendly match', 'other', 'domestic', '', '1878-79', ''),
+    # Wartime competitions (owner ruling 2026-12-05: kept, not official; see README_WARTIME.md)
+    ('WARTIME_LANCASHIRE_PRINCIPAL', 'Lancashire Section Principal Tournament', 'Football League Lancashire Section (Principal Tournament)', 'league', 'domestic', 'The Football League', '1915-16', '1918-19'),
+    ('WARTIME_LANCASHIRE_SUBSIDIARY', 'Lancashire Section Subsidiary Tournament', 'Football League Lancashire Section (Subsidiary Tournament)', 'league', 'domestic', 'The Football League', '1915-16', '1918-19'),
+    ('WARTIME_REGIONAL_LEAGUE', 'War League Western Division|War League North Regional League|War League North Regional League First Championship', 'Football League War League (regional)', 'league', 'domestic', 'The Football League', '1939-40', '1945-46'),
+    ('WARTIME_LEAGUE_SECOND_CHAMPIONSHIP', 'War League North Regional League Second Championship', 'Football League North, Second Championship', 'league', 'domestic', 'The Football League', '1941-42', '1944-45'),
+    ('WAR_LEAGUE_CUP', 'War League Cup', 'Football League War Cup', 'cup', 'domestic', 'The Football League', '1939-40', '1940-41'),
 ]
 
 def fix_competitions(d):
@@ -54,9 +61,11 @@ def fix_seasons(d, matches):
                      'end_date': '', 'end_date_status': '', 'identity_code': 'MANCHESTER_UNITED' if y >= 1902 else 'NEWTON_HEATH_LYR',
                      'primary_ground_code': '', 'primary_ground_code_status': '', 'league_competition_code': '',
                      'league_competition_code_status': 'not_applicable', 'league_tier': '', 'league_tier_status': 'not_applicable',
-                     'season_note': 'Wartime season: only the Lancashire Cup match(es) in mufc_matches are recorded; not competitive.'
+                     'season_note': 'Wartime season: regional wartime football, kept but not official (owner ruling 2026-12-05).'
                      if wartime else PRE_LEAGUE_NOTE, 'needs_review': 'true'}); n += 1
     for r in rows:
+        if r['season_note'].startswith('Wartime season: only the Lancashire Cup'):
+            r['season_note'] = 'Wartime season: regional wartime football, kept but not official (owner ruling 2026-12-05).'
         if r['season_note'] == OLD_NOTE:
             r['season_note'] = PRE_LEAGUE_NOTE
         if r['season_id'] in LEAGUE_BEFORE_FL:

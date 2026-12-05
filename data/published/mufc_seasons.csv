@@ -32,6 +32,10 @@ season_id,season_type,start_date,start_date_status,end_date,end_date_status,iden
 1912-13,regular,,,,,MANCHESTER_UNITED,,,FIRST_DIV,observed,1,observed,,false
 1913-14,regular,,,,,MANCHESTER_UNITED,,,FIRST_DIV,observed,1,observed,,false
 1914-15,regular,,,,,MANCHESTER_UNITED,,,FIRST_DIV,observed,1,observed,,false
+1915-16,wartime,,,,,MANCHESTER_UNITED,,,,not_applicable,,not_applicable,"Wartime season: regional wartime football, kept but not official (owner ruling 2026-12-05).",true
+1916-17,wartime,,,,,MANCHESTER_UNITED,,,,not_applicable,,not_applicable,"Wartime season: regional wartime football, kept but not official (owner ruling 2026-12-05).",true
+1917-18,wartime,,,,,MANCHESTER_UNITED,,,,not_applicable,,not_applicable,"Wartime season: regional wartime football, kept but not official (owner ruling 2026-12-05).",true
+1918-19,wartime,,,,,MANCHESTER_UNITED,,,,not_applicable,,not_applicable,"Wartime season: regional wartime football, kept but not official (owner ruling 2026-12-05).",true
 1919-20,regular,,,,,MANCHESTER_UNITED,,,FIRST_DIV,observed,1,observed,,false
 1920-21,regular,,,,,MANCHESTER_UNITED,,,FIRST_DIV,observed,1,observed,,false
 1921-22,regular,,,,,MANCHESTER_UNITED,,,FIRST_DIV,observed,1,observed,,false
@@ -53,8 +57,11 @@ season_id,season_type,start_date,start_date_status,end_date,end_date_status,iden
 1937-38,regular,,,,,MANCHESTER_UNITED,,,SECOND_DIV,observed,2,observed,,false
 1938-39,regular,,,,,MANCHESTER_UNITED,,,FIRST_DIV,observed,1,observed,,false
 1939-40,abandoned,,,,,MANCHESTER_UNITED,,,FIRST_DIV,observed,1,observed,,false
-1942-43,wartime,,,,,MANCHESTER_UNITED,,,,not_applicable,,not_applicable,Wartime season: only the Lancashire Cup match(es) in mufc_matches are recorded; not competitive.,true
-1943-44,wartime,,,,,MANCHESTER_UNITED,,,,not_applicable,,not_applicable,Wartime season: only the Lancashire Cup match(es) in mufc_matches are recorded; not competitive.,true
+1940-41,wartime,,,,,MANCHESTER_UNITED,,,,not_applicable,,not_applicable,"Wartime season: regional wartime football, kept but not official (owner ruling 2026-12-05).",true
+1941-42,wartime,,,,,MANCHESTER_UNITED,,,,not_applicable,,not_applicable,"Wartime season: regional wartime football, kept but not official (owner ruling 2026-12-05).",true
+1942-43,wartime,,,,,MANCHESTER_UNITED,,,,not_applicable,,not_applicable,"Wartime season: regional wartime football, kept but not official (owner ruling 2026-12-05).",true
+1943-44,wartime,,,,,MANCHESTER_UNITED,,,,not_applicable,,not_applicable,"Wartime season: regional wartime football, kept but not official (owner ruling 2026-12-05).",true
+1944-45,wartime,,,,,MANCHESTER_UNITED,,,,not_applicable,,not_applicable,"Wartime season: regional wartime football, kept but not official (owner ruling 2026-12-05).",true
 1945-46,regular,,,,,MANCHESTER_UNITED,,,,unknown,,unknown,,false
 1946-47,regular,,,,,MANCHESTER_UNITED,,,FIRST_DIV,observed,1,observed,,false
 1947-48,regular,,,,,MANCHESTER_UNITED,,,FIRST_DIV,observed,1,observed,,false

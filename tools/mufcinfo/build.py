@@ -118,6 +118,12 @@ COMPS = {
     "The Combination": ("THE_COMBINATION", "The Combination", "league", "domestic", "The Combination", "1888-89", "1910-11"),
     "Manchester Senior Cup": ("MANCHESTER_SENIOR_CUP", "Manchester and District Senior Cup", "cup", "domestic", "Manchester FA", "1884-85", None),
     "Friendly": ("FRIENDLY", "Friendly match", "other", "domestic", None, "1878-79", None),
+    # Wartime competitions (tools/wartime_matches in the match stack; kept but not official, owner ruling 2026-12-05).
+    "Lancashire Section Principal Tournament": ("WARTIME_LANCASHIRE_PRINCIPAL", "Football League Lancashire Section (Principal Tournament)", "league", "domestic", "The Football League", "1915-16", "1918-19"),
+    "Lancashire Section Subsidiary Tournament": ("WARTIME_LANCASHIRE_SUBSIDIARY", "Football League Lancashire Section (Subsidiary Tournament)", "league", "domestic", "The Football League", "1915-16", "1918-19"),
+    "War League North Regional League": ("WARTIME_REGIONAL_LEAGUE", "Football League War League (regional)", "league", "domestic", "The Football League", "1939-40", "1945-46"),
+    "War League North Regional League Second Championship": ("WARTIME_LEAGUE_SECOND_CHAMPIONSHIP", "Football League North, Second Championship", "league", "domestic", "The Football League", "1941-42", "1944-45"),
+    "War League Cup": ("WAR_LEAGUE_CUP", "Football League War Cup", "cup", "domestic", "The Football League", "1939-40", "1940-41"),
 }
 CODEMETA = {v[0]: v for v in COMPS.values()}
 # Season-table column group per competition code (to cross-check match lists)

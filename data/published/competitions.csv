@@ -22,3 +22,8 @@ FOOTBALL_ALLIANCE,Football Alliance,Football Alliance,league,observed,domestic,c
 THE_COMBINATION,The Combination,The Combination,league,observed,domestic,club,,,The Combination,observed,1888-89,1910-11
 MANCHESTER_SENIOR_CUP,Manchester Senior Cup,Manchester and District Senior Cup,cup,observed,domestic,club,,,Manchester FA,observed,1884-85,
 FRIENDLY,Friendly,Friendly match,other,observed,domestic,club,,,,not_applicable,1878-79,
+WARTIME_LANCASHIRE_PRINCIPAL,Lancashire Section Principal Tournament,Football League Lancashire Section (Principal Tournament),league,observed,domestic,club,,,The Football League,observed,1915-16,1918-19
+WARTIME_LANCASHIRE_SUBSIDIARY,Lancashire Section Subsidiary Tournament,Football League Lancashire Section (Subsidiary Tournament),league,observed,domestic,club,,,The Football League,observed,1915-16,1918-19
+WARTIME_REGIONAL_LEAGUE,War League Western Division|War League North Regional League|War League North Regional League First Championship,Football League War League (regional),league,observed,domestic,club,,,The Football League,observed,1939-40,1945-46
+WARTIME_LEAGUE_SECOND_CHAMPIONSHIP,War League North Regional League Second Championship,"Football League North, Second Championship",league,observed,domestic,club,,,The Football League,observed,1941-42,1944-45
+WAR_LEAGUE_CUP,War League Cup,Football League War Cup,cup,observed,domestic,club,,,The Football League,observed,1939-40,1940-41
