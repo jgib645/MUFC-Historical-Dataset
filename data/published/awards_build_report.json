@@ -59,7 +59,7 @@
   "AW083 Golden_Boy_(award): 3",
   "AW084 Bravo_Award: 2",
   "AW085 Onze_d'Or: 3",
-  "AW085 Onze_d'Or: 11",
+  "AW085 Onze_d'Or: 6",
   "AW086 UEFA_Women's_Player_of_the_Year_Award: 2",
   "AW100 FIFA_World_Player_of_the_Year: 4",
   "AW101 FIFA_Ballon_d'Or: 0",
@@ -87,12 +87,17 @@
   "AW052 2001-02 Wayne Rooney",
   "AW085 1997-98 Fabien Barthez",
   "AW085 2000-01 Michael Owen",
-  "AW085 2011-12 Radamel Falcao"
+  "AW085 2010-11 Cristiano Ronaldo",
+  "AW085 2011-12 Cristiano Ronaldo (3)",
+  "AW085 2011-12 Radamel Falcao",
+  "AW085 2014-15 Paul Pogba",
+  "AW085 2016-17 Cristiano Ronaldo (2)",
+  "AW085 2017-18 Cristiano Ronaldo (2)"
  ],
  "counts": [
-  "awards rows 728",
+  "awards rows 733",
   "potm rows 85",
   "coverage rows 2831",
-  "needs_review 8"
+  "needs_review 9"
  ]
 }

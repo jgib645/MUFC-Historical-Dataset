@@ -89,10 +89,17 @@ def staff_at_club(sid, season):
     y0, y1 = season[:4], str(int(season[:4]) + 1)
     return "true" if any(a <= y1 and b >= y0 for a, b in tenures[sid]) else "false"
 
+played = collections.defaultdict(set)
+for r in csv.DictReader(open(f"{REPO}/data/published/mufc_seasonal_stats.csv", encoding="utf-8")):
+    played[r["canonical_player_id"]].add(r["season_id"])
+
 def at_club(pid, season):
+    """true = played for United that season; unknown = inside the United span but no appearance
+    (e.g. between two spells or injured); false = outside the span."""
     p = players.get(pid)
     if not p or not season: return "unknown"
-    return "true" if p["mufc_first_season"] <= season <= (p["mufc_last_season"] or "9999") else "false"
+    if season in played.get(pid, ()): return "true"
+    return "unknown" if p["mufc_first_season"] <= season <= (p["mufc_last_season"] or "9999") else "false"
 
 RESULT_BY_RANK = {"1": "winner", "1st": "winner", "2": "second", "2nd": "second", "3": "third", "3rd": "third"}
 def result_of(rank):
@@ -240,7 +247,7 @@ def run_spec(sp):
                     if cd is not None and cd < len(texts):
                         mid, mdate = match_for(texts[cd], season)
                 res = place_res or sp.get("result") or result_of(rank)
-                if sp.get("known_only") and pid and not sp.get("career") and at_club(pid, season) == "false":
+                if sp.get("known_only") and pid and not sp.get("career") and at_club(pid, season) != "true":
                     REPORT["dropped_not_at_club"].append(f"{sp['aw']} {season} {name}"); continue
                 if not pid and not sid and MU_RE.search(name):
                     recipient, method = "group", "group_award"; needs, why = "false", []
@@ -484,6 +491,47 @@ for m in matches:
                 recipient_link_method="mufcinfo_lineup", source="mufcinfo", source_url=d["source_url"],
                 needs_review="true" if inferred else "false", review_reason="inferred: nearest United player named before 'MOTM' in the note" if inferred else "",
                 notes="Who awarded it is not stated in the note.")
+
+# ---------------------------------------------------------------- tournament awards (national teams and Club World Cup)
+# (page, table header test, {column regex: (award_id, variant, result, position)}, month of the tournament)
+TOURN = [
+ ("FIFA_World_Cup_awards", lambda t: t["header"][:2] == ["World Cup", "Golden Ball"], {"^Golden Ball$": ("AW114", "Golden Ball", "winner", ""), "^Silver Ball$": ("AW114", "Golden Ball", "second", ""), "^Bronze Ball$": ("AW114", "Golden Ball", "third", "")}, 6),
+ ("FIFA_World_Cup_awards", lambda t: t["header"][:2] == ["World Cup", "FIFA Young Player"], {"^FIFA Young Player$": ("AW114", "Best Young Player", "winner", "")}, 6),
+ ("FIFA_World_Cup_awards", lambda t: t["header"][:2] == ["World Cup", "Goalkeepers"], {"^Goalkeepers$": ("AW114", "All-Star Team", "team_selection", "goalkeeper"), "^Defenders$": ("AW114", "All-Star Team", "team_selection", "defender"), "^Midfielders$": ("AW114", "All-Star Team", "team_selection", "midfielder"), "^Forwards$": ("AW114", "All-Star Team", "team_selection", "forward")}, 6),
+ ("FIFA_World_Cup_awards", lambda t: "Dream Team" in t["near"], {"^Goalkeeper$": ("AW114", "Dream Team (fan vote)", "team_selection", "goalkeeper"), "^Defenders$": ("AW114", "Dream Team (fan vote)", "team_selection", "defender"), "^Midfielders$": ("AW114", "Dream Team (fan vote)", "team_selection", "midfielder"), "^Forwards$": ("AW114", "Dream Team (fan vote)", "team_selection", "forward")}, 6),
+ ("FIFA_World_Cup_awards", lambda t: t["header"][:3] == ["World Cup", "Medium", "First place"], {"^First place$": ("AW114", "Golden Ball (contemporary selection, before FIFA's official award from 1982)", "winner", "")}, 6),
+ ("UEFA_European_Championship_awards", lambda t: t["near"] == "Top goalscorer", {"^Golden Boot$": ("AW115", "Top scorer", "winner", ""), "^Silver Boot$": ("AW115", "Top scorer", "second", ""), "^Bronze Boot$": ("AW115", "Top scorer", "third", "")}, 6),
+ ("UEFA_European_Championship_awards", lambda t: t["header"][:2] == ["Edition", "Goalkeepers"], {"^Goalkeepers$": ("AW115", "Team of the Tournament", "team_selection", "goalkeeper"), "^Defenders$": ("AW115", "Team of the Tournament", "team_selection", "defender"), "^Midfielders$": ("AW115", "Team of the Tournament", "team_selection", "midfielder"), "^Forwards$": ("AW115", "Team of the Tournament", "team_selection", "forward")}, 6),
+ ("UEFA_European_Championship_Player_of_the_Tournament", lambda t: t["near"] == "Player of the Tournament" and t["header"][:2] == ["Edition", "Player"], {"^Player$": ("AW115", "Player of the Tournament", "winner", "")}, 6),
+ ("FIFA_Club_World_Cup_awards", lambda t: t["near"] == "Golden Ball" and "Golden Ball" in t["header"], {"^Golden Ball$": ("AW107", "Golden Ball", "winner", ""), "^Silver Ball$": ("AW107", "Golden Ball", "second", ""), "^Bronze Ball$": ("AW107", "Golden Ball", "third", "")}, 12),
+]
+for page, sel, cmap, month in TOURN:
+    path = os.path.join(WIKI, page + ".html")
+    if not os.path.exists(path): continue
+    for t in wikitables.tables(path):
+        if not sel(t): continue
+        H = t["header"]
+        for texts, links in t["rows"]:
+            y = re.search(r"\b(19|20)\d\d\b", texts[0] if texts else "")
+            if not y: continue
+            year = int(y.group(0)); season = season_of_month(year, month)
+            medium = texts[1] if len(H) > 1 and H[1] == "Medium" else ""
+            if medium and "France Football" not in medium: continue
+            seen_here = set()
+            for ci, h in enumerate(H):
+                hit = next((v for pat, v in cmap.items() if re.search(pat, h)), None)
+                if not hit or ci >= len(links): continue
+                for l in links[ci]:
+                    pid = title2pid.get(l)
+                    if not pid or (pid, hit) in seen_here or at_club(pid, season) != "true": continue
+                    seen_here.add((pid, hit))
+                    aw, variant, res, pos = hit
+                    add(award_id=aw, award_variant=variant, season_id=season, season_id_status="calculated", award_year=str(year),
+                        canonical_player_id=pid, recipient_name=players[pid]["display_name"], recipient_link_method="wiki_link",
+                        result=res, position_in_award=pos, source_url=WIKI_URL + page,
+                        needs_review="true" if "contemporary" in variant else "false",
+                        review_reason="selection by France Football and L'Équipe, not an official FIFA award" if "contemporary" in variant else "",
+                        notes="United player at the time: appeared for United in the season containing the tournament.")
 
 for r in ROWS:
     if r["award_id"] == "AW041" and r["season_id"] < "2017-18":

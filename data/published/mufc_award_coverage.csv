@@ -2324,14 +2324,14 @@ AW085,2006-07,mufc_recipient,2,
 AW085,2007-08,mufc_recipient,2,
 AW085,2008-09,mufc_recipient,1,
 AW085,2009-10,no_mufc_recipient,0,
-AW085,2010-11,mufc_recipient,1,
-AW085,2011-12,mufc_recipient,1,
+AW085,2010-11,no_mufc_recipient,0,
+AW085,2011-12,no_mufc_recipient,0,
 AW085,2012-13,no_mufc_recipient,0,
 AW085,2013-14,no_mufc_recipient,0,
-AW085,2014-15,mufc_recipient,1,
+AW085,2014-15,no_mufc_recipient,0,
 AW085,2015-16,no_mufc_recipient,0,
-AW085,2016-17,mufc_recipient,1,
-AW085,2017-18,mufc_recipient,1,
+AW085,2016-17,no_mufc_recipient,0,
+AW085,2017-18,no_mufc_recipient,0,
 AW085,2018-19,no_mufc_recipient,0,
 AW085,2019-20,no_mufc_recipient,0,
 AW085,2020-21,no_mufc_recipient,0,
@@ -2466,7 +2466,7 @@ AW107,2004-05,no_mufc_recipient,0,
 AW107,2005-06,no_mufc_recipient,0,
 AW107,2006-07,no_mufc_recipient,0,
 AW107,2007-08,no_mufc_recipient,0,
-AW107,2008-09,no_mufc_recipient,0,
+AW107,2008-09,mufc_recipient,2,
 AW107,2009-10,no_mufc_recipient,0,
 AW107,2010-11,no_mufc_recipient,0,
 AW107,2011-12,no_mufc_recipient,0,
@@ -2644,165 +2644,165 @@ AW113,2022-23,no_mufc_recipient,0,
 AW113,2023-24,no_mufc_recipient,0,
 AW113,2024-25,no_mufc_recipient,0,
 AW113,2025-26,no_mufc_recipient,0,
-AW114,1929-30,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1930-31,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1931-32,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1932-33,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1933-34,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1934-35,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1935-36,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1936-37,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1937-38,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1938-39,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1939-40,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1945-46,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1946-47,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1947-48,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1948-49,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1949-50,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1950-51,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1951-52,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1952-53,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1953-54,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1954-55,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1955-56,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1956-57,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1957-58,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1958-59,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1959-60,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1960-61,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1961-62,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1962-63,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1963-64,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1964-65,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1965-66,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1966-67,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1967-68,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1968-69,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1969-70,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1970-71,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1971-72,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1972-73,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1973-74,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1974-75,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1975-76,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1976-77,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1977-78,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1978-79,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1979-80,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1980-81,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1981-82,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1982-83,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1983-84,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1984-85,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1985-86,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1986-87,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1987-88,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1988-89,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1989-90,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1990-91,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1991-92,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1992-93,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1993-94,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1994-95,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1995-96,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1996-97,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1997-98,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1998-99,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,1999-00,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2000-01,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2001-02,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2002-03,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2003-04,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2004-05,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2005-06,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2006-07,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2007-08,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2008-09,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2009-10,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2010-11,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2011-12,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2012-13,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2013-14,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2014-15,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2015-16,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2016-17,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2017-18,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2018-19,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2019-20,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2020-21,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2021-22,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2022-23,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2023-24,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2024-25,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW114,2025-26,not_collected,0,Tables mix official and retrospective media selections and have no club column; needs a manual pass to confirm which winners were United players at the time.
-AW115,1959-60,not_collected,0,Same issue as AW114.
-AW115,1960-61,not_collected,0,Same issue as AW114.
-AW115,1961-62,not_collected,0,Same issue as AW114.
-AW115,1962-63,not_collected,0,Same issue as AW114.
-AW115,1963-64,not_collected,0,Same issue as AW114.
-AW115,1964-65,not_collected,0,Same issue as AW114.
-AW115,1965-66,not_collected,0,Same issue as AW114.
-AW115,1966-67,not_collected,0,Same issue as AW114.
-AW115,1967-68,not_collected,0,Same issue as AW114.
-AW115,1968-69,not_collected,0,Same issue as AW114.
-AW115,1969-70,not_collected,0,Same issue as AW114.
-AW115,1970-71,not_collected,0,Same issue as AW114.
-AW115,1971-72,not_collected,0,Same issue as AW114.
-AW115,1972-73,not_collected,0,Same issue as AW114.
-AW115,1973-74,not_collected,0,Same issue as AW114.
-AW115,1974-75,not_collected,0,Same issue as AW114.
-AW115,1975-76,not_collected,0,Same issue as AW114.
-AW115,1976-77,not_collected,0,Same issue as AW114.
-AW115,1977-78,not_collected,0,Same issue as AW114.
-AW115,1978-79,not_collected,0,Same issue as AW114.
-AW115,1979-80,not_collected,0,Same issue as AW114.
-AW115,1980-81,not_collected,0,Same issue as AW114.
-AW115,1981-82,not_collected,0,Same issue as AW114.
-AW115,1982-83,not_collected,0,Same issue as AW114.
-AW115,1983-84,not_collected,0,Same issue as AW114.
-AW115,1984-85,not_collected,0,Same issue as AW114.
-AW115,1985-86,not_collected,0,Same issue as AW114.
-AW115,1986-87,not_collected,0,Same issue as AW114.
-AW115,1987-88,not_collected,0,Same issue as AW114.
-AW115,1988-89,not_collected,0,Same issue as AW114.
-AW115,1989-90,not_collected,0,Same issue as AW114.
-AW115,1990-91,not_collected,0,Same issue as AW114.
-AW115,1991-92,not_collected,0,Same issue as AW114.
-AW115,1992-93,not_collected,0,Same issue as AW114.
-AW115,1993-94,not_collected,0,Same issue as AW114.
-AW115,1994-95,not_collected,0,Same issue as AW114.
-AW115,1995-96,not_collected,0,Same issue as AW114.
-AW115,1996-97,not_collected,0,Same issue as AW114.
-AW115,1997-98,not_collected,0,Same issue as AW114.
-AW115,1998-99,not_collected,0,Same issue as AW114.
-AW115,1999-00,not_collected,0,Same issue as AW114.
-AW115,2000-01,not_collected,0,Same issue as AW114.
-AW115,2001-02,not_collected,0,Same issue as AW114.
-AW115,2002-03,not_collected,0,Same issue as AW114.
-AW115,2003-04,not_collected,0,Same issue as AW114.
-AW115,2004-05,not_collected,0,Same issue as AW114.
-AW115,2005-06,not_collected,0,Same issue as AW114.
-AW115,2006-07,not_collected,0,Same issue as AW114.
-AW115,2007-08,not_collected,0,Same issue as AW114.
-AW115,2008-09,not_collected,0,Same issue as AW114.
-AW115,2009-10,not_collected,0,Same issue as AW114.
-AW115,2010-11,not_collected,0,Same issue as AW114.
-AW115,2011-12,not_collected,0,Same issue as AW114.
-AW115,2012-13,not_collected,0,Same issue as AW114.
-AW115,2013-14,not_collected,0,Same issue as AW114.
-AW115,2014-15,not_collected,0,Same issue as AW114.
-AW115,2015-16,not_collected,0,Same issue as AW114.
-AW115,2016-17,not_collected,0,Same issue as AW114.
-AW115,2017-18,not_collected,0,Same issue as AW114.
-AW115,2018-19,not_collected,0,Same issue as AW114.
-AW115,2019-20,not_collected,0,Same issue as AW114.
-AW115,2020-21,not_collected,0,Same issue as AW114.
-AW115,2021-22,not_collected,0,Same issue as AW114.
-AW115,2022-23,not_collected,0,Same issue as AW114.
-AW115,2023-24,not_collected,0,Same issue as AW114.
-AW115,2024-25,not_collected,0,Same issue as AW114.
-AW115,2025-26,not_collected,0,Same issue as AW114.
+AW114,1929-30,no_mufc_recipient,0,
+AW114,1930-31,no_mufc_recipient,0,
+AW114,1931-32,no_mufc_recipient,0,
+AW114,1932-33,no_mufc_recipient,0,
+AW114,1933-34,no_mufc_recipient,0,
+AW114,1934-35,no_mufc_recipient,0,
+AW114,1935-36,no_mufc_recipient,0,
+AW114,1936-37,no_mufc_recipient,0,
+AW114,1937-38,no_mufc_recipient,0,
+AW114,1938-39,no_mufc_recipient,0,
+AW114,1939-40,no_mufc_recipient,0,
+AW114,1945-46,no_mufc_recipient,0,
+AW114,1946-47,no_mufc_recipient,0,
+AW114,1947-48,no_mufc_recipient,0,
+AW114,1948-49,no_mufc_recipient,0,
+AW114,1949-50,no_mufc_recipient,0,
+AW114,1950-51,no_mufc_recipient,0,
+AW114,1951-52,no_mufc_recipient,0,
+AW114,1952-53,no_mufc_recipient,0,
+AW114,1953-54,no_mufc_recipient,0,
+AW114,1954-55,no_mufc_recipient,0,
+AW114,1955-56,no_mufc_recipient,0,
+AW114,1956-57,no_mufc_recipient,0,
+AW114,1957-58,no_mufc_recipient,0,
+AW114,1958-59,no_mufc_recipient,0,
+AW114,1959-60,no_mufc_recipient,0,
+AW114,1960-61,no_mufc_recipient,0,
+AW114,1961-62,no_mufc_recipient,0,
+AW114,1962-63,no_mufc_recipient,0,
+AW114,1963-64,no_mufc_recipient,0,
+AW114,1964-65,no_mufc_recipient,0,
+AW114,1965-66,mufc_recipient,1,
+AW114,1966-67,no_mufc_recipient,0,
+AW114,1967-68,no_mufc_recipient,0,
+AW114,1968-69,no_mufc_recipient,0,
+AW114,1969-70,no_mufc_recipient,0,
+AW114,1970-71,no_mufc_recipient,0,
+AW114,1971-72,no_mufc_recipient,0,
+AW114,1972-73,no_mufc_recipient,0,
+AW114,1973-74,no_mufc_recipient,0,
+AW114,1974-75,no_mufc_recipient,0,
+AW114,1975-76,no_mufc_recipient,0,
+AW114,1976-77,no_mufc_recipient,0,
+AW114,1977-78,no_mufc_recipient,0,
+AW114,1978-79,no_mufc_recipient,0,
+AW114,1979-80,no_mufc_recipient,0,
+AW114,1980-81,no_mufc_recipient,0,
+AW114,1981-82,no_mufc_recipient,0,
+AW114,1982-83,no_mufc_recipient,0,
+AW114,1983-84,no_mufc_recipient,0,
+AW114,1984-85,no_mufc_recipient,0,
+AW114,1985-86,no_mufc_recipient,0,
+AW114,1986-87,no_mufc_recipient,0,
+AW114,1987-88,no_mufc_recipient,0,
+AW114,1988-89,no_mufc_recipient,0,
+AW114,1989-90,no_mufc_recipient,0,
+AW114,1990-91,no_mufc_recipient,0,
+AW114,1991-92,no_mufc_recipient,0,
+AW114,1992-93,no_mufc_recipient,0,
+AW114,1993-94,no_mufc_recipient,0,
+AW114,1994-95,no_mufc_recipient,0,
+AW114,1995-96,no_mufc_recipient,0,
+AW114,1996-97,no_mufc_recipient,0,
+AW114,1997-98,no_mufc_recipient,0,
+AW114,1998-99,no_mufc_recipient,0,
+AW114,1999-00,no_mufc_recipient,0,
+AW114,2000-01,no_mufc_recipient,0,
+AW114,2001-02,mufc_recipient,1,
+AW114,2002-03,no_mufc_recipient,0,
+AW114,2003-04,no_mufc_recipient,0,
+AW114,2004-05,no_mufc_recipient,0,
+AW114,2005-06,no_mufc_recipient,0,
+AW114,2006-07,no_mufc_recipient,0,
+AW114,2007-08,no_mufc_recipient,0,
+AW114,2008-09,no_mufc_recipient,0,
+AW114,2009-10,no_mufc_recipient,0,
+AW114,2010-11,no_mufc_recipient,0,
+AW114,2011-12,no_mufc_recipient,0,
+AW114,2012-13,no_mufc_recipient,0,
+AW114,2013-14,no_mufc_recipient,0,
+AW114,2014-15,no_mufc_recipient,0,
+AW114,2015-16,no_mufc_recipient,0,
+AW114,2016-17,no_mufc_recipient,0,
+AW114,2017-18,no_mufc_recipient,0,
+AW114,2018-19,no_mufc_recipient,0,
+AW114,2019-20,no_mufc_recipient,0,
+AW114,2020-21,no_mufc_recipient,0,
+AW114,2021-22,no_mufc_recipient,0,
+AW114,2022-23,no_mufc_recipient,0,
+AW114,2023-24,no_mufc_recipient,0,
+AW114,2024-25,no_mufc_recipient,0,
+AW114,2025-26,mufc_recipient,1,
+AW115,1959-60,no_mufc_recipient,0,
+AW115,1960-61,no_mufc_recipient,0,
+AW115,1961-62,no_mufc_recipient,0,
+AW115,1962-63,no_mufc_recipient,0,
+AW115,1963-64,no_mufc_recipient,0,
+AW115,1964-65,no_mufc_recipient,0,
+AW115,1965-66,no_mufc_recipient,0,
+AW115,1966-67,no_mufc_recipient,0,
+AW115,1967-68,no_mufc_recipient,0,
+AW115,1968-69,no_mufc_recipient,0,
+AW115,1969-70,no_mufc_recipient,0,
+AW115,1970-71,no_mufc_recipient,0,
+AW115,1971-72,no_mufc_recipient,0,
+AW115,1972-73,no_mufc_recipient,0,
+AW115,1973-74,no_mufc_recipient,0,
+AW115,1974-75,no_mufc_recipient,0,
+AW115,1975-76,no_mufc_recipient,0,
+AW115,1976-77,no_mufc_recipient,0,
+AW115,1977-78,no_mufc_recipient,0,
+AW115,1978-79,no_mufc_recipient,0,
+AW115,1979-80,no_mufc_recipient,0,
+AW115,1980-81,no_mufc_recipient,0,
+AW115,1981-82,no_mufc_recipient,0,
+AW115,1982-83,no_mufc_recipient,0,
+AW115,1983-84,no_mufc_recipient,0,
+AW115,1984-85,no_mufc_recipient,0,
+AW115,1985-86,no_mufc_recipient,0,
+AW115,1986-87,no_mufc_recipient,0,
+AW115,1987-88,no_mufc_recipient,0,
+AW115,1988-89,no_mufc_recipient,0,
+AW115,1989-90,no_mufc_recipient,0,
+AW115,1990-91,no_mufc_recipient,0,
+AW115,1991-92,mufc_recipient,1,
+AW115,1992-93,no_mufc_recipient,0,
+AW115,1993-94,no_mufc_recipient,0,
+AW115,1994-95,no_mufc_recipient,0,
+AW115,1995-96,no_mufc_recipient,0,
+AW115,1996-97,no_mufc_recipient,0,
+AW115,1997-98,no_mufc_recipient,0,
+AW115,1998-99,no_mufc_recipient,0,
+AW115,1999-00,no_mufc_recipient,0,
+AW115,2000-01,no_mufc_recipient,0,
+AW115,2001-02,no_mufc_recipient,0,
+AW115,2002-03,no_mufc_recipient,0,
+AW115,2003-04,mufc_recipient,2,
+AW115,2004-05,no_mufc_recipient,0,
+AW115,2005-06,no_mufc_recipient,0,
+AW115,2006-07,no_mufc_recipient,0,
+AW115,2007-08,mufc_recipient,1,
+AW115,2008-09,no_mufc_recipient,0,
+AW115,2009-10,no_mufc_recipient,0,
+AW115,2010-11,no_mufc_recipient,0,
+AW115,2011-12,no_mufc_recipient,0,
+AW115,2012-13,no_mufc_recipient,0,
+AW115,2013-14,no_mufc_recipient,0,
+AW115,2014-15,no_mufc_recipient,0,
+AW115,2015-16,no_mufc_recipient,0,
+AW115,2016-17,no_mufc_recipient,0,
+AW115,2017-18,no_mufc_recipient,0,
+AW115,2018-19,no_mufc_recipient,0,
+AW115,2019-20,mufc_recipient,1,
+AW115,2020-21,no_mufc_recipient,0,
+AW115,2021-22,no_mufc_recipient,0,
+AW115,2022-23,no_mufc_recipient,0,
+AW115,2023-24,no_mufc_recipient,0,
+AW115,2024-25,no_mufc_recipient,0,
+AW115,2025-26,no_mufc_recipient,0,
 AW116,1999-00,no_mufc_recipient,0,
 AW116,2000-01,no_mufc_recipient,0,
 AW116,2001-02,no_mufc_recipient,0,

@@ -1278,11 +1278,11 @@ One row = one award and one season in which the award existed (from `first_award
 2. FKs: `award_id` → 33; `canonical_player_id` → 1; `staff_id` → `mufc_staff.csv`; `match_id` → `mufc_matches.csv`.
 3. Build check: per award, the count of United winners equals the source page's own "by club" total where it has one (checked 2026-12-05 for 24 awards; all equal).
 
-### Proposed decisions (Pass 11) — awaiting owner approval
+### Decisions (Pass 11) — P-11-1 and P-11-2 OWNER-APPROVED 2026-12-05; others proposed
 
-- **P-11-1** Scope: awards won while at United, plus career honours (halls of fame, lifetime/merit/tribute awards) for anyone who played for or managed United, flagged with `while_at_club`. Awards won at other clubs are not included.
-- **P-11-2** Calendar-year awards (Ballon d'Or to 2021, FIFA awards, halls of fame) take the season ending in that year (`calculated`).
+- **P-11-1** (OWNER-APPROVED 2026-12-05: "Only MUFC awards or International (such as FIFA) awards should count … No 'other' club awards should be counted nor tracked.") Scope: club and international awards won while at United, plus career honours (halls of fame, lifetime/merit/tribute awards) for anyone who played for or managed United, flagged with `while_at_club`. Awards won at other clubs are not included or tracked. "At United" for national-team tournament awards = played for United in the season containing the tournament.
+- **P-11-2** (OWNER-APPROVED 2026-12-05) Calendar-year awards (Ballon d'Or to 2021, FIFA awards, halls of fame) take the season ending in that year (`calculated`).
 - **P-11-3** Ranked placings (2nd, 3rd, finalist ranks) are kept where the source ranks them.
-- **P-11-4** Player of the match for every match: no permitted source has it. Filled from Wikipedia final articles (48 of 83 finals) and MUFCInfo match notes that say "MOTM" (34 matches). Full coverage would need manutd.com or premierleague.com, which are not allowed domains.
+- **P-11-4** Player of the match for every match: no permitted source has it. Filled from Wikipedia final articles (48 of 83 finals) and MUFCInfo match notes that say "MOTM" (34 matches). Owner agreed 2026-12-05 to allow manutd.com and premierleague.com; pending until the environment's network policy lets them through.
 - **P-11-5** Women's, academy and reserve awards are included with blank `canonical_player_id` where the person is not in `mufc_players.csv`.
-- **P-11-6** FIFA World Cup and European Championship tournament awards are catalogued but not collected (their tables mix official and retrospective picks and have no club column).
+- **P-11-6** FIFA World Cup, European Championship and Club World Cup awards are collected for players who played for United that season: official awards, the World Cup fans' Dream Team, and (flagged) the 1966 France Football/L'Équipe Golden Ball pick. Media all-star teams are not collected.
