@@ -101,7 +101,7 @@ COMPS = {
     "Europa League": ("UEFA_CUP", "UEFA Cup / UEFA Europa League", "cup", "european", "UEFA", "1971-72", None),
     "Fairs Cup": ("FAIRS_CUP", "Inter-Cities Fairs Cup", "cup", "european", "Fairs Cup Organising Committee", "1955-56", "1970-71"),
     "Cup Winners Cup": ("CUP_WINNERS_CUP", "European Cup Winners' Cup", "cup", "european", "UEFA", "1963-64", "1998-99"),
-    "Super Cup": ("UEFA_SUPER_CUP", "UEFA Super Cup", "cup", "european", "UEFA", "1991-92", None),
+    "Super Cup": ("UEFA_SUPER_CUP", "UEFA Super Cup", "preseason_trophy", "european", "UEFA", "1991-92", None),
     "Inter-cont Cup": ("INTERCONTINENTAL_CUP", "Intercontinental Cup", "cup", "international", "UEFA and CONMEBOL", "1968-69", "1999-00"),
     "Intercontinental Cup": ("INTERCONTINENTAL_CUP", "Intercontinental Cup", "cup", "international", "UEFA and CONMEBOL", "1968-69", "1999-00"),
     "Club World Cup": ("CLUB_WORLD_CUP", "FIFA Club World Cup", "cup", "international", "FIFA", "1999-00", None),

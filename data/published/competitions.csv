@@ -10,7 +10,7 @@ EUROPEAN_CUP,European Cup,European Cup / UEFA Champions League,cup,observed,euro
 UEFA_CUP,Europa League|UEFA Cup,UEFA Cup / UEFA Europa League,cup,observed,european,club,,,UEFA,observed,1971-72,
 FAIRS_CUP,Fairs Cup|Inter-Cities Fairs Cup,Inter-Cities Fairs Cup,cup,observed,european,club,,,Fairs Cup Organising Committee,observed,1955-56,1970-71
 CUP_WINNERS_CUP,Cup Winners Cup,European Cup Winners' Cup,cup,observed,european,club,,,UEFA,observed,1963-64,1998-99
-UEFA_SUPER_CUP,Super Cup,UEFA Super Cup,cup,observed,european,club,,,UEFA,observed,1991-92,
+UEFA_SUPER_CUP,Super Cup,UEFA Super Cup,preseason_trophy,observed,european,club,,,UEFA,observed,1991-92,
 INTERCONTINENTAL_CUP,Inter-cont Cup|Intercontinental Cup,Intercontinental Cup,cup,observed,international,club,,,UEFA and CONMEBOL,observed,1968-69,1999-00
 CLUB_WORLD_CUP,Club World Cup|World Clubs Cup,FIFA Club World Cup,cup,observed,international,club,,,FIFA,observed,1999-00,
 WATNEY_CUP,Watney Cup,Watney Cup (Watney Mann Invitation Cup),preseason_trophy,observed,domestic,club,,,,,1970-71,1973-74

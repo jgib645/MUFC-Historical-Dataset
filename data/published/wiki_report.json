@@ -90,16 +90,16 @@
   }
  ],
  "mufcinfo_players_not_found_in_wiki_season_table": [
-  "1934-35 P00335 Thomas (1924-1937) Jones",
   "1934-35 P00418 Thomas (1934-1935) Jones",
+  "1934-35 P00335 Thomas (1924-1937) Jones",
   "1948-49 P00456 Jimmy Hanlon",
   "1956-57 P00527 David Gaskell",
   "1957-58 P00531 Ernest Jones",
-  "2014-15 P00842 Javier Hernández",
   "2014-15 P00817 Luis Nani",
+  "2014-15 P00842 Javier Hernández",
+  "2024-25 P00953 Facundo Pellistri",
   "2024-25 P00939 Jadon Sancho",
-  "2024-25 P00965 Ethan Wheatley",
-  "2024-25 P00953 Facundo Pellistri"
+  "2024-25 P00965 Ethan Wheatley"
  ],
  "match_status_counts": [
   {
@@ -206,9 +206,9 @@
   "1939-40"
  ],
  "yellow_cards_two_wiki_rows_differ": [
-  "P00822 2008-09",
+  "P00822 2009-10",
   "P00822 2010-11",
-  "P00822 2009-10"
+  "P00822 2008-09"
  ],
  "secondary_source_summary": {
   "yellow_cards_filled": 666,
