@@ -49,6 +49,7 @@ ROLES=[ # role_code|role_name|role_group|description
  'director_of_football|Director of football|football_executive|Director of football.',
  'sporting_director|Sporting director|football_executive|Sporting director.',
  'technical_director|Technical director|football_executive|Technical director.',
+ 'performance_director|Director of performance|football_executive|Head of sports science and performance.',
  'academy_director|Academy director|football_executive|Director of the academy.',
  'director_of_womens_football|Director of women\'s football|football_executive|Director of women\'s football.',
 ]
@@ -89,7 +90,7 @@ Ruud van Nistelrooy|caretaker_manager|first_team|Interim manager|interim|2024-10
 Ruben Amorim|manager|first_team|Head coach|permanent|2024-11-11||2026-01-05||dismissed|MI|
 Darren Fletcher|caretaker_manager|first_team|Interim head coach|interim|2026-01-05||2026-01-13||moved_role|MI|
 Michael Carrick|manager|first_team|Head coach|interim|2026-01-13||2026-11-12||dismissed|MI;NST|Reuters (12 Nov 2026) confirms dismissal; Wikipedia (as of 10 Sep 2026): interim until 22 May 2026, then permanent; MUFCInfo: sacked 12 Nov 2026
-Mauricio Pochettino|manager|first_team|Head coach|permanent|2026-11-13||||current|MI;CLUB|Wikipedia infobox (Dec 2026) lists him as head coach
+Mauricio Pochettino|manager|first_team|Head coach|permanent|2026-11-13||||current|MI;CLUB;NST2|Appointed 13 Nov 2026 on a deal to the end of 2028-29 (reported two and a half years); began work 18 Nov 2026
 Jimmy Murphy|manager|reserves|Reserves manager|permanent|1946|year|1964|year|unknown|RESOLD|Wikipedia also calls him first-team assistant manager
 Wilf McGuinness|manager|reserves|Reserves manager|permanent|1964|year|1969|year|moved_role|RESOLD|
 John Aston Sr.|manager|reserves|Reserves manager|permanent|1969|year|1970|year|unknown|RESOLD|
@@ -140,14 +141,18 @@ Steve McClaren|assistant_manager|first_team|Assistant coach|permanent|2022|year|
 Ruud van Nistelrooy|assistant_manager|first_team|Assistant coach|permanent|2024-07|month|2024-10-28|day|moved_role|NST|
 Ryan Giggs|first_team_coach|first_team|First-team coach|permanent|2013|year|2014-04-22|day|moved_role|BR|Appointed by Moyes
 Ryan Giggs|assistant_manager|first_team|Assistant manager|permanent|2014-05-19|day|2016|year|unknown|CLUB;NST|
-Steve Holland|assistant_manager|first_team|Assistant head coach|permanent|||||current|CLUB|Current staff list (2026); start date not in source
-Travis Binnion|first_team_coach|first_team|First-team coach|permanent|2026|year|||current|CLUB;ACAD|
-Jonny Evans|first_team_coach|first_team|First-team coach|permanent|||||current|CLUB|
-Jonathan Woodgate|first_team_coach|first_team|First-team coach|permanent|||||current|CLUB|
-Craig Mawson|goalkeeping_coach|first_team|Lead first-team goalkeeping coach|permanent|||||current|CLUB|
-Connor King|goalkeeping_coach|first_team|Assistant first-team goalkeeping coach|permanent|||||current|CLUB|
-Charlie Owen|fitness_coach|first_team|First-team lead physical performance coach|permanent|||||current|CLUB|
-Michael Clegg|fitness_coach|first_team|First-team strength and power coach|permanent|||||current|CLUB|
+Steve Holland|assistant_manager|first_team|Assistant head coach|permanent|2026-01-13|day|2026-11-13|day|dismissed|IRT;MUC26;YARD|Joined with Carrick; departure confirmed with Carrick's (Nov 2026)
+Travis Binnion|first_team_coach|first_team|First-team coach|permanent|2026-01-13|day|2026-11-13|day|dismissed|IRT;MUC26;YARD|Retained from Fletcher's interim staff; left with Carrick
+Jonny Evans|first_team_coach|first_team|First-team coach|permanent|2026-01-13|day|2026-11-13|day|dismissed|IRT;MUC26;YARD|Also head of loans and pathways; left with Carrick
+Jonathan Woodgate|first_team_coach|first_team|First-team coach|permanent|2026-01-13|day|2026-11-13|day|dismissed|IRT;MUC26;YARD|Joined with Carrick; left with Carrick
+Craig Mawson|goalkeeping_coach|first_team|Lead first-team goalkeeping coach|permanent|2019|year|2026-11-13|day|dismissed|MUC26;YARD|With the first-team coaching staff since 2019; left with Carrick
+Jesús Pérez|assistant_manager|first_team|Assistant manager|permanent|2026-11-18|day|||current|RMU;SI5;YARD|Pochettino's long-time assistant; staff confirmed about 18 Nov 2026
+Miguel D'Agostino|assistant_manager|first_team|Assistant coach|permanent|2026-11-18|day|||current|RMU;SI5;YARD|Staff confirmed about 18 Nov 2026
+Toni Jiménez|goalkeeping_coach|first_team|Goalkeeping coach|permanent|2026-11-18|day|||current|RMU;SI5;YARD|Staff confirmed about 18 Nov 2026
+Sebastiano Pochettino|fitness_coach|first_team|Sports scientist / fitness coach|permanent|2026-11-18|day|||current|RMU;SI5;YARD|Staff confirmed about 18 Nov 2026
+Connor King|goalkeeping_coach|first_team|Assistant first-team goalkeeping coach|permanent|||||unknown|CLUB|Listed on an older staff page; whether he stayed under Pochettino is not reported; needs review
+Charlie Owen|fitness_coach|first_team|First-team lead physical performance coach|permanent|||||unknown|CLUB|Listed on an older staff page; current status not reported; needs review
+Michael Clegg|fitness_coach|first_team|First-team strength and power coach|permanent|||||unknown|CLUB|Listed on an older staff page; current status not reported; needs review
 Harold Hardman|chairman|board|Chairman|permanent|1951|year|1965|year|died|GLZ|
 Louis Edwards|chairman|board|Chairman|permanent|1965|year|1980|year|died|GLZ|
 Martin Edwards|chairman|board|Chairman|permanent|1980|year|||unknown|GLZ|End not in sources read
@@ -155,8 +160,10 @@ Joel Glazer|chairman|board|Co-chairman|permanent|||||current|CLUB|Start not in s
 Avram Glazer|chairman|board|Co-chairman|permanent|||||current|CLUB|Start not in sources read
 Ed Woodward|chief_executive|board|Executive vice-chairman|permanent|||||resigned|CLUB|Left in 2021 per source (end year only)
 Omar Berrada|chief_executive|board|Chief executive officer|permanent|||||current|CLUB|Start not in sources read
-Jason Wilcox|director_of_football|board|Director of football|permanent|||||current|CLUB;WFC|
-Dan Ashworth|sporting_director|board|Sporting director|permanent|||||dismissed|WFC|Left 8 Dec 2024 after about five months (citation title)
+Jason Wilcox|technical_director|board|Technical director|permanent|2024-04-19|day|2025-06-04|day|moved_role|WILCOX|
+Jason Wilcox|director_of_football|board|Director of football|permanent|2025-06-04|day|2026-12-01|day|dismissed|WILCOX;AJ;IWF|Club said he left by mutual agreement; widely reported as removed by Ratcliffe
+Dan Ashworth|sporting_director|board|Sporting director|permanent|2024|year|2024-12-08|day|dismissed|WILCOX;SITC|Appointed about two months after Wilcox (mid-2024); left after about five months
+Sam Erith|performance_director|board|Director of performance|permanent|||2026-12-01|day|dismissed|ERITH|Relieved of duties, reported 1 Dec 2026 (The Athletic via readmanutd); start not in sources
 Steve Torpey|academy_director|board|Director of Academy|permanent|2025-08-21|day|||current|ACAD|Start is the date of the appointment citation
 Matt Johnson|director_of_womens_football|board|Director of women's football|permanent|||||current|WFC|
 '''
@@ -181,7 +188,8 @@ Red Football|company|Glazer family||GLZ|Glazer holding company for the takeover;
 New York Stock Exchange Class A shareholders|public_shareholders|||GLZ|Free float from the Aug 2012 IPO
 Baron Capital|company|||GLZ|
 Jim Ratcliffe|individual|||GLZ|
-Trawlers Ltd|company|Jim Ratcliffe||GLZ|Ratcliffe's vehicle for the Feb 2024 purchase; holding also reported as Ineos
+Trawlers Ltd|company|Jim Ratcliffe||GLZ|Ratcliffe's vehicle for the Feb 2024 purchase
+INEOS|company|Jim Ratcliffe||IRT24|Ratcliffe's company; took over the holding from Trawlers Ltd on 19 Dec 2024 (SEC filing)
 '''
 # Stakes: owner|holding_entity|start|start_gran|end|end_gran|equity_pct|equity_precision|control_role|source|note
 STAKES='''
@@ -210,10 +218,10 @@ Glazer family|Manchester United plc (NYSE)|2012-08-10|day|2024-02-20|day|||contr
 New York Stock Exchange Class A shareholders|Manchester United plc (NYSE)|2012-08-10|day|||||public_float|GLZ|About 10% sold at IPO
 Baron Capital|Manchester United plc (NYSE)|2014-03|month|2014-09|month|5.8|exact|minority|GLZ|
 Baron Capital|Manchester United plc (NYSE)|2014-09|month|||9.2|exact|minority|GLZ|End not in sources
-Trawlers Ltd|Manchester United plc (NYSE)|2024-02-20|day|2024|year|26.2|exact|significant_minority|GLZ|From summary of Wikipedia article; needs review
-Trawlers Ltd|Manchester United plc (NYSE)|2024|year|2024-12-31|day|27.7|exact|significant_minority|GLZ|From summary; needs review
-Trawlers Ltd|Manchester United plc (NYSE)|2024-12-31|day|||28.94|exact|significant_minority|CLUB;GLZ|Infobox: Ineos 28.94%
-Glazer family|Manchester United plc (NYSE)|2024-12-31|day|||71.06|exact|controlling|CLUB|Wikipedia infobox figure (current as published); a City AM table gives 44% for the Glazer siblings
+Trawlers Ltd|Manchester United plc (NYSE)|2024-02-20|day|2024|year|26.2|exact|significant_minority|GLZ;SKY|25% bought from the Glazers and other holders plus new shares from the first investment tranche; 26.2% from a summary, needs review
+Trawlers Ltd|Manchester United plc (NYSE)|2024|year|2024-12-18|day|27.7|exact|significant_minority|GLZ;IRT24|27.70% before the final $100m tranche (Irish Times)
+INEOS|Manchester United plc (NYSE)|2024-12-18|day|||28.94|exact|significant_minority|IRT24;CLUB|After the final $100m tranche; shares moved from Trawlers to INEOS 19 Dec 2024. No later change found in 2025-2026 reporting
+Glazer family|Manchester United plc (NYSE)|2024-12-18|day|||71.06|exact|controlling|CLUB|Wikipedia infobox figure (current as published); a City AM table gives 44% for the Glazer siblings
 '''
 # Finance events: date|gran|type|owner|amount_gbp|precision|reported_amount|reported_currency|borrower|source|note
 EVENTS='''
@@ -238,9 +246,10 @@ EVENTS='''
 2017|year|dividend_paid|Glazer family|23295000|exact|||Manchester United plc|FY18|FY2017 dividends paid
 2018|year|dividend_paid|Glazer family|21982000|exact|||Manchester United plc|FY18|FY2018 dividends paid (to all shareholders)
 2022|year|dividend_paid|Glazer family|33600000|exact|||Manchester United plc|FY22|FY2022 dividends paid (to all shareholders)
-2024-02-20|day|share_purchase|Trawlers Ltd|1300000000|exact|||Trawlers Ltd|GLZ|Approximately £1.3bn for 26.2%, from summary; City AM gives about £1.25bn for 25%
-2024|year|equity_investment|Jim Ratcliffe|158500000|exact|||Manchester United plc|FY24;GLZ|New shares issued to Ratcliffe in FY2024
-2025|year|equity_investment|Jim Ratcliffe|80000000|exact|||Manchester United plc|FY25|FY2025 share-issue proceeds (Trawlers/INEOS); Wikipedia summary gives £79.2m
+2024-02-20|day|share_purchase|Trawlers Ltd|1200000000|exact|||Trawlers Ltd|SKY;GLZ|25% at $33 a share, reported as £1.2bn (Sky Sports) to £1.25bn (City AM); with the $300m club investment the total is often given as about £1.3bn to £1.5bn. Announced 24 Dec 2023, completed 20 Feb 2024
+2023-12-24|day|equity_investment|Jim Ratcliffe||calculated|300000000|USD|Manchester United plc|SKY;IRT24|Commitment to invest $300m (about £236m to £237m) in club infrastructure, paid in tranches for new shares
+2024|year|equity_investment|Jim Ratcliffe|158500000|exact|||Manchester United plc|FY24;GLZ|First $200m of the $300m commitment: new shares issued in FY2024
+2024-12-18|day|equity_investment|Jim Ratcliffe|80000000|exact|100000000|USD|Manchester United plc|FY25;IRT24|Final $100m tranche (in FY2025); stake rose from 27.70% to 28.94%. Wikipedia summary gives £79.2m
 '''
 # Finances: fy|period_end|season|gross|gross_status|cash|net|net_status|fin_costs|source|note
 FIN='''
@@ -259,7 +268,7 @@ FY2024|2024-06-30|2023-24|546600000|calculated|73500000|473100000|calculated|614
 FY2025|2025-06-30|2024-25|637000000|calculated|86100000|550900000|calculated|21200000|FY25|Gross = 471.9m + 165.1m
 FY2026|2026-06-30|2025-26|689000000|calculated|67200000|621800000|calculated|69600000|FY26|Gross = 577.6m + 111.4m
 '''
-SRC.update({'BR':'https://bleacherreport.com/articles/1697966-the-importance-of-manchester-united-coaches-from-murphy-to-phelan','RFFH':'https://redflagflyinghigh.com/2011/02/blogs/sir-alex%E2%80%99s-fergusons-assistants-where-are-they-now/','KNOX':'https://en.wikipedia.org/wiki/Archie_Knox','PHELAN':'https://en.wikipedia.org/wiki/Mike_Phelan','MCC':'https://wikiwand.com/en/Steve_McClaren','MEUL':'https://www.manutd.com/en/news/detail/utd-unscripted-rene-meulensteen-on-coaching-under-sir-alex-ferguson','NST':'https://www.nst.com.my/amp/sports/football/2026/11/1576346/list-manchester-united-managers-ferguson-retired','PRINT':PRINT,'CITYAM':CITYAM,'F17':F17,'FY15':FY15,'FY16':FY16,'FY18':FY18,'FY19':FY19,'FY20':FY20,'FY21':FY21,'FY22':FY22,'FY24':FY24,'FY25':FY25,'FY26':FY26})
+SRC.update({'NST2':'https://www.nst.com.my/amp/sports/football/2026/11/1577056/updated-man-utd-name-pochettino-new-manager','IRT':'https://www.irishtimes.com/sport/soccer/2026/01/13/michael-carrick-to-add-steve-holland-and-jonathan-woodgate-to-manchester-united-staff/','MUC26':'https://www.manutd.com/en/news/detail/background-on-man-utd-coaching-team-january-2026','YARD':'https://www.yardbarker.com/soccer/articles/manchester_united_officially_confirm_mauricio_pochettinos_coaching_staff/s1_17737_44581217','RMU':'https://readmanutd.com/2026/11/18/mauricio-pochettino-manchester-united-coaching-staff/','SI5':'https://www.si.com/soccer/five-staff-following-mauricio-pochettino-to-man-utd','WILCOX':'https://en.wikipedia.org/wiki/Jason_Wilcox','AJ':'https://www.aljazeera.com/sports/2026/12/1/manchester-uniteds-jason-wilcox-leaves-role-as-technical-director','IWF':'https://www.insideworldfootball.com/2026/12/02/ratcliffe-fires-wilcox-as-man-utd-desperately-clutch-at-straws-to-reverse-form/','SITC':'https://www.si.com/soccer/man-utd-new-transfer-chief-major-management-shakeup','ERITH':'https://readmanutd.com/2026/12/01/manchester-united-ineos-shake-up-sam-erith-leaves/','IRT24':'https://www.irishtimes.com/sport/soccer/2024/12/19/jim-ratcliffe-increases-manchester-united-stake-to-almost-29/','SKY':'https://www.skysports.com/amp/football/news/11667/13037388/manchester-united-takeover-sir-jim-ratcliffe-completes-deal-to-purchase-25-per-cent-of-club','BR':'https://bleacherreport.com/articles/1697966-the-importance-of-manchester-united-coaches-from-murphy-to-phelan','RFFH':'https://redflagflyinghigh.com/2011/02/blogs/sir-alex%E2%80%99s-fergusons-assistants-where-are-they-now/','KNOX':'https://en.wikipedia.org/wiki/Archie_Knox','PHELAN':'https://en.wikipedia.org/wiki/Mike_Phelan','MCC':'https://wikiwand.com/en/Steve_McClaren','MEUL':'https://www.manutd.com/en/news/detail/utd-unscripted-rene-meulensteen-on-coaching-under-sir-alex-ferguson','NST':'https://www.nst.com.my/amp/sports/football/2026/11/1576346/list-manchester-united-managers-ferguson-retired','PRINT':PRINT,'CITYAM':CITYAM,'F17':F17,'FY15':FY15,'FY16':FY16,'FY18':FY18,'FY19':FY19,'FY20':FY20,'FY21':FY21,'FY22':FY22,'FY24':FY24,'FY25':FY25,'FY26':FY26})
 
 # Holding-company group accounts filed at Companies House (OCR of scanned filings; figures in £'000 x 1000).
 CH = 'https://find-and-update.company-information.service.gov.uk/company/'
