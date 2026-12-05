@@ -15,7 +15,9 @@ Environment variables for `build.py`:
 
 - `MUFC_RAW_DIR`: the cached pages (letter pages, player pages, misc pages).
 - `MUFC_MATCH_DIR`: the match register CSVs (`mufc_matches.csv` etc.) from the Part 7 build.
-- `MUFC_LINEUPS`: the match line-up file (`mufcinfo_matches.jsonl`) from the Part 7 build.
+- `MUFC_LINEUPS`: the match line-up file (`mufcinfo_matches.jsonl`) from the Part 7 build. Several files can be given, separated by `:` (for example the base file plus `mufcinfo_matches_supplement.jsonl` from `tools/supplementary_matches/`).
+
+Only matches that are `played` or `awarded` and `counts_as_competitive` count toward club records (competition progress, home grounds).
 
 ## Derivation rules (rule ids in `sources.csv`)
 
@@ -34,6 +36,8 @@ Environment variables for `build.py`:
 | 5 | `fetch_wiki_seasons.sh`, `fetch_wiki_players.sh` | Fetch the Manchester United season pages and every player article they link to, from `/wiki/` only (robots.txt disallows `/w/` and `/api/`), one request a second. |
 | 6 | `parse_wiki.py WIKI_DIR OUT_JSONL` | Reads season "Squad statistics" tables, player club-career tables (Manchester United first-team rows only) and national-team tables. |
 | 7 | `build_wiki.py REPO_DIR WIKI_JSONL OUT_DIR` | Run after `build.py`. Writes `external_player_season_stats.csv` (dataset 32), `data/review/wiki_comparison.csv` (every player-season-group where Wikipedia and MUFCInfo differ), and replaces biography caps with Wikipedia national-team totals (`INTL_FROM_WIKIPEDIA_YEAR_TABLE_v1`). |
+
+`build_wiki.py` also uses Wikipedia as a secondary source in the main tables (owner ruling 2026-12-05: MUFCInfo stays the authority). It never overwrites a MUFCInfo value. It fills season yellow cards in `mufc_seasonal_stats.csv`, marks MUFCInfo player-seasons `corroborated` in `sources.csv` where Wikipedia's season totals agree, and records `conflict_status` = `resolved` (MUFCInfo kept) where they differ. Where Wikipedia names a different club captain, the note goes in `captaincy_notes`.
 
 Wikipedia text is CC BY-SA; figures are credited to Wikipedia in `sources.csv`.
 

@@ -15,9 +15,9 @@ Source: MUFCInfo (credit required). Build details: `tools/mufcinfo/README.md` in
 
 - New table `external_player_season_stats.csv` (22,464 rows): Wikipedia's per-season figures as printed, from 92 season pages and 742 player articles. Wikipedia has no assist tables, so assists are still missing.
 - Agreement with MUFCInfo: 10,717 of 10,963 player-season-group comparisons on season pages (97.8%) and 7,497 of 7,771 on player pages (96.5%).
-- 520 differences across 135 players are listed in `data/review/wiki_comparison.csv`. Notable: Alex and Sandy Robertson (1903-05) look swapped between the sources; some player articles label seasons a year off (e.g. William Anderson, Jimmy Ryan).
+- 298 differences are listed in `data/review/wiki_comparison.csv` (was 520 before the 4 missing matches were added on 2026-12-05). Notable: Alex and Sandy Robertson (1903-05) look swapped between the sources; some player articles label seasons a year off (e.g. William Anderson, Jimmy Ryan).
 - International careers now use Wikipedia national-team totals: 249 rows (was 66), with goals for 216.
-- Yellow cards: Wikipedia gives season totals for 872 player-seasons (in the new table only; not yet copied into the main stats).
+- Yellow cards: copied into `mufc_seasonal_stats.csv` for 666 player-seasons (see below).
 - 49 early seasons (mostly before 1945) have no Wikipedia squad statistics table.
 
 ## Date and place of death (added 2026-12-05)
@@ -33,14 +33,29 @@ Source: MUFCInfo (credit required). Build details: `tools/mufcinfo/README.md` in
 - Still no captain: 1886-87 (Wikipedia names Sam Black, who has no MUFCInfo player page) and 1939-40 (abandoned season).
 - 16 seasons where MUFCInfo and Wikipedia name different captains are listed in `data/review/captaincy_conflicts.csv`. MUFCInfo is kept. Most look like the two sources splitting a handover across different seasons.
 
+## Matches added from mufc1878.com and MUFCInfo (added 2026-12-05)
+
+- mufc1878.com lists 6,091 matches; the register had 6,063. 27 matches were added as M06064 to M06090 (existing ids unchanged). The 28th is the Coventry fixture on 5 December 2026, not yet played.
+- 7 are MUFCInfo matches: 4 that MUFCInfo files under a different date from its sitemap (1897-01-15, 1900-01-20, 1962-10-24, 1969-02-11) and 3 Premier League matches the first crawl missed (2025-01-26, 2025-03-16, 2026-01-07). Their line-ups are now in the player stats (92 appearances; Bobby Charlton now 758).
+- 20 come from mufc1878.com because MUFCInfo does not cover them: 3 First Division matches of the abandoned 1939-40 season (`expunged`, so they don't count), 2 wartime Lancashire Cup matches in 1943 (`counts_as_competitive` = false), Watney Cup 1970 and 1971 (4), Anglo-Italian Cup 1973 (4), Football League Super Cup 1985-86 (4) and Football League Centenary Trophy 1988 (3). Round, attendance and extra time come from the Wikipedia season pages. There are no line-ups for these, so they add no player appearances.
+- New competitions: Watney Cup (pre-season trophy, domestic), Football League Super Cup, Centenary Trophy and Lancashire Cup (cup, domestic), Anglo-Italian Cup (cup, European; it was not run by UEFA).
+- 15 date conflicts are in `data/review/match_date_conflicts.csv`: 14 where mufc1878 dates a MUFCInfo match differently (MUFCInfo kept), and the Anglo-Italian home match with Fiorentina, which mufc1878 dates 2 April 1973 and Wikipedia 21 February 1973 (marked `disputed`).
+
+## Wikipedia as a secondary source (owner ruling 2026-12-05)
+
+- MUFCInfo stays the authority; no MUFCInfo value was changed.
+- Yellow cards: season totals from Wikipedia for 666 player-seasons in `mufc_seasonal_stats.csv`. Competition-level yellow cards stay `not_tracked`.
+- 2,262 player-seasons where Wikipedia's season totals match MUFCInfo are marked `corroborated` in `sources.csv`. 139 player-seasons with differences have a Wikipedia row marked `conflict_status` = `resolved` (MUFCInfo kept).
+- Captaincy: in the 16 seasons where Wikipedia names a different captain, MUFCInfo's captain is kept and Wikipedia's choice is noted in `captaincy_notes`.
+- Wikipedia doesn't break out the minor cups per player (they sit inside "Other" or aren't listed), so it can't supply player stats for them.
+
 ## Known limits
 
 - **Transfermarkt not used**: its robots.txt bans Claude's crawlers. So there are no transfer fees, market values or minutes played.
 - **International careers**: caps and goals from Wikipedia national-team tables (biography caps kept where Wikipedia has none). No debuts or tournaments.
-- **4 matches missing** from the match register (MUFCInfo pages returned 404: 1897-01-16, 1900-01-21, 1962-10-20, 1969-02-08). Player pages list some of these under a date one day earlier. Example effect: Bobby Charlton shows 756 apps, not 758.
 - **Minutes** are calculated from line-ups without stoppage time. 893 of 72,840 appearances have unknown minutes (sent off, or no substitution minute in the source). Cup matches where extra time is not recorded are marked `at_least`.
 - **Assists** stay `not_tracked`: MUFCInfo records them only in occasional match notes, and Transfermarkt (the usual source) bans Claude's crawlers.
-- **Not collected** (status `not_tracked`): cards other than reds, shots and other detailed stats.
+- **Not collected** (status `not_tracked`): yellow cards by competition (season totals come from Wikipedia), shots and other detailed stats.
 - **Squad membership** counts line-up entries only, so it is a lower bound (unused substitutes aren't listed).
 - **Grounds**: names and home-ground periods come from home matches; locations, opening dates and capacities are `unknown`.
 
@@ -49,5 +64,4 @@ Source: MUFCInfo (credit required). Build details: `tools/mufcinfo/README.md` in
 - 54 players: the debut date in the profile text differs from their first listed match. The first match is used.
 - 220 matches: the player page credits more goals than the line-up shows (early line-ups lack goal minutes). The player page figure is used.
 - Captains page links Stan Pearson to a page that doesn't exist; matched to his actual page.
-- 2 own goal / penalty entries have no matching appearance (Quixall 1962-10-24 penalty, Heaven 2026-01-07 own goal).
 - Shared Charity Shields: 1965-66, 1967-68, 1977-78, 1990-91 are flagged.
