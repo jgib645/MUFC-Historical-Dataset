@@ -6,8 +6,8 @@ Match and manager data is from **MUFCInfo.com** (© Mark Graham), used with the 
 
 | File | Rows | What one row is | Main source |
 |---|---|---|---|
-| `mufc_matches.csv` | 6,234 | One first-team match, 20 Nov 1880 to 2 Dec 2026 (M00001 to M06063 from the original crawl; M06064 to M06090 appended: 7 MUFCInfo matches missed by the sitemap, plus expunged 1939-40 league games and minor cups from mufc1878.com; M06091 to M06234: early Newton Heath matches from Wikipedia, see `README_EARLY_MATCHES.md`) | MUFCInfo match pages; mufc1878.com; Wikipedia |
-| `mufc_match_staff.csv` | 8,623 | One person in a first-team role for one match | MUFCInfo (manager in charge, documented); tenures (coaching staff, derived) |
+| `mufc_matches.csv` | 6,637 | One first-team match, 20 Nov 1880 to 2 Dec 2026 (M00001 to M06063 from the original crawl; M06064 to M06090 appended: 7 MUFCInfo matches missed by the sitemap, plus expunged 1939-40 league games and minor cups from mufc1878.com; M06091 to M06234: early Newton Heath matches from Wikipedia, see `README_EARLY_MATCHES.md`; M06235 to M06637: wartime matches, see `README_WARTIME.md`) | MUFCInfo match pages; mufc1878.com; Wikipedia |
+| `mufc_match_staff.csv` | 9,002 | One person in a first-team role for one match | MUFCInfo (manager in charge, documented); tenures (coaching staff, derived) |
 | `mufc_staff.csv` | 87 | One person who held a role | Built from the tenures and MUFCInfo |
 | `mufc_staff_tenures.csv` | 112 | One spell in one role for one team | MUFCInfo managers page, Wikipedia, club and press pages |
 | `staff_roles.csv`, `teams.csv` | 13, 8 | Reference lists | Project-defined |
@@ -20,14 +20,15 @@ Conventions follow Part 1 of the data dictionary. Unknown values are left blank 
 
 ## Known gaps
 
-- **Missing matches:** the four sitemap dates that returned 404 are now filled from MUFCInfo under their correct dates (M06064 onward). Football Alliance, Combination and local cup matches from 1880 to 1902 are now included (M06091 onward); most wartime matches are still not included. Match IDs are stable: new matches are appended, not renumbered.
+- **Missing matches:** the four sitemap dates that returned 404 are now filled from MUFCInfo under their correct dates (M06064 onward). Football Alliance, Combination and local cup matches from 1880 to 1902 are now included (M06091 onward); wartime matches 1915-19 and 1939-46 are now included as non-official rows (M06235 onward). Match IDs are stable: new matches are appended, not renumbered.
 - **`decided_by`:** this is blank (status `unknown`) for cup matches unless the MUFCInfo notes mention extra time or a shootout.
 - **Coaching staff:** coverage is thin before the Ferguson era. The owner accepted this as a known limitation, since clubs had far fewer staff then. Many current staff also have no start date, so they get no match links. Of 112 tenures, 15 are flagged `needs_review`.
 - **Manager links:** 91 matches name a manager outside that manager's recorded tenure. These are mostly 1886 to 1892 (Albut) and the 1900 to 1903 year-only dates (West). They are flagged and not corrected.
 - **Finances:** FY2006 to FY2012 come from the Glazer holding companies' group accounts. Two entities are shown: Red Football Ltd, which holds the club-level debt, and Red Football Joint Venture Ltd, which also holds the PIK loans. There is no FY2013 gross debt, and FY2005 has no accounts because the takeover came mid-year. Figures were read by OCR from scanned filings and checked against each filing's stated net debt.
 - **Ownership percentages:** these are not available before 1964 or for the Glazer family between 2012 and 2024.
 - **Pre-1950s owners and chairmen:** a few rows rest on summaries of Wikipedia text and are flagged `needs_review`.
-- **`competition_code`:** the codes were approved by the owner on 6 Dec 2026. They become foreign keys once `competitions.csv` is populated.
+- **`competition_code`:** the codes were approved by the owner on 6 Dec 2026, and every code is now listed in `competitions.csv` (the four early codes FOOTBALL_ALLIANCE, THE_COMBINATION, MANCHESTER_SENIOR_CUP and FRIENDLY were added in the player-tables fix PR).
+- **Ownership period, opponent and captain links:** see `README_MATCH_LINKS.md`. `tools/match_links/build.py` must be re-run after this build because it adds columns to `mufc_matches.csv`.
 
 - **Staff and executives updated to 5 Dec 2026** from current press (Irish Times, manutd.com, Al Jazeera, Inside World Football, readmanutd, SI, Yardbarker): Carrick's January 2026 staff and their November exit, Pochettino's staff from 18 Nov 2026, Wilcox's exit on 1 Dec 2026 and Sam Erith's. Analysts (for example Alec Scott) are out of scope. The owner confirmed that Connor King stayed on, and that Charlie Owen and Michael Clegg are still listed, though their roles under Pochettino have not been detailed. Sam Wilson (fitness coach, reported to have started mid-November 2026) and Edward Leng are added from press reports.
 - **Not added (unconfirmed):** Silvia Tuyà, a strength and conditioning specialist who was with the USMNT, is widely reported (Manchester Evening News, O Jogo, FourFourTwo, 15 to 23 Nov 2026) as joining Pochettino's staff as the men's first team's first female coach. As of 23 Nov 2026 the club had not confirmed her appointment and no start date was reported. Add her once it is confirmed.
