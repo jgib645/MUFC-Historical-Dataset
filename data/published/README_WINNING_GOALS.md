@@ -20,7 +20,7 @@ In a United win, the winning goal is United's goal number `opponent_goals + 1`, 
 
 ## `mufc_match_winning_goals.csv`
 
-One row per official United win or shootout win (3,014 rows).
+One row per official United win or shootout win (3,080 rows; rebuilt on 2026-12-06 after the merge added the official 1884-1902 Alliance, Combination and local-cup matches).
 
 | Column | Meaning |
 |---|---|
@@ -51,8 +51,8 @@ One row per player with at least one recorded winner: winning goals (normal and 
 |---|---|
 | determined (normal or extra time) | 2,786 |
 | determined (penalty shootout) | 11 |
-| scorer_determined_minute_unknown | 27 |
-| ambiguous_order | 189 |
-| unknown | 1 |
+| scorer_determined_minute_unknown | 30 |
+| ambiguous_order | 217 |
+| unknown | 36 |
 
-The gaps are almost all before 1940, where MUFCInfo has no minute for many goals: 1890s wins are about one third resolved, 1900s about two thirds, and from the 1920s on more than 95%. Three later matches are ambiguous because two different United scorers share a minute (Derby 1980, Stoke 1982, Arsenal 1990). Wikipedia was not used to fill these; it rarely has minutes for early matches, and it would be a secondary source.
+The gaps are almost all before 1940, where MUFCInfo has no minute for many goals: the 1884-1902 Newton Heath matches from Wikipedia often have no scorers at all (35 of the 36 `unknown` rows), 1890s wins are about one third resolved, 1900s about two thirds, and from the 1920s on more than 95%. Three later matches are ambiguous because two different United scorers share a minute (Derby 1980, Stoke 1982, Arsenal 1990). Wikipedia was not used to fill these; it rarely has minutes for early matches, and it would be a secondary source.
