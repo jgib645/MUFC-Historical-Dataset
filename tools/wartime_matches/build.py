@@ -149,7 +149,7 @@ def main(wiki_dir, out, players_csv):
             new.append(row); by_date[d].append(row)
             if mgr:
                 staff_rows.append(dict(match_id=mid, staff_id=mgr[2], staff_name=mgr[3], role_code=mgr[4], tenure_id=mgr[5],
-                                       link_basis='derived_from_tenure', in_charge_of_team='true', in_charge_of_team_status='inferred',
+                                       link_basis='derived_from_tenure', in_charge_of_team='true', in_charge_of_team_status='calculated',
                                        absence_note='', link_note='Wartime match; manager from the tenure in force on the date',
                                        needs_review='false', source_url='https://www.mufcinfo.com/manupag/managers/'))
             # Scorers linked to a known United player (by the Wikipedia link target or exact display name).

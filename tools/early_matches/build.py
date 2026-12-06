@@ -195,7 +195,7 @@ def main(wiki_dir, out):
                 raw_competition_name=sec if not sub else f'{sec} / {sub}', match_date=d, match_date_status='observed',
                 match_date_granularity='day', match_status=status, counts_as_competitive=str(comp).lower(),
                 club_name_at_time='Newton Heath LYR' if d < '1892-06-01' else 'Newton Heath',
-                venue_type=vt, venue_type_status='observed' if ha in ('H', 'A', 'N') else ('inferred' if vt else 'unknown'),
+                venue_type=vt, venue_type_status='observed' if ha in ('H', 'A', 'N') else ('calculated' if vt else 'unknown'),
                 ground_name=ground, opponent_name=opp, raw_opponent_name=opp, raw_round_name=rnd,
                 mufc_goals='' if mg is None else mg, mufc_goals_status='unknown' if mg is None else ('zero' if mg == 0 else 'observed'),
                 opponent_goals='' if og is None else og, opponent_goals_status='unknown' if og is None else ('zero' if og == 0 else 'observed'),
@@ -223,7 +223,7 @@ def main(wiki_dir, out):
         row = {k: '' for k in H}
         row.update(match_id=f'M{next_id:05d}', season_id=sid, competition_code=code, raw_competition_name=sec, match_date=d,
             match_date_status='observed', match_date_granularity=gran, match_status='played', counts_as_competitive='true',
-            club_name_at_time='Newton Heath', venue_type='neutral', venue_type_status='inferred', ground_name=ground,
+            club_name_at_time='Newton Heath', venue_type='neutral', venue_type_status='calculated', ground_name=ground,
             opponent_name=opp, raw_opponent_name=opp, raw_round_name=rnd, mufc_goals=mg, mufc_goals_status='zero' if mg == 0 else 'observed',
             opponent_goals=og, opponent_goals_status='zero' if og == 0 else 'observed', result=res, result_status='calculated',
             decided_by='', decided_by_status='unknown', attendance=att, attendance_status='observed' if att else 'unknown',
