@@ -14,7 +14,7 @@ Statuses were set by a read-only audit on 2026-10-25 and re-verified against dis
 |---|---|---|---|
 | 0 | Project Inventory and Readiness | COMPLETE — ratified by owner 2026-10-25 | Executed 2026-10-25, closed out at commit `f560e91`. File created: `docs/PROJECT_INVENTORY.md` (committed). Pytest result recorded below; discrepancies vs audit notes in the inventory. Owner sign-off given 2026-10-25. |
 | 1 | Schema and Data Dictionary | IN_PROGRESS | Passes 1, 1b, 2 (2a, 2b, 2c), 3, 4, 5 and 6 APPROVED by owner — Pass 4 on 2026-11-13 (captaincy decisions commit `e2471b1`; SPEC §10.3 alignment commit `e4a85d9`); see the Part status lines in docs/DATA_DICTIONARY.md. Pass 3 approved 2026-11-13 (decisions commit `c39079f`). See pre-existing work below. |
-| 2 | Source Reconnaissance | NOT_STARTED | Earlier ad-hoc probes produced no usable deliverable |
+| 2 | Source Reconnaissance | IN_PROGRESS | First pass 2026-12-04: `docs/SOURCE_RECONNAISSANCE.md`. MUFCInfo assessed; StretfordEnd is Flash-only; Transfermarkt blocked the fetch tool. Raw-HTML recheck pending until the environment allows the hosts. |
 | 3-17 | Inventory through Final Release Review | NOT_STARTED | `data/checkpoints/player_index.json` is empty |
 
 ## Pre-existing work (unvalidated, preserved, not counted as stage completion) 
