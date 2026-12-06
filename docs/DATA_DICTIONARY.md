@@ -168,6 +168,8 @@ Relationship summary:
 | `full_name` | text | Optional ("where reliably documented", SPEC §3) | Value + `full_name_status`. | Blank when no value state supports one; conflicting documented names → status `disputed` + conflict record. | Formal name preferred over nicknames; input to identity resolution (§3). |
 | `date_of_birth` | reduced-precision ISO 8601 dates (trailing components omitted, e.g. 1897, 1897-05); P-1b-1 | Optional | Value + `date_of_birth_status` + `date_of_birth_approximate` (boolean; `true` only when the source says c./about, else false). | Format must match the stored components; era-plausibility check flags outliers for review — no auto-reject. | Year-only is common for early players (P-1b-1); conflicting DOBs → `disputed`. |
 | `place_of_birth` | text, at documented granularity | Optional | Value + `place_of_birth_status`. | Store the finest level sources document; do not invent modern boundaries or places. | Historical place names kept as documented. |
+| `date_of_death` | reduced-precision ISO 8601 date (P-1b-1) | Optional | Value + `date_of_death_status` + `date_of_death_approximate` (as for `date_of_birth`). | Must not precede `date_of_birth`. A player known to be alive → `not_applicable`; no source either way → `unknown`. | Added 2026-12-05 at the owner's request. |
+| `place_of_death` | text, at documented granularity | Optional | Value + `place_of_death_status`. | As for `place_of_birth`; `not_applicable` while the player is alive. | Added 2026-12-05. |
 | `nationality` | text list (pipe-separated); person attribute | Optional | Value + `nationality_status`; multiple values allowed per person. | Each item a country name as documented; ≥1 item when status is `observed`. | Not an entity key — no FK to `nations.csv` (Part 1 §1); dual/multiple citizenships possible (P-1b-6, approved). |
 | `position_group` | enum: `goalkeeper`, `defender`, `midfielder`, `forward` (P-1b-5) | Required | Value + `position_group_status`. | Exactly one of the four groups; the same four tokens are valid in every era — consistent across eras. | Assigned value with its own `position_group_status` — not a pure derivation of `primary_position`. The P-1b-5 mapping table is the default plus a validation check: a mismatch between group and specific role flags the record for review and is never auto-corrected (era-dependent roles per P-1b-7 are assigned per record from sources). |
 | `primary_position` | enum, specific vocabulary per P-1b-5 (historical + modern roles; no group names — `goalkeeper` is the one specific role that equals its own group name) | Required | Value + `primary_position_status`. | Exactly one value from the P-1b-5 specific set; era-appropriate — no retroactive relabeling to modern roles. Must be consistent with `position_group` via the P-1b-5 mapping table. | Raw source label preserved in provenance (`sources.csv`). |
@@ -297,6 +299,12 @@ One row = one player × one MUFC season × one normalized competition (Part 1 §
 
 - **P-2a-10 Aggregates computable with/without `preseason_trophy`. OWNER-APPROVED 2026-10-29 (satisfied by P-2b-6 to P-2b-8).** *Recommend:* every aggregate (dataset 2 seasonal rows, career totals) must be computable both with and without `category = preseason_trophy`, and by `competition_scope`; competition-level rows are the source of truth; the exposure method (parallel columns vs filter) is decided in Pass 2b. *Alternative considered:* folding the trophies into normal totals with no way to separate them — rejected (owner ruling).
 - **P-2a-11 Simplify categories via `competition_scope`. OWNER-APPROVED 2026-10-27 (applied).** *Recommend:* simplify categories to {`league`, `cup`, `preseason_trophy`, `other`} since `competition_scope` now carries domestic vs European. *Alternative considered:* keep separate domestic and international cup categories — redundant with scope; the category-to-scope consistency rule in the field table above was rewritten when applied. The owner's UEFA/FIFA scope ruling means `cup` no longer determines scope, which strengthens the case for collapsing to `cup`.
+
+### Owner request recorded 2026-12-05 — minor competitions added
+
+- **P-2a-12 Minor competitions MUFCInfo does not cover.** The owner asked (2026-12-05) for the matches in these competitions to be added "even though they are not FA or League Cup competitions", categorised as domestic, European and so on. Applied in `competitions.csv` as: `WATNEY_CUP` (Watney Cup, 1970–73) = `preseason_trophy`, `domestic`, and its matches carry `counts_as_competitive` = `false` (owner ruling 2026-12-05: "Preseason should not count towards official games"); `FOOTBALL_LEAGUE_SUPER_CUP` (Screen Sport Super Cup, 1985–86) = `cup`, `domestic`; `CENTENARY_TROPHY` (Football League Centenary Trophy, 1988–89) = `cup`, `domestic`; `LANCASHIRE_CUP` (Lancashire Senior Cup; the two 1943 wartime matches carry `counts_as_competitive` = `false`) = `cup`, `domestic`; `ANGLO_ITALIAN_CUP` (Anglo-Italian Cup, 1970–96) = `cup`, `european`. The Anglo-Italian Cup was not UEFA-organised; it is placed in `european` because it was a cross-border competition between English and Italian clubs, which extends the `competition_scope` definition above. Owner confirmed `european` for the Anglo-Italian Cup on 2026-12-05.
+- **P-2a-14 Pre-season rule and its one exception (owner ruling 2026-12-05).** Pre-season matches do not count toward official games. The only exception is the Charity Shield / Community Shield and the UEFA Super Cup: they are earned by the previous season's achievements and are prestigious silverware, so their matches count as official (`counts_as_competitive` = `true`) while keeping `competition_category` = `preseason_trophy`. `competitions.csv` now lists `UEFA_SUPER_CUP` as `preseason_trophy` (it had been built as `cup`, against row 243). Match rows come from mufc1878.com (MUFCInfo has none), with round, attendance and extra time from the Wikipedia season pages; no line-ups exist for them, so they add no player statistics.
+- **P-2a-13 Wikipedia as a secondary source (owner ruling 2026-12-05).** "MUFCInfo should stay the authority. Wikipedia info can be copied into the main stats as a secondary source, not primary." Applied: Wikipedia never overwrites a MUFCInfo value. It fills `yellow_cards` in `mufc_seasonal_stats.csv` (season totals from the Wikipedia season pages; MUFCInfo does not track them; competition-level yellow cards stay `not_tracked`). In `sources.csv` a Wikipedia row is added for each player-season it touches: `source_record_id` = `yellow_cards`, `apps_and_goals_agree` (the MUFCInfo row then becomes `verification_status` = `corroborated`) or `differs:<groups>` (both rows get `conflict_status` = `resolved`, MUFCInfo kept; the figures are in `data/review/wiki_comparison.csv`). Captaincy: where Wikipedia names a different captain, MUFCInfo's captain stays `Yes` and Wikipedia's choice is recorded in `captaincy_notes` (with `seasonal_captain` = `Unknown` for a player who had no row).
 
 ### 2a-3a — performance fields: attacking core
 
@@ -1109,3 +1117,55 @@ One row = one player's involvement in one club event. Key `(event_id, canonical_
 - **U-51.** The founding date and the precise status of the early works team (Newton Heath LYR) are disputed in the literature; Stage 2 reconnaissance decides which sources are compared. No decision now.
 - **U-52.** Whether the women's team history (disbanded and refounded) gets its own identity rows or only `team_code` rows in Part 7. No decision now.
 - **U-53.** Whether to include non-competitive milestones (tours, testimonials, notable friendlies) as events; recommended out of scope unless the owner asks.
+
+
+## Part 9 — Player match appearances (dataset 31)
+
+**Status:** OWNER-APPROVED 2026-12-04. Model: `src/schema/match_appearances.py`.
+
+### 9-1 — `mufc_match_appearances.csv` (new dataset 31)
+
+One row = one player's participation in one competitive first-team match (started, or came on as a substitute). Key `(match_id, canonical_player_id)`. FKs to `mufc_matches.csv` (Part 7) and dataset 1. Unused substitutes get no row. Season and competition totals in dataset 2 are sums of these rows (rule `LINEUP_SUM_v1`).
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `match_id` | text `M#####` | Required — key | None. | FK → `mufc_matches.csv`. | |
+| `canonical_player_id` | text `P#####` | Required — key | None. | FK → dataset 1. | |
+| `season_id` | text `YYYY-YY` | Required | None. | Equals the match's `season_id`. | Denormalized for filtering. |
+| `competition_code` | text | Required | None. | Equals the match's `competition_code`. | Denormalized for filtering. |
+| `role` | enum {`starter`, `substitute`} | Required | None. | | |
+| `shirt_number` | text | Optional | None. | As printed in the source line-up. | |
+| `goals` | integer ≥ 0 | Required | None. | Own goals excluded (P-2a-13). Where an early line-up lacks goal minutes, the player page's higher tally is used. | |
+| `sent_off` | boolean | Required | None. | | |
+| `substitution_detail` | text | Optional | None. | Raw source text, e.g. "ON for X 67'". | |
+| `sub_on_minute` | integer | Optional | None. | Substitutes only. | |
+| `minutes` | integer | Optional | Value + `minutes_status` + `minutes_precision` (D-05). | Calculated (rule `MINUTES_FROM_LINEUP_v1`): starters from 0, substitutes from `sub_on_minute`, to the minute substituted off or the end of the match (90, or 120 after extra time). Stoppage time is not counted. Sent-off players and substitutions without a minute → `unknown`. Cup matches where extra time is not recorded either way → precision `at_least`. | Season sums in dataset 2 use `partial` when any match's minutes are unknown. |
+
+
+## Part 10 — External player-season statistics (dataset 32)
+
+**Status:** Requested by the owner 2026-12-05 ("Create a new table (seasonal player data) if it makes sense"). Model: `src/schema/external_season_stats.py`.
+
+### 10-1 — `external_player_season_stats.csv` (new dataset 32)
+
+One row = one outside source's figures for one player, season and competition group, stored exactly as the source reports them. It is a cross-check table: datasets 2–4 are not overwritten from it. First source: Wikipedia season pages ("Squad statistics") and player pages (club career table, Manchester United first-team rows only). Key `(source, source_page_type, source_player_ref or source_player_name, season_id, raw_competition_label)`. Differences against the MUFCInfo-derived tables are listed for review in `wiki_comparison.csv`.
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `canonical_player_id` | text `P#####` | Optional | None. | Present exactly when `match_status` = `matched`. | FK → dataset 1. |
+| `match_status` | enum {`matched`, `unmatched`, `ambiguous`} | Required | None. | Matched on the linked article first, then name within the season's players. | Unmatched rows are mostly squad members with no competitive appearance. |
+| `source` | text | Required | None. | e.g. `wikipedia`. | |
+| `source_page_type` | enum {`season_page`, `player_page`} | Required | None. | | |
+| `source_url` | text (https) | Required | None. | | |
+| `source_player_ref` | text | Optional | None. | Source's own identifier (Wikipedia article title). | One of ref or name is required. |
+| `source_player_name` | text | Optional | None. | Name as printed. | |
+| `season_id` | text `YYYY-YY` | Required | None. | | |
+| `competition_group` | enum {`league`, `fa_cup`, `league_cup`, `europe`, `other`, `non_league`, `total`} | Required | None. | `non_league` = competitions outside this dataset's competitive scope (e.g. the Football Alliance). | |
+| `raw_competition_label` | text | Required | None. | Column heading as printed (e.g. "Rumbelows Cup"). | |
+| `appearances` | integer | Optional | Value + status + precision (D-05). | On season pages using the "starts(sub)" format, = starts + substitute appearances. | |
+| `starts` | integer | Optional | Value + status + precision. | Only where the source separates substitute appearances; else `not_tracked`. | |
+| `substitute_appearances` | integer | Optional | Value + status + precision. | As above. | |
+| `goals` | integer | Optional | Value + status + precision. | | |
+| `yellow_cards` | integer | Optional | Value + status + precision. | Season-page "Discipline" column, total rows only; else `not_tracked`. | |
+| `red_cards` | integer | Optional | Value + status + precision. | As above. | |
+| `needs_review` | boolean | Required | None. | `true` when the row is not matched. | |

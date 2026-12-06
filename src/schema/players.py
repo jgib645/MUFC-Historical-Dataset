@@ -227,11 +227,13 @@ def _season_start_year(season_id: str) -> int:
     return int(season_id[:4])
 
 
-# The 14 value-state pairs (Part 1b + Pass 3-3), in dictionary order.
+# The 16 value-state pairs (Part 1b + Pass 3-3), in dictionary order.
 _VALUE_STATE_PAIRS = (
     ("full_name", "full_name_status"),
     ("date_of_birth", "date_of_birth_status"),
     ("place_of_birth", "place_of_birth_status"),
+    ("date_of_death", "date_of_death_status"),
+    ("place_of_death", "place_of_death_status"),
     ("nationality", "nationality_status"),
     ("position_group", "position_group_status"),
     ("primary_position", "primary_position_status"),
@@ -269,6 +271,11 @@ class MufcPlayer(BaseModel):
     date_of_birth_approximate: Optional[bool] = None
     place_of_birth: Optional[str] = None
     place_of_birth_status: Optional[ValueStatus] = None
+    date_of_death: Optional[str] = None
+    date_of_death_status: Optional[ValueStatus] = None
+    date_of_death_approximate: Optional[bool] = None
+    place_of_death: Optional[str] = None
+    place_of_death_status: Optional[ValueStatus] = None
     nationality: Optional[list[str]] = None
     nationality_status: Optional[ValueStatus] = None
 
@@ -330,13 +337,14 @@ class MufcPlayer(BaseModel):
     def _check_display_name(cls, value):
         return _nonempty_str(value, "display_name")
 
-    @field_validator("full_name", "place_of_birth", "identity_notes", "academy_note")
+    @field_validator("full_name", "place_of_birth", "place_of_death", "identity_notes", "academy_note")
     @classmethod
     def _blank_text_to_none(cls, value):
         return _blank_to_none(value)
 
     @field_validator(
         "date_of_birth",
+        "date_of_death",
         "mufc_debut_date",
         "mufc_last_appearance_date",
         "academy_start_date",
@@ -375,6 +383,7 @@ class MufcPlayer(BaseModel):
 
     @field_validator(
         "date_of_birth_approximate",
+        "date_of_death_approximate",
         "mufc_debut_date_approximate",
         "mufc_last_appearance_date_approximate",
         "academy_start_date_approximate",
@@ -449,6 +458,9 @@ class MufcPlayer(BaseModel):
 
         # 5. Ordering rules (rows 177–180, 687). Comparison of mixed-precision
         # dates over shared components is an implementation choice.
+        if self.date_of_birth is not None and self.date_of_death is not None:
+            if not _partial_date_leq(self.date_of_birth, self.date_of_death):
+                raise ValueError("date_of_birth must be ≤ date_of_death when both are present")
         if self.mufc_debut_date is not None and self.mufc_last_appearance_date is not None:
             if not _partial_date_leq(self.mufc_debut_date, self.mufc_last_appearance_date):
                 raise ValueError(

@@ -1,0 +1,10 @@
+ground_code,primary_name,locality,locality_status,latitude,latitude_status,longitude,longitude_status,opened_date,opened_date_status,closed_date,closed_date_status,ground_note,needs_review
+NORTH_ROAD,North Road,,unknown,,,,,,unknown,,unknown,"Name as given in MUFCInfo match records: 'North Road, (Monsall)'. Location, opening and closing dates not yet sourced.",false
+BANK_STREET,Bank Street,,unknown,,,,,,unknown,,unknown,"Name as given in MUFCInfo match records: 'Bank Street'. Location, opening and closing dates not yet sourced.",false
+OLD_TRAFFORD,Old Trafford,,unknown,,,,,,unknown,,unknown,"Name as given in MUFCInfo match records: 'Old Trafford'. Location, opening and closing dates not yet sourced.",false
+MAINE_ROAD,Maine Road,,unknown,,,,,,unknown,,unknown,"Name as given in MUFCInfo match records: 'Maine Road'. Location, opening and closing dates not yet sourced.",false
+GOODISON_PARK,Goodison Park,,unknown,,,,,,unknown,,unknown,"Name as given in MUFCInfo match records: 'Goodison Park'. Location, opening and closing dates not yet sourced.",false
+LEEDS_ROAD,Leeds Road,,unknown,,,,,,unknown,,unknown,"Name as given in MUFCInfo match records: 'Leeds Road'. Location, opening and closing dates not yet sourced.",false
+ANFIELD,Anfield,,unknown,,,,,,unknown,,unknown,"Name as given in MUFCInfo match records: 'Anfield'. Location, opening and closing dates not yet sourced.",false
+VICTORIA_GROUND,Victoria Ground,,unknown,,,,,,unknown,,unknown,"Name as given in MUFCInfo match records: 'Victoria Ground'. Location, opening and closing dates not yet sourced.",false
+HOME_PARK,Home Park,,unknown,,,,,,unknown,,unknown,"Name as given in MUFCInfo match records: 'Home Park'. Location, opening and closing dates not yet sourced.",false
