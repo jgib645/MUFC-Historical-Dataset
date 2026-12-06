@@ -1,10 +1,9 @@
-"""Typed row models for player movements and assist observations (DATA_DICTIONARY Part 12).
+"""Typed row models for player movements and wages (DATA_DICTIONARY Part 12).
 
 Authority: ``docs/DATA_DICTIONARY.md`` Part 12 (proposed 2026-12-05, awaiting owner approval).
 
 - ``PlayerTransfer``     — dataset 37, ``mufc_player_transfers.csv`` (§12-1)
-- ``AssistObservation``  — dataset 38, ``mufc_assist_observations.csv`` (§12-2)
-- ``PlayerWage``         — dataset 39, ``mufc_player_wages.csv`` (§12-3)
+- ``PlayerWage``         — dataset 39, ``mufc_player_wages.csv`` (§12-2)
 
 Key uniqueness and foreign keys (players, opponents, matches) are checked by the tests on the
 published files, not by these models.
@@ -21,9 +20,7 @@ from pydantic import BaseModel, ConfigDict, field_validator, model_validator
 from src.schema.common import validate_player_id, validate_season_id
 
 _TRANSFER_ID_RE = re.compile(r"^TR[0-9]{5,}$")
-_AO_ID_RE = re.compile(r"^AO[0-9]{4,}$")
 _OPP_ID_RE = re.compile(r"^OPP[0-9]{4,}$")
-_MATCH_ID_RE = re.compile(r"^M[0-9]{5,}$")
 _DAY_RE = re.compile(r"^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$")
 _MONTH_RE = re.compile(r"^[0-9]{4}-(0[1-9]|1[0-2])$")
 _YEAR_RE = re.compile(r"^[0-9]{4}$")
@@ -267,88 +264,6 @@ class PlayerTransfer(BaseModel):
             raise ValueError("corroboration needs a secondary source")
         if self.needs_review and not self.review_note:
             raise ValueError("needs_review requires review_note")
-        return self
-
-
-class AssistObservationType(str, Enum):
-    MATCH = "match"
-    RUNNING_TOTAL_SEASON_ALL_COMPS = "running_total_season_all_comps"
-    RUNNING_TOTAL_SEASON_LEAGUE = "running_total_season_league"
-    RUNNING_TOTAL_EUROPEAN = "running_total_european"
-    RUNNING_TOTAL_SPAN = "running_total_span"
-    RUNNING_TOTAL_CAREER_ALL_COMPS = "running_total_career_all_comps"
-    RUNNING_TOTAL_CAREER_PREMIER_LEAGUE = "running_total_career_premier_league"
-    CAREER_TOTAL_PREMIER_LEAGUE = "career_total_premier_league"
-    SEASON_TOTAL_LEAGUE = "season_total_league"
-
-
-class AssistQualifier(str, Enum):
-    EXACT = "exact"
-    AT_LEAST = "at_least"
-    DERIVED = "derived"
-
-
-class AssistObservation(BaseModel):
-    """One row of ``mufc_assist_observations.csv``: assists credited to a player in a source's prose."""
-
-    model_config = ConfigDict(extra="forbid")
-
-    assist_observation_id: str
-    canonical_player_id: str
-    player_name: str
-    observation_type: AssistObservationType
-    match_id: Optional[str] = None
-    match_date: str
-    season_id: str
-    assists: int
-    assists_qualifier: AssistQualifier
-    assisted_player_ids: Optional[str] = None
-    assisted_player_names: Optional[str] = None
-    source: Source
-    source_url: str
-    source_quote: str
-    link_note: Optional[str] = None
-
-    @field_validator("assist_observation_id", mode="before")
-    @classmethod
-    def _id(cls, v):
-        return _pattern(v, _AO_ID_RE, "assist_observation_id")
-
-    @field_validator("canonical_player_id", mode="before")
-    @classmethod
-    def _pid(cls, v):
-        return validate_player_id(_blank(v))
-
-    @field_validator("season_id", mode="before")
-    @classmethod
-    def _sid(cls, v):
-        return validate_season_id(_blank(v))
-
-    @field_validator("match_id", mode="before")
-    @classmethod
-    def _mid(cls, v):
-        return _pattern(v, _MATCH_ID_RE, "match_id")
-
-    @field_validator("match_date", mode="before")
-    @classmethod
-    def _md(cls, v):
-        return _pattern(v, _DAY_RE, "match_date")
-
-    @field_validator("assisted_player_ids", "assisted_player_names", "link_note", mode="before")
-    @classmethod
-    def _opt(cls, v):
-        return _blank(v)
-
-    @model_validator(mode="after")
-    def _rules(self):
-        if self.assists < 1:
-            raise ValueError("assists must be at least 1")
-        if self.observation_type == AssistObservationType.MATCH and not self.match_id:
-            raise ValueError("match observations need match_id")
-        ids = (self.assisted_player_ids or "").split(";") if self.assisted_player_ids else []
-        names = (self.assisted_player_names or "").split(";") if self.assisted_player_names else []
-        if len(ids) != len(names):
-            raise ValueError("assisted_player_ids and assisted_player_names must pair up")
         return self
 
 

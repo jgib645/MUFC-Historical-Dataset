@@ -1287,9 +1287,9 @@ One row = one award and one season in which the award existed (from `first_award
 - **P-11-5** Women's, academy and reserve awards are included with blank `canonical_player_id` where the person is not in `mufc_players.csv`.
 - **P-11-6** FIFA World Cup, European Championship and Club World Cup awards are collected for players who played for United that season: official awards, the World Cup fans' Dream Team, and (flagged) the 1966 France Football/L'Équipe Golden Ball pick. Media all-star teams are not collected.
 
-## Part 12 — Player movements, assist observations and wages (datasets 37–39)
+## Part 12 — Player movements and wages (datasets 37 and 39)
 
-**Status:** Requested by the owner 2026-12-05 ("the way players are acquired is important … academy, bought from another club and at what price, their wages per week, free transfer, temporary loaned player"; and "address the lack of assist data … going back as far as possible"). Proposed; decisions P-12-1 to P-12-6 below await owner approval. Model: `src/schema/transfers.py`. Build: `tools/transfers/`, `tools/assists/`.
+**Status:** Requested by the owner 2026-12-05 ("the way players are acquired is important … academy, bought from another club and at what price, their wages per week, free transfer, temporary loaned player"). Assists, asked for in the same message, are Part 13 (PR 11); dataset 38 is not used. Proposed; decisions P-12-1 to P-12-6 below await owner approval. Model: `src/schema/transfers.py`. Build: `tools/transfers/`.
 
 Sources: MUFCInfo is primary. Each MUFCInfo player page has a "Signing Info" line and a "Farewell" line (free text) that the build parses into movement rows. Wikipedia is secondary: the In/Out/Loan in/Loan out tables of the season articles (1984-85 onward) and the "Senior career" rows of player infoboxes (loans and wartime guest spells away from United). Wikipedia never overwrites a MUFCInfo value; it fills a fee MUFCInfo leaves blank, adds movements MUFCInfo does not record (loans out, youth players who never played), and is noted when it differs. Transfermarkt is not used. All money is GBP nominal, no inflation adjustment.
 
@@ -1326,29 +1326,7 @@ One row = one movement of one player into, out of, or within (professional contr
 | `needs_review` | boolean | Required | None. | | |
 | `review_note` | text | Optional | None. | Required when `needs_review` is true. | |
 
-### 12-2 — `mufc_assist_observations.csv` (dataset 38)
-
-One row = assists credited to one United player in a source's prose: either for one match (`match`) or a running total quoted in a match note. This is not a complete assist record (see P-12-4); it keeps every assist the permitted sources mention, with the quote.
-
-| Field | Type | Required | Value state | Rules | Notes |
-|---|---|---|---|---|---|
-| `assist_observation_id` | text `AO####` | Required | None. | Unique. | |
-| `canonical_player_id` | text `P#####` | Required | None. | FK → dataset 1. | |
-| `player_name` | text | Required | None. | | |
-| `observation_type` | enum {`match`, `running_total_season_all_comps`, `running_total_season_league`, `running_total_european`, `running_total_span`, `running_total_career_all_comps`, `running_total_career_premier_league`, `career_total_premier_league`, `season_total_league`} | Required | None. | | |
-| `match_id` | text `M#####` | Optional | None. | Required for `match`. For totals, the match whose note quotes the total. | |
-| `match_date` | date | Required | None. | | |
-| `season_id` | text `YYYY-YY` | Required | None. | | |
-| `assists` | integer | Required | Value + `assists_qualifier` ∈ {`exact`, `at_least`, `derived`}. | ≥ 1. | `at_least` when the note names one assist but may not list all; `derived` when worked out from the wording. |
-| `assists_qualifier` | enum {`exact`, `at_least`, `derived`} | Required | None. | See `assists`. | |
-| `assisted_player_ids` | text | Optional | None. | `;`-separated, paired with names. | |
-| `assisted_player_names` | text | Optional | None. | | |
-| `source` | enum | Required | None. | | |
-| `source_url` | text | Required | None. | | |
-| `source_quote` | text | Required | None. | | |
-| `link_note` | text | Optional | None. | | |
-
-### 12-3 — `mufc_player_wages.csv` (dataset 39)
+### 12-2 — `mufc_player_wages.csv` (dataset 39)
 
 One row = one weekly wage paid by United to a player, as published. Only figures a permitted source states are kept; nothing is estimated.
 
@@ -1371,6 +1349,6 @@ One row = one weekly wage paid by United to a player, as published. Only figures
 - **P-12-1** Movements get their own table (not the squad table), one row per movement, so two spells, loans out and back, and fees fit.
 - **P-12-2** MUFCInfo "£" with no amount is `not_recorded`, not zero. Wikipedia fills it where it has a figure (`filled_from_secondary`).
 - **P-12-3** Youth players who left without a first-team game are kept with a blank player id (`not_in_players_table`), for academy-pathway analysis.
-- **P-12-4** Assists: no permitted source has a complete assist record. Dataset 38 keeps every assist MUFCInfo's match notes mention. A full record from 1992-93 needs a source the network policy blocks (see `tools/assists/README.md`).
+- **P-12-4** Assists are not in this part: see Part 13 (PR 11), which supersedes the assist table first proposed here.
 - **P-12-5** Wages: only figures stated in a permitted source are kept; no estimates.
 - **P-12-6** Wartime guest spells (1915–19, 1939–46) from Wikipedia infoboxes are kept as `wartime_guest`.
