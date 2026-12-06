@@ -18,6 +18,7 @@ authors:
     family-names: Gibson
 repository-code: "https://github.com/jgib645/MUFC-Historical-Dataset"
 license: CC-BY-4.0
+# Build code in tools/, src/ and tests/ is MIT licensed (LICENSE-CODE).
 keywords:
   - football
   - soccer

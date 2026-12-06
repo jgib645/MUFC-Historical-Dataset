@@ -15,7 +15,7 @@ Every Newton Heath and Manchester United first-team match, with line-ups, staff 
 | `mufc_match_winning_goals` | 3,080 | 27 | match_id |
 | `mufc_goal_assists` | 974 | 25 | goal_assist_id |
 | `mufc_assist_coverage` | 134 | 10 | season_id |
-| `mufc_wartime_scorers` | 611 | 7 | (none) |
+| `mufc_wartime_scorers` | 611 | 9 | (none) |
 | `mufc_player_of_the_match` | 88 | 16 | potm_record_id |
 | `mufc_opponents` | 288 | 11 | opponent_name |
 
@@ -25,7 +25,8 @@ Player identity, season and competition statistics, honours, finals, captaincy, 
 
 | Table | Rows | Columns | Primary key |
 |---|---:|---:|---|
-| `mufc_players` | 988 | 49 | canonical_player_id |
+| `mufc_players` | 1,059 | 50 | canonical_player_id |
+| `mufc_wartime_players` | 71 | 19 | canonical_player_id |
 | `player_source_identities` | 988 | 4 | (none) |
 | `mufc_competition_stats` | 7,926 | 84 | canonical_player_id + season_id + competition_code |
 | `mufc_seasonal_stats` | 3,348 | 84 | canonical_player_id + season_id |
@@ -116,5 +117,5 @@ Ready-made tables for modelling and network analysis, built from the packages ab
 | `match_model` | 6,637 | 71 | match_id |
 | `player_coappearance_edges` | 16,754 | 8 | player_id_a + player_id_b |
 | `player_manager_edges` | 1,641 | 8 | canonical_player_id + staff_id |
-| `player_nodes` | 988 | 11 | canonical_player_id |
+| `player_nodes` | 1,059 | 12 | canonical_player_id |
 | `manager_nodes` | 31 | 7 | staff_id |

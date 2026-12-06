@@ -10,7 +10,7 @@ Start with [`release/`](release/README.md): the dataset in themed packages (matc
 
 ## Status
 
-6,637 matches (1880 to 2026), 988 players, 72,932 line-up rows, staff, ownership and finance tables are built and merged. See [`PROJECT_STATE.md`](PROJECT_STATE.md) for open decisions.
+6,637 matches (1880 to 2026), 1,059 players (988 official and 71 wartime-only guests), 72,932 line-up rows, staff, ownership and finance tables are built and merged. See [`PROJECT_STATE.md`](PROJECT_STATE.md) for open decisions.
 
 ## Layout
 
@@ -34,7 +34,8 @@ MUFCInfo.com, used with the site owner's permission, is the primary source; Wiki
 
 ## Licence
 
-Data and documentation are released under [CC BY 4.0](LICENSE). Credit this dataset and MUFCInfo.
+- **Data and documentation** (`release/`, `data/`, `docs/`): [CC BY 4.0](LICENSE). Credit this dataset and MUFCInfo.
+- **Code** (`tools/`, `src/`, `tests/`): [MIT](LICENSE-CODE).
 
 ## Running the tests
 

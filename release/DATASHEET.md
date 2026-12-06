@@ -17,7 +17,7 @@ This follows the structure of *Datasheets for Datasets* (Gebru et al., 2021). Fi
 | Matches | 6,637 | 20 Nov 1880 to 2 Dec 2026; 6,203 official, 405 wartime, 18 friendly, 4 pre-season, 3 expunged, 3 void, 1 abandoned |
 | Matches with a line-up | 6,070 | Every official match except 133 early ones; no wartime line-ups |
 | Player line-up rows | 72,932 | 66,769 starts, 6,163 substitute appearances |
-| Players | 988 | Players with a United first-team record (wartime guests are being added separately) |
+| Players | 1,059 | 988 with an official United record, plus 71 wartime-only guests (`player_scope` = `wartime_only`) |
 | Player season and competition rows | 3,348 and 7,926 | |
 | Staff, tenures, match-staff links | 87, 112, 9,002 | Manager in charge for 6,167 of 6,203 official matches |
 | Ownership periods, owners, stakes | 12, 19, 29 | |
@@ -67,7 +67,7 @@ From the analyst gap audit (`docs/ANALYST_GAP_AUDIT.md`), ranked by how much the
 2. **Assists are partial.** 974 goals have assist information, from under 1% of goals before 1970 to about 16% in 2004 to 2012. Season and career `assists` stay `not_tracked`; never sum the goal-level table into totals. Permission to use Premier League and UEFA assist data has been requested and is pending; nothing from those sources is included.
 3. **No yellow cards or goal events per match.** Yellow cards exist only as season totals from Wikipedia, mainly from 1995.
 4. **No opponent strength.** There is no opponent league position or rating; add one if you need it.
-5. **Wartime matches have no line-ups.** Scorers only. Guest players without a player record are being added in a separate build (`player_scope` = `wartime_only`).
+5. **Wartime matches have no line-ups.** Scorers only. 71 wartime-only guest players have records (28 identified, 3 probable, 40 known by name only); 40 of those records rest on a surname alone, and 9 wartime scorer rows are left unlinked as uncertain (see `notes/README_WARTIME.md`).
 6. **`decided_by` unknown** for 1,186 cup matches, so older extra-time results can't always be told from 90-minute ones.
 7. **Thin early coverage.** 164 early matches have no line-up; 1880s attendance is known for about half; 1960s substitutes are 10% recorded.
 8. **Five early matches** (1892 to 1894) where player goals and the match score disagree.
@@ -87,7 +87,7 @@ From the analyst gap audit (`docs/ANALYST_GAP_AUDIT.md`), ranked by how much the
 
 ## Distribution
 
-Distributed from the GitHub repository under CC BY 4.0, as CSV, Parquet and a gzipped SQLite file. Some text columns quote short passages from sources; those quotations remain under their sources' terms, and Wikipedia text is CC BY-SA.
+Distributed from the GitHub repository under CC BY 4.0 (data and documentation; the build code is MIT), as CSV, Parquet and a gzipped SQLite file. Some text columns quote short passages from sources; those quotations remain under their sources' terms, and Wikipedia text is CC BY-SA.
 
 ## Maintenance
 

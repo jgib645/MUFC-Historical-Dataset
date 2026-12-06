@@ -44,7 +44,7 @@ Join on `match_id`, not on the date: two dates have two matches each.
 
 Only official matches count toward records. Every match carries `match_category` (official, wartime, friendly, preseason, expunged, void, abandoned) and `counts_as_competitive` (true only for official). Wartime, friendly and pre-season matches are kept so you can include them on purpose. The Charity or Community Shield and the UEFA Super Cup count as official. In SQLite, the views `official_matches` and `match_model_official` apply the filter for you.
 
-When the wartime guest-player records are added, `mufc_players.player_scope` separates `official` players from `wartime_only` guests. Filter on `player_scope = 'official'` for official player statistics.
+`mufc_players.player_scope` separates the 988 `official` players from 71 `wartime_only` guests who appear only in wartime scorer records (`players/mufc_wartime_players` has their details). Filter on `player_scope = 'official'` for official player statistics.
 
 ## Research extracts (`research/`)
 
@@ -92,4 +92,4 @@ The wartime guest-player build must run after the MUFCInfo players-table rebuild
 
 ## Licence
 
-Data and documentation: [Creative Commons Attribution 4.0 International](../LICENSE) (CC BY 4.0). Attribution means citing this dataset and crediting MUFCInfo. Some text columns quote short passages from their sources (for example `source_quote`); those passages stay under their sources' own terms, and Wikipedia text is CC BY-SA.
+Data and documentation: [Creative Commons Attribution 4.0 International](../LICENSE) (CC BY 4.0). The build code in `tools/`, `src/` and `tests/` is under the [MIT licence](../LICENSE-CODE). Attribution means citing this dataset and crediting MUFCInfo. Some text columns quote short passages from their sources (for example `source_quote`); those passages stay under their sources' own terms, and Wikipedia text is CC BY-SA.
