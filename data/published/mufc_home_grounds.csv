@@ -1,0 +1,13 @@
+ground_code,start_date,start_date_status,end_date,end_date_status,home_ground_type,team_code,reason_event_id,needs_review
+NORTH_ROAD,1890-10-04,calculated,1893-09-02,calculated,primary,first_team,,false
+BANK_STREET,1893-09-02,calculated,1910-02-19,calculated,primary,first_team,,false
+OLD_TRAFFORD,1910-02-19,calculated,,,primary,first_team,,false
+MAINE_ROAD,1946-01-09,calculated,1949-05-08,calculated,temporary,first_team,,true
+GOODISON_PARK,1948-01-24,calculated,1948-01-25,calculated,occasional,first_team,,false
+LEEDS_ROAD,1948-02-07,calculated,1948-02-08,calculated,occasional,first_team,,false
+MAINE_ROAD,1956-09-26,calculated,1956-09-27,calculated,occasional,first_team,,false
+MAINE_ROAD,1956-10-17,calculated,1956-10-18,calculated,occasional,first_team,,false
+MAINE_ROAD,1957-02-06,calculated,1957-02-07,calculated,occasional,first_team,,false
+ANFIELD,1971-08-20,calculated,1971-08-21,calculated,occasional,first_team,,false
+VICTORIA_GROUND,1971-08-23,calculated,1971-08-24,calculated,occasional,first_team,,false
+HOME_PARK,1977-10-05,calculated,1977-10-06,calculated,occasional,first_team,,false

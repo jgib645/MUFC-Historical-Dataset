@@ -1,0 +1,100 @@
+"""Which Wikipedia table holds each award, and which columns to read.
+
+Keys: aw (award_id), page, sel (function of table dict -> bool), period ('season'|'year'|'month'),
+pcol (period column header regex; 'chain:N' = take from heading N), mcol (month column, for 'month'),
+who (recipient column regex), club (club column regex; None = row text), rank (placing column regex),
+stat (column regex, unit), result (default result), label (award_variant), team (team_code override),
+pos (position column regex), recipient ('player'|'manager').
+"""
+import re
+
+def hdr(*pats):
+    """Select tables whose header contains every regex."""
+    return lambda t: all(any(re.search(p, h, re.I) for h in t["header"]) for p in pats)
+
+def near(p):
+    return lambda t: re.search(p, t["near"] + " | " + " | ".join(t["chain"]), re.I) is not None
+
+def both(a, b):
+    return lambda t: a(t) and b(t)
+
+SPECS = [
+ dict(aw="AW001", page="Sir_Matt_Busby_Player_of_the_Year", sel=lambda t: t["index"] == 0 and hdr("Season", "Name")(t), period="season", pcol="Season", who="Name", club=None, all_rows=True),
+ dict(aw="AW002", page="Sir_Matt_Busby_Player_of_the_Year", sel=both(hdr("Season", "Name"), near(r"^Players' Player")), period="season", pcol="Season", who="Name", club=None, all_rows=True),
+ dict(aw="AW003", page="Sir_Matt_Busby_Player_of_the_Year", sel=both(hdr("Season", "Name"), near(r"^Manager's Player")), period="season", pcol="Season", who="Name", club=None, all_rows=True, result="special_award"),
+ dict(aw="AW004", page="Manchester_United_F.C._Reserves_and_Academy", sel=hdr("Season", "Young Player of the Year"), period="season", pcol="Season", who="Young Player of the Year", club=None, all_rows=True, team="academy"),
+ dict(aw="AW005", page="Manchester_United_F.C._Reserves_and_Academy", sel=hdr("Season", "Reserve Team Player"), period="season", pcol="Season", who="Reserve Team Player", club=None, all_rows=True, team="reserves"),
+ dict(aw="AW006", page="Manchester_United_F.C._Women", sel=hdr("Season", "^Player of the Year"), period="season", pcol="Season", who="^Player of the Year", club=None, all_rows=True, team="women", women_poty=0),
+ dict(aw="AW007", page="Manchester_United_F.C._Women", sel=hdr("Season", "Players' Player of the Year"), period="season", pcol="Season", who="Players' Player", club=None, all_rows=True, team="women", women_poty=1),
+ dict(aw="AW020", page="PFA_Players'_Player_of_the_Year", sel=hdr("Year", "Player", "Club"), period="season", pcol="Year", who="^Player", club="^Club"),
+ dict(aw="AW021", page="PFA_Young_Player_of_the_Year", sel=hdr("Year", "Player", "Club"), period="season", pcol="Year", who="^Player", club="^Club"),
+ dict(aw="AW022", page="PFA_Fans'_Player_of_the_Year", sel=hdr("League", "Player", "Club"), period="year", pcol="chain:near", who="^Player", club="^Club", label_col="League"),
+ dict(aw="AW024", page="PFA_Merit_Award", sel=hdr("Year", "Winner"), period="year", pcol="Year", who="Winner", club=None, known_only=True, career=True),
+ dict(aw="AW025", page="PFA_Women's_Players'_Player_of_the_Year", sel=hdr("Year|Season", "Player", "Club"), period="season", pcol="Year|Season", who="^Player", club="^Club", team="women"),
+ dict(aw="AW026", page="PFA_Women's_Young_Player_of_the_Year", sel=hdr("Year|Season", "Player", "Club"), period="season", pcol="Year|Season", who="^Player", club="^Club", team="women"),
+ dict(aw="AW027", page="FWA_Footballer_of_the_Year", sel=hdr("Year", "Player", "Club"), period="season", pcol="Year", who="^Player", club="^Club"),
+ dict(aw="AW028", page="FWA_Women's_Footballer_of_the_Year", sel=hdr("Year|Season", "Player", "Club"), period="season", pcol="Year|Season", who="^Player", club="^Club", team="women"),
+ dict(aw="AW029", page="FWA_Tribute_Award", sel=hdr("Season", "Person"), period="season", pcol="Season", who="Person", club=None, known_only=True, career=True),
+ dict(aw="AW030", page="Premier_League_Player_of_the_Season", sel=hdr("Season", "Player", "Club"), period="season", pcol="Season", who="^Player", club="^Club"),
+ dict(aw="AW031", page="Premier_League_Young_Player_of_the_Season", sel=hdr("Season", "Player", "Club"), period="season", pcol="Season", who="^Player", club="^Club"),
+ dict(aw="AW032", page="Premier_League_Manager_of_the_Season", sel=hdr("Season", "Manager", "Club"), period="season", pcol="Season", who="^Manager", club="^Club", recipient="manager"),
+ dict(aw="AW033", page="Premier_League_Player_of_the_Month", sel=hdr("Month", "Year", "Player", "Club"), period="month", pcol="Year", mcol="Month", who="^Player", club="^Club"),
+ dict(aw="AW034", page="Premier_League_Manager_of_the_Month", sel=hdr("Month", "Year", "Manager", "Club"), period="month", pcol="Year", mcol="Month", who="^Manager", club="^Club", recipient="manager"),
+ dict(aw="AW035", page="Premier_League_Goal_of_the_Month", sel=hdr("Month", "Year", "Player", "Team"), period="month", pcol="Year", mcol="Month", who="^Player", club="^Team", match_cols=("Date", "Opponents")),
+ dict(aw="AW036", page="Premier_League_Save_of_the_Month", sel=hdr("Month", "Year", "Player", "Team"), period="month", pcol="Year", mcol="Month", who="^Player", club="^Team", match_cols=("Date", "Opponents")),
+ dict(aw="AW037", page="Premier_League_Goal_of_the_Season", sel=hdr("Season", "Player", "Team"), period="season", pcol="Season", who="^Player", club="^Team", match_cols=("Date", "Opponent")),
+ dict(aw="AW038", page="Premier_League_Save_of_the_Season", sel=hdr("Season", "Player", "Team|Club"), period="season", pcol="Season", who="^Player", club="^Team|^Club"),
+ dict(aw="AW039", page="Premier_League_Golden_Boot", sel=hdr("Season", "Player", "Club", "Goals"), period="season", pcol="Season", who="^Player", club="^Club", stat=("^Goals", "goals")),
+ dict(aw="AW040", page="Premier_League_Golden_Glove", sel=hdr("Season", "Player", "Club", "Clean"), period="season", pcol="Season", who="^Player", club="^Club", stat=("Clean", "clean_sheets")),
+ dict(aw="AW041", page="Premier_League_Playmaker_of_the_Season", sel=hdr("Season", "Player", "Club", "Assists"), period="season", pcol="Season", who="^Player", club="^Club", stat=("Assists", "assists")),
+ dict(aw="AW042", page="Premier_League_Game_Changer_of_the_Season", sel=hdr("Season", "Player", "Club"), period="season", pcol="Season", who="^Player", club="^Club", match_cols=("Date", "Opponent")),
+ dict(aw="AW043", page="Premier_League_Hall_of_Fame", sel=hdr("Year", "Player", "Clubs"), period="year", pcol="Year", who="^Player", club="^Clubs", career=True),
+ dict(aw="AW043", page="Premier_League_Hall_of_Fame", sel=hdr("Year", "Manager", "Clubs"), period="year", pcol="Year", who="^Manager", club="^Clubs", career=True, recipient="manager"),
+ dict(aw="AW044", page="List_of_English_football_first_tier_top_scorers", sel=hdr("Season", "Player", "Club", "Goals"), period="season", pcol="Season", who="^Player", club="^Club", stat=("^Goals", "goals"), multi=True),
+ dict(aw="AW045", page="Alan_Hardaker_Trophy", sel=hdr("Final", "Player", "Team"), period="year", pcol="Final", who="^Player", club="^Team"),
+ dict(aw="AW046", page="BBC_Goal_of_the_Season", sel=hdr("Season", "Scorer", "For"), period="season", pcol="Season", who="Scorer", club="^For$", match_cols=("Date", "Against")),
+ dict(aw="AW047", page="LMA_Manager_of_the_Year", sel=both(hdr("Year", "Manager", "Club"), lambda t: t["index"] == 0), period="season_end", pcol="Year", who="^Manager", club="^Club", recipient="manager"),
+ dict(aw="AW048", page="English_Football_Hall_of_Fame", sel=hdr("Year", "Name", "Clubs"), period="year", pcol="Year", who="^Name", club="^Clubs", career=True),
+ dict(aw="AW049", page="BBC_Sports_Personality_of_the_Year_Award", sel=hdr("Edition", "Year", "Winner", "Second"), period="year", pcol="Year", who="Winner", club=None, known_only=True, place_cols={"^Winner$": "winner", "^Second$": "second", "^Third$": "third"}),
+ dict(aw="AW049", page="BBC_Sports_Personality_of_the_Year", sel=hdr("Year", "Winner", "Rationale"), period="year", pcol="Year", who="Winner", club=None, known_only=True, label_from_chain=True, result="special_award"),
+ dict(aw="AW050", page="BBC_Sports_Personality_of_the_Year_Coach_Award", sel=hdr("Year", "Winner", "Coach of"), period="year", pcol="Year", who="Winner", club="Coach of", recipient="manager"),
+ dict(aw="AW051", page="BBC_Sports_Personality_of_the_Year_Lifetime_Achievement_Award", sel=hdr("Year", "Winner"), period="year", pcol="Year", who="Winner", club=None, career=True),
+ dict(aw="AW052", page="BBC_Young_Sports_Personality_of_the_Year", sel=hdr("Year", "Winner"), period="year", pcol="Year", who="Winner", club=None, known_only=True),
+ dict(aw="AW053", page="BBC_Women's_Footballer_of_the_Year", sel=hdr("Year", "Winner"), period="year", pcol="Year", who="Winner", club="Winner", team="women"),
+ dict(aw="AW054", page="England_Player_of_the_Year", sel=hdr("Year", "Place", "Player", "Club"), period="year", pcol="Year", who="^Player", club="^Club", rank="Place", label_from_chain=True),
+ dict(aw="AW055", page="Women's_Super_League_Player_of_the_Season", sel=hdr("Season", "Player", "Club"), period="season", pcol="Season", who="^Player", club="^Club", team="women"),
+ dict(aw="AW056", page="Women's_Super_League_Golden_Boot", sel=hdr("Season", "Player", "Club"), period="season", pcol="Season", who="^Player", club="^Club", team="women", stat=("Goals", "goals")),
+ dict(aw="AW070", page="Ballon_d'Or", sel=hdr("Year", "Rank", "Player", "Team"), period="year", pcol="Year", who="^Player", club="^Team", rank="Rank", stat=("Points", "points")),
+ dict(aw="AW071", page="Kopa_Trophy", sel=hdr("Year", "Rank", "Player", "Club"), period="year", pcol="Year", who="^Player", club="^Club", rank="Rank"),
+ dict(aw="AW072", page="Yashin_Trophy", sel=hdr("Year", "Rank", "Player", "Club"), period="year", pcol="Year", who="^Player", club="^Club", rank="Rank"),
+ dict(aw="AW073", page="Gerd_Müller_Trophy", sel=hdr("Year", "Player", "Club"), period="year", pcol="Year", who="^Player", club="^Club"),
+ dict(aw="AW074", page="European_Golden_Shoe", sel=hdr("Season", "Player", "Club", "Goals"), period="season", pcol="Season", who="^Player", club="^Club", stat=("^Goals", "goals")),
+ dict(aw="AW075", page="UEFA_Men's_Player_of_the_Year_Award", sel=hdr("Rank", "Player", "Club"), period="season", pcol="chain:near", who="^Player", club="^Club", rank="Rank"),
+ dict(aw="AW076", page="UEFA_Club_Football_Awards", sel=both(hdr("Season", "Player", "Club"), near(r"Club Footballer|Best Goalkeeper|Best Defender|Best Midfielder|Best Forward")), period="season", pcol="Season", who="^Player", club="^Club", label_from_chain=True),
+ dict(aw="AW078", page="UEFA_Champions_League_Player_of_the_Season", sel=hdr("Season", "Player", "Club"), period="season", pcol="Season", who="^Player", club="^Club"),
+ dict(aw="AW079", page="List_of_European_Cup_and_UEFA_Champions_League_top_scorers", sel=hdr("Season", "Player", "Club", "Goals"), period="season", pcol="Season", who="^Player", club="^Club", stat=("Goals", "goals"), multi=True),
+ dict(aw="AW081", page="UEFA_Club_Football_Awards", sel=hdr("Season", "Coach", "Club"), period="season", pcol="Season", who="^Coach", club="^Club", recipient="manager"),
+ dict(aw="AW081", page="UEFA_Men's_Coach_of_the_Year_Award", sel=hdr("Rank", "Coach", "Team"), period="season", pcol="chain:near", who="^Coach", club="^Team", rank="Rank", recipient="manager"),
+ dict(aw="AW083", page="Golden_Boy_(award)", sel=hdr("Year", "Winner", "Club"), period="year", pcol="Year", who="Winner", club="^Club"),
+ dict(aw="AW084", page="Bravo_Award", sel=hdr("Year", "Player", "Club"), period="year", pcol="Year", who="^Player", club="^Club"),
+ dict(aw="AW085", page="Onze_d'Or", sel=hdr("Year", "Coach", "Club"), period="year", pcol="Year", who="^Coach", club="^Club", recipient="manager", label="Coach of the Year"),
+ dict(aw="AW085", page="Onze_d'Or", sel=hdr("Year", "Onze d'Or"), period="year", pcol="Year", who="Onze", club=None, known_only=True, place_cols={"^Onze d'Or$": "winner", "^Onze d'Argent$": "second", "^Onze de Bronze$": "third"}),
+ dict(aw="AW086", page="UEFA_Women's_Player_of_the_Year_Award", sel=hdr("Rank", "Player", "Club"), period="season", pcol="chain:near", who="^Player", club="^Club", rank="Rank", team="women"),
+ dict(aw="AW100", page="FIFA_World_Player_of_the_Year", sel=hdr("Year", "Rank", "Player", "Team"), period="year", pcol="Year", who="^Player", club="^Team", rank="Rank", stat=("Points", "points")),
+ dict(aw="AW101", page="FIFA_Ballon_d'Or", sel=hdr("Year", "Rank", "Player"), period="year", pcol="Year", who="^Player", club="Team|Club", rank="Rank"),
+ dict(aw="AW102", page="The_Best_FIFA_Men's_Player", sel=hdr("Year", "Rank", "Player", "Team"), period="year", pcol="Year", who="^Player", club="^Team", rank="Rank"),
+ dict(aw="AW103", page="The_Best_FIFA_Football_Awards", sel=both(hdr("Year", "Rank", "Player", "Team"), near("Goalkeeper")), period="year", pcol="Year", who="^Player", club="^Team", rank="Rank", label_from_chain=True),
+ dict(aw="AW105", page="FIFA_Puskás_Award", sel=hdr("Rank", "Player", "Team", "Opponent"), period="year", pcol="chain:near", who="^Player", club="^Team", rank="Rank"),
+ dict(aw="AW106", page="FIFA_World_Coach_of_the_Year", sel=hdr("Year", "Rank", "Name", "Team"), period="year", pcol="Year", who="^Name", club="^Team", rank="Rank", recipient="manager"),
+ dict(aw="AW106", page="The_Best_FIFA_Football_Coach", sel=hdr("Year", "Rank", "Coach", "Team"), period="year", pcol="Year", who="^Coach", club="^Team", rank="Rank", recipient="manager"),
+ dict(aw="AW106", page="The_Best_FIFA_Women's_Coach", sel=hdr("Year", "Rank", "Coach", "Team"), period="year", pcol="Year", who="^Coach", club="^Team", rank="Rank", recipient="manager", team="women"),
+ dict(aw="AW108", page="Intercontinental_Cup_(1960–2004)", sel=hdr("Year", "Player", "Club"), period="year", pcol="Year", who="^Player", club="^Club"),
+ dict(aw="AW109", page="World_Soccer_Awards", sel=both(hdr("Year"), near(r"World Player of the Year|World Manager of the Year")), period="year", pcol="Year", who=1, club=2, label_from_chain=True),
+ dict(aw="AW110", page="IFFHS_World's_Best_Goalkeeper", sel=hdr("Year", "Rank", "Player", "Club"), period="year", pcol="Year", who="^Player", club="^Club", rank="Rank"),
+ dict(aw="AW111", page="Golden_Foot", sel=hdr("Year", "Player", "Club"), period="year", pcol="Year", who="^Player", club="^Club"),
+ dict(aw="AW112", page="Globe_Soccer_Awards", sel=hdr("Award", "Winner", "Team"), period="year", pcol="chain:near", who="Winner", club="Team", label_col="Award"),
+ dict(aw="AW112", page="Globe_Soccer_Awards", sel=hdr("Year", "Rank", "Player", "Club"), period="year", pcol="Year", who="^Player", club="^Club", rank="Rank", label="Best Player of the Year (ranking)"),
+ dict(aw="AW113", page="Ballon_d'Or_Féminin", sel=hdr("Year", "Rank", "Player", "Club"), period="year", pcol="Year", who="^Player", club="^Club", rank="Rank", team="women"),
+]
+# Team selections: separate parser in build_awards.py (PFA Team of the Year, UEFA Team of the Year,
+# FIFA FIFPRO World 11, FIFA Club World Cup All-Star Team).

@@ -1,0 +1,14 @@
+event_id,canonical_player_id,involvement_code,involvement_note,player_note_id,needs_review
+CE00001,P00520,died,,N00001,false
+CE00001,P00504,died,,N00002,false
+CE00001,P00524,died,,N00003,false
+CE00001,P00511,died,,N00004,false
+CE00001,P00497,died,,N00005,false
+CE00001,P00508,died,,N00006,false
+CE00001,P00510,died,,N00007,false
+CE00001,P00521,died,,N00008,false
+CE00001,P00526,survived,,N00009,false
+CE00001,P00509,survived,,N00010,false
+CE00001,P00532,survived,,N00011,false
+CE00001,P00503,career_ended,,N00012,false
+CE00001,P00501,career_ended,,N00013,false

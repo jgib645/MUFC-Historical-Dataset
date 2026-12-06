@@ -122,6 +122,16 @@ Purpose, row grain, proposed primary key, and foreign-key/relationship notes for
 | 13 | `mufc_seasonal_breakdown.csv` | Derived roll-up of competition-level playing time and performance that keeps the preseason trophies separable (Part 2b-3; P-2b-6). | One player × one MUFC season × one `competition_scope` × one `competition_category`. | Composite `(canonical_player_id, season_id, competition_scope, competition_category)` | FK → dataset 1; derived from dataset 3 (§4.2 rules 4–5); the breakdown rows of a player-season sum to its headline totals in dataset 2 when inputs are exact and non-disputed. |
 | 14 | `mufc_competition_progress.csv` | Club-level result in each competition each season: format, stage reached, outcome, league position (Part 5; owner addition 2026-11-13). | One MUFC season × one club competition (club level, not player level). | Composite `(season_id, competition_code)` | FK → dataset 11 on `competition_code`; no player FK; joins to datasets 2 and 3 on season and competition; `champion` rows must agree with `mufc_honors.csv` (P-5-6); population gated on Stage 2+ reconnaissance (P-5-8). |
 | 15 | `mufc_squad_membership.csv` | Club squad membership by player-season and how often each member was named in a matchday squad (Part 6; owner addition 2026-11-13). | One player × one MUFC season (first-team squad membership). | Composite `(canonical_player_id, season_id)` | FK → dataset 1 (records with `player_record_status` of `confirmed` or `candidate`); 0..1 row per player-season; membership never implies an appearance (P-6-2); cross-checked against datasets 2 and 5 (Part 6, 6-2); population gated on Stage 2+ reconnaissance (P-6-7). |
+| 16 | `mufc_matches.csv` | Club-level register of competitive first-team matches (Part 7). | One competitive first-team match. | `match_id` (`M#####`) | `competition_code` → 11. No player FK. |
+| 17 | `mufc_staff.csv` | People who held club staff or executive roles (Part 7). | One person. | `staff_id` | Optional `canonical_player_id` → 1. |
+| 18 | `staff_roles.csv` *(reference)* | Normalized staff and executive roles (Part 7). | One role. | `role_code` | Lookup for 19. |
+| 19 | `mufc_staff_tenures.csv` | Dated spells in a role for a team (Part 7). | One person's spell in one role for one team. | `tenure_id` | `staff_id` → 17; `role_code` → 18; `team_code` → 25. |
+| 20 | `mufc_match_staff.csv` | Bridge linking first-team staff to matches (Part 7). | One person in one role for one match. | `(match_id, staff_id, role_code)` | `match_id` → 16; `staff_id` → 17; `tenure_id` → 19. |
+| 21 | `mufc_owners.csv` | Owning people, families, companies and the public float (Part 7). | One owning entity. | `owner_id` | `controlled_by_owner_id` → 21. |
+| 22 | `mufc_ownership_stakes.csv` | Ownership share over time (Part 7). | One owner's holding over a period with a stable percentage. | `stake_id` | `owner_id` → 21. |
+| 23 | `mufc_finance_events.csv` | Investment, share purchases, debt raised or repaid, dividends (Part 7). | One financial event. | `event_id` | Optional `owner_id` → 21. |
+| 24 | `mufc_club_finances.csv` | Annual debt burden and related figures (Part 7). | One financial year for one reporting entity. | `(fiscal_year_id, reporting_entity)` | None. |
+| 25 | `teams.csv` *(reference)* | Club teams as they existed at the time (Part 7). | One team. | `team_code` | Lookup for 19. |
 
 Relationship summary:
 - Every player-keyed dataset holds an FK on `canonical_player_id` → `mufc_players.csv` (1:N from players).
@@ -168,6 +178,8 @@ Relationship summary:
 | `full_name` | text | Optional ("where reliably documented", SPEC §3) | Value + `full_name_status`. | Blank when no value state supports one; conflicting documented names → status `disputed` + conflict record. | Formal name preferred over nicknames; input to identity resolution (§3). |
 | `date_of_birth` | reduced-precision ISO 8601 dates (trailing components omitted, e.g. 1897, 1897-05); P-1b-1 | Optional | Value + `date_of_birth_status` + `date_of_birth_approximate` (boolean; `true` only when the source says c./about, else false). | Format must match the stored components; era-plausibility check flags outliers for review — no auto-reject. | Year-only is common for early players (P-1b-1); conflicting DOBs → `disputed`. |
 | `place_of_birth` | text, at documented granularity | Optional | Value + `place_of_birth_status`. | Store the finest level sources document; do not invent modern boundaries or places. | Historical place names kept as documented. |
+| `date_of_death` | reduced-precision ISO 8601 date (P-1b-1) | Optional | Value + `date_of_death_status` + `date_of_death_approximate` (as for `date_of_birth`). | Must not precede `date_of_birth`. A player known to be alive → `not_applicable`; no source either way → `unknown`. | Added 2026-12-05 at the owner's request. |
+| `place_of_death` | text, at documented granularity | Optional | Value + `place_of_death_status`. | As for `place_of_birth`; `not_applicable` while the player is alive. | Added 2026-12-05. |
 | `nationality` | text list (pipe-separated); person attribute | Optional | Value + `nationality_status`; multiple values allowed per person. | Each item a country name as documented; ≥1 item when status is `observed`. | Not an entity key — no FK to `nations.csv` (Part 1 §1); dual/multiple citizenships possible (P-1b-6, approved). |
 | `position_group` | enum: `goalkeeper`, `defender`, `midfielder`, `forward` (P-1b-5) | Required | Value + `position_group_status`. | Exactly one of the four groups; the same four tokens are valid in every era — consistent across eras. | Assigned value with its own `position_group_status` — not a pure derivation of `primary_position`. The P-1b-5 mapping table is the default plus a validation check: a mismatch between group and specific role flags the record for review and is never auto-corrected (era-dependent roles per P-1b-7 are assigned per record from sources). |
 | `primary_position` | enum, specific vocabulary per P-1b-5 (historical + modern roles; no group names — `goalkeeper` is the one specific role that equals its own group name) | Required | Value + `primary_position_status`. | Exactly one value from the P-1b-5 specific set; era-appropriate — no retroactive relabeling to modern roles. Must be consistent with `position_group` via the P-1b-5 mapping table. | Raw source label preserved in provenance (`sources.csv`). |
@@ -297,6 +309,12 @@ One row = one player × one MUFC season × one normalized competition (Part 1 §
 
 - **P-2a-10 Aggregates computable with/without `preseason_trophy`. OWNER-APPROVED 2026-10-29 (satisfied by P-2b-6 to P-2b-8).** *Recommend:* every aggregate (dataset 2 seasonal rows, career totals) must be computable both with and without `category = preseason_trophy`, and by `competition_scope`; competition-level rows are the source of truth; the exposure method (parallel columns vs filter) is decided in Pass 2b. *Alternative considered:* folding the trophies into normal totals with no way to separate them — rejected (owner ruling).
 - **P-2a-11 Simplify categories via `competition_scope`. OWNER-APPROVED 2026-10-27 (applied).** *Recommend:* simplify categories to {`league`, `cup`, `preseason_trophy`, `other`} since `competition_scope` now carries domestic vs European. *Alternative considered:* keep separate domestic and international cup categories — redundant with scope; the category-to-scope consistency rule in the field table above was rewritten when applied. The owner's UEFA/FIFA scope ruling means `cup` no longer determines scope, which strengthens the case for collapsing to `cup`.
+
+### Owner request recorded 2026-12-05 — minor competitions added
+
+- **P-2a-12 Minor competitions MUFCInfo does not cover.** The owner asked (2026-12-05) for the matches in these competitions to be added "even though they are not FA or League Cup competitions", categorised as domestic, European and so on. Applied in `competitions.csv` as: `WATNEY_CUP` (Watney Cup, 1970–73) = `preseason_trophy`, `domestic`, and its matches carry `counts_as_competitive` = `false` (owner ruling 2026-12-05: "Preseason should not count towards official games"); `FOOTBALL_LEAGUE_SUPER_CUP` (Screen Sport Super Cup, 1985–86) = `cup`, `domestic`; `CENTENARY_TROPHY` (Football League Centenary Trophy, 1988–89) = `cup`, `domestic`; `LANCASHIRE_CUP` (Lancashire Senior Cup; the two 1943 wartime matches carry `counts_as_competitive` = `false`) = `cup`, `domestic`; `ANGLO_ITALIAN_CUP` (Anglo-Italian Cup, 1970–96) = `cup`, `european`. The Anglo-Italian Cup was not UEFA-organised; it is placed in `european` because it was a cross-border competition between English and Italian clubs, which extends the `competition_scope` definition above. Owner confirmed `european` for the Anglo-Italian Cup on 2026-12-05.
+- **P-2a-14 Pre-season rule and its one exception (owner ruling 2026-12-05).** Pre-season matches do not count toward official games. The only exception is the Charity Shield / Community Shield and the UEFA Super Cup: they are earned by the previous season's achievements and are prestigious silverware, so their matches count as official (`counts_as_competitive` = `true`) while keeping `competition_category` = `preseason_trophy`. `competitions.csv` now lists `UEFA_SUPER_CUP` as `preseason_trophy` (it had been built as `cup`, against row 243). Match rows come from mufc1878.com (MUFCInfo has none), with round, attendance and extra time from the Wikipedia season pages; no line-ups exist for them, so they add no player statistics.
+- **P-2a-13 Wikipedia as a secondary source (owner ruling 2026-12-05).** "MUFCInfo should stay the authority. Wikipedia info can be copied into the main stats as a secondary source, not primary." Applied: Wikipedia never overwrites a MUFCInfo value. It fills `yellow_cards` in `mufc_seasonal_stats.csv` (season totals from the Wikipedia season pages; MUFCInfo does not track them; competition-level yellow cards stay `not_tracked`). In `sources.csv` a Wikipedia row is added for each player-season it touches: `source_record_id` = `yellow_cards`, `apps_and_goals_agree` (the MUFCInfo row then becomes `verification_status` = `corroborated`) or `differs:<groups>` (both rows get `conflict_status` = `resolved`, MUFCInfo kept; the figures are in `data/review/wiki_comparison.csv`). Captaincy: where Wikipedia names a different captain, MUFCInfo's captain stays `Yes` and Wikipedia's choice is recorded in `captaincy_notes` (with `seasonal_captain` = `Unknown` for a player who had no row).
 
 ### 2a-3a — performance fields: attacking core
 
@@ -898,6 +916,231 @@ One row = one player's documented membership of the club's first-team squad in o
 
 *End of Part 6 — sub-passes 6-1 and 6-2 drafted 2026-11-13; all proposals OWNER-APPROVED 2026-11-13.*
 
+## Part 7 — matches, managers and staff, ownership and finance (owner addition 2026-12-04; extends SPEC §4.1)
+
+**Status:** OWNER-APPROVED 2026-12-06. Drafted 2026-12-04 at the owner's direction and revised the same day after the owner's answers on staff scope (U-44) and money (U-47): academy, reserve and women's team head coaches added; no medical staff; all money in British pounds, no inflation adjustment. On 2026-12-06 the owner approved P-7-1 to P-7-14 and the provisional `competition_code` values used in `mufc_matches.csv`, and accepted sparse coaching-staff coverage before the Ferguson era as a known limitation (clubs had far fewer staff then). Datasets 16 to 25 are registered in Part 1 §4. Conventions per Part 1: identifiers (§1), value states (§2, D-03, D-05), provenance (§3). Examples in this part are illustrative; the published data is in `data/published/` (see `README_PART7.md`).
+
+The owner asked for tables covering owners, ownership share, investment into the club, debt creation, overall debt burden, each football executive, each manager or head coach, and each member of the coaching staff, linked to the matches they were involved in. The dataset has no match grain yet (U-7), so this part also proposes a club-level match register that the links can point at.
+
+### 7-0 — How people and owners link to matches (the core design)
+
+**Recommend: dated intervals as the source of truth, plus one derived match-to-staff bridge.**
+
+1. Every role and every shareholding is stored once, as a dated interval: a tenure (`mufc_staff_tenures.csv`) or a stake (`mufc_ownership_stakes.csv`), with a start date and an end date (NULL while current). Intervals are half-open: in force on date `d` when `start_date <= d` and (`end_date` is NULL or `d < end_date`).
+2. A new club-level match register, `mufc_matches.csv`, gives every competitive first-team match a stable `match_id` and a `match_date`.
+3. For people who take part on matchday (the manager or head coach and the first-team coaching staff), a bridge table `mufc_match_staff.csv` holds one row per match × person × role. It is generated from the tenures by the date rule (`link_basis` = `derived_from_tenure`) and then corrected by documented evidence (`link_basis` = `documented`), for example a caretaker named for one match, or an assistant who took charge while the manager was absent. Each match has exactly one person flagged `in_charge_of_team` (or a documented joint pair).
+4. Owners and executives are joined to matches by the date rule alone and are not materialized per match. A shareholding or a chief executive's tenure does not vary from one match to the next, so a per-match copy would only repeat the interval thousands of times. Analysts get them with one documented join (7-9).
+5. Club finances are annual. `mufc_club_finances.csv` has one row per financial year, mapped to a `season_id` (the club's financial year ends in the summer, so it lines up with a season), and joins to matches through `season_id`.
+
+**Why not a date join for managers too?** Dates alone get the hard cases wrong: changeover days, caretaker spells measured in days, a manager absent through illness or injury while an assistant ran the team, and the early "secretary" era where sources disagree about who picked the side. The bridge makes the answer to "who managed this match?" explicit and auditable, and every exception carries its own source.
+
+**Why not only a bridge?** Without the intervals, tenure lengths, gaps and overlaps cannot be checked, and owners would need thousands of repetitive rows. Keeping both, with the bridge derived from the intervals, means one fact is stored once and the per-match view stays reproducible (SPEC §4.2 rule 8).
+
+**How this reaches players.** A player's match-level record (the future `mufc_match_stats.csv`, U-5) would join on `match_id`, so "players who played under manager X" is a join through `mufc_match_staff.csv`. Until match-level player data exists, players join at season level: `mufc_matches.csv` → `season_id` → datasets 2, 3, 6 and 15.
+
+### 7-1 — `mufc_matches.csv` (new dataset 16, club-level match register)
+
+One row = one competitive first-team match played (or scheduled and then abandoned or voided) by the club. Key `match_id`. No player FK. This is a club fact table only; player-level match data stays deferred (U-5, U-7).
+
+| Field | Type | Req/Opt | Value-state treatment | Validation rules | Notes |
+|---|---|---|---|---|---|
+| `match_id` | text, `M#####` | Required — key | None — identifier. | Assigned in chronological order at first capture; never reused. | Surrogate: a date plus opponent is not always unique (replays, abandoned and restaged matches). |
+| `season_id` | season_id `YYYY-YY` | Required | None — key. | Valid season_id. | |
+| `competition_code` | text | Required | None — identifier. | Must reference a `competitions.csv` row with `participant_type` = `club`. | FK → dataset 11; with `season_id` joins dataset 14. |
+| `match_date` | date, ISO 8601 | Required column | Value + `match_date_status` + `match_date_granularity` (`day`, `month`, `year`; named apart from the D-05 precision column). | A day-precise date is needed to derive staff links (7-5); rows without one keep `needs_review` = `true`. | |
+| `match_status` | enum {`played`, `abandoned`, `void`, `expunged`, `awarded`} | Required | None — classification. | `abandoned` = stopped and replayed; `void` = annulled; `expunged` = removed from the record (for example a competition cancelled mid-season); `awarded` = result given without the match being completed. | Only `played` and `awarded` rows count toward results. |
+| `counts_as_competitive` | boolean | Required | None. | `true` only for competitions in the P-2a-5 competitive scope; friendlies are out of scope. | Wartime and preseason handling follows the approved `competition_scope` rules. |
+| `venue_type` | enum {`home`, `away`, `neutral`} | Required column | Value + `venue_type_status`. | | |
+| `ground_name` | free text | Optional | Value + `ground_name_status`. | Name as used at the time. | A grounds reference table is proposed in Part 8. |
+| `opponent_name` | free text | Required | None. | Normalized name of the opponent as it was at the time. | |
+| `raw_opponent_name` | free text | Optional | None. | As given by the source. | Clubs reference table deferred (U-46). |
+| `round_or_stage` | enum, as `stage_reached` in Part 5 | Optional column | Value + `round_or_stage_status`. | Uses the P-5-3 scale; league matches are `not_applicable`. | Lets each match tie to the progress row. |
+| `raw_round_name` | free text | Optional | None. | | |
+| `tie_marker` | enum {`single_match`, `first_leg`, `second_leg`, `replay_1`, …} | Optional | None. | Same vocabulary as `final_match_marker` (P-2c-7). | |
+| `mufc_goals` / `opponent_goals` | integer | Required column; value NULL unless established | Value + status each. | Score at the end of play, including extra time where played; shootout kicks are not goals. | |
+| `decided_by` | enum {`normal_time`, `extra_time`, `penalty_shootout`, `drawing_of_lots`, `away_goals`, `aggregate`, `not_applicable`} | Optional column | Value + `decided_by_status`. | `not_applicable` for league matches. | |
+| `shootout_mufc` / `shootout_opponent` | integer | Optional | Value + status each; `not_applicable` without a shootout. | | |
+| `result` | enum {`win`, `draw`, `loss`} | Required column | Value + `result_status`; `calculated` from the goals. | Result after extra time; a shootout does not change it (a shootout win is a `draw` here, with `decided_by` = `penalty_shootout`). | Keeps results comparable across eras. |
+| `attendance` | integer | Optional | Value + `attendance_status` + `attendance_precision`. | | Often `unknown` or `at_least` in early eras. |
+| `needs_review` | boolean | Required | None. | `true` when the date, score, status or attribution is uncertain. | Provenance per Part 1 §3. |
+
+### 7-2 — `mufc_staff.csv` (new dataset 17, people who held club roles)
+
+One row = one person who held at least one role in 7-3 at the club. Key `staff_id`. People who were also MUFC players keep both identities, linked.
+
+| Field | Type | Req/Opt | Value-state treatment | Validation rules | Notes |
+|---|---|---|---|---|---|
+| `staff_id` | text, `S#####` | Required — key | None. | Never reused; merge and redirect rules as for `canonical_player_id` (Part 1 §1). | |
+| `full_name` | text | Required | None. | | |
+| `known_as` | text | Optional | None. | | |
+| `date_of_birth` | date | Optional | Value + status + precision. | | Used for identity resolution only. |
+| `canonical_player_id` | text, `P#####` | Optional | Value + status (`not_applicable` when not a former MUFC player). | Must reference dataset 1 when present; never set on name similarity alone (SPEC §3). | Covers player-managers and former players on the staff. |
+| `owner_id` | text | Optional | As above. | Must reference dataset 21 when present. | For chairmen who were also owners. |
+| `needs_review` | boolean | Required | None. | | |
+
+### 7-3 — `staff_roles.csv` (new reference dataset 18)
+
+One row = one normalized role. Key `role_code`. The title used at the time is kept on each tenure (`title_as_used`), so normalization never rewrites history (the SPEC §8.1 principle).
+
+| Field | Type | Notes |
+|---|---|---|
+| `role_code` | text | For example `manager` (also covers "secretary" in the early era where the secretary ran the team, "team manager", "head coach"), `caretaker_manager`, `assistant_manager`, `first_team_coach`, `goalkeeping_coach`, `fitness_coach`, `set_piece_coach`, `chairman`, `chief_executive`, `director_of_football`, `technical_director`, `sporting_director`, `chief_scout`. |
+| `role_name` | text | Display name. |
+| `role_group` | enum {`head_of_team`, `coaching_staff`, `football_executive`} | With the tenure's `team_code`, drives which tenures enter the bridge: first-team `head_of_team` and `coaching_staff` do; `football_executive` does not (7-0 point 4). |
+| `description` | text | What the role covers, and the scope boundary. |
+
+Scope (owner ruling 2026-12-04, resolves U-44):
+- **First team:** the manager or head coach, the coaching staff and the football executives.
+- **Reserve and academy teams:** the head coach of each team and age level only (for example the reserves, under-23s, under-21s, under-18s), where a source documents one. Their assistants and other staff are out of scope.
+- **Women's team:** the head coach only.
+- **Medical staff:** out of scope (doctors, physiotherapists and similar roles get no `role_code`). Analysis staff are also out of scope.
+
+Which team a tenure belongs to is held on the tenure (`team_code`, 7-4), so the same `manager` role serves every team.
+
+**`teams.csv` (new reference dataset 25):** one row = one club team as it existed at the time. Key `team_code` (for example `first_team`, `reserves`, `u23`, `u21`, `u18`, `women`). Fields: `team_name` as used at the time, `team_type` {`first_team`, `reserve`, `academy`, `women`}, `age_level` (text, blank when none), and validity dates, because age levels were renamed and restructured over time (the SPEC §8.1 principle).
+
+### 7-4 — `mufc_staff_tenures.csv` (new dataset 19)
+
+One row = one continuous spell of one person in one role. Key `tenure_id` (`T#####`). A change of title or role starts a new row.
+
+| Field | Type | Req/Opt | Value-state treatment | Validation rules | Notes |
+|---|---|---|---|---|---|
+| `tenure_id` | text, `T#####` | Required — key | None. | | |
+| `staff_id` | text | Required | None. | FK → dataset 17. | |
+| `role_code` | text | Required | None. | FK → dataset 18. | |
+| `team_code` | text | Required | None. | FK → dataset 25. For `team_code` other than `first_team`, `role_group` must be `head_of_team`. Football executives use `first_team`. | |
+| `title_as_used` | text | Required | None. | The title the club or source used ("secretary", "manager", "head coach", "interim head coach"). | |
+| `appointment_type` | enum {`permanent`, `caretaker`, `interim`, `joint`} | Required column | Value + status. | | `joint` for documented shared charge. |
+| `start_date` / `end_date` | date | `start_date` required column; `end_date` NULL while current | Value + status + `_granularity` (`day`, `month`, `year`, `season`) each. | Half-open interval (7-0). `end_date` > `start_date`. Two `head_of_team` tenures may overlap only with `appointment_type` = `joint`, or where a documented caretaker spell sits inside a permanent tenure. | Resolves the U-38 question for this table by giving dates their own status. |
+| `end_reason` | enum {`resigned`, `dismissed`, `contract_ended`, `retired`, `died`, `moved_role`, `left_by_mutual_consent`, `current`, `unknown`} | Required | Value + status. | `current` only when `end_date` is NULL. | |
+| `tenure_note` | free text | Optional | None. | Source-documented context only. | |
+| `needs_review` | boolean | Required | None. | | |
+
+Matches managed, wins and win rate are not stored here: they are calculated from datasets 16 and 20 (`calculated`, with a `derivation_rule`), so they cannot drift from the match record.
+
+### 7-5 — `mufc_match_staff.csv` (new dataset 20, the bridge)
+
+One row = one person in one `head_of_team` or `coaching_staff` role for one match. Key `(match_id, staff_id, role_code)`.
+
+| Field | Type | Req/Opt | Value-state treatment | Validation rules | Notes |
+|---|---|---|---|---|---|
+| `match_id` | text | Required — key | None. | FK → dataset 16. | |
+| `staff_id` | text | Required — key | None. | FK → dataset 17. | |
+| `role_code` | text | Required — key | None. | FK → dataset 18; `role_group` must be `head_of_team` or `coaching_staff`, and the linked tenure's `team_code` must be `first_team`. | Reserve, academy and women's team coaches have tenures but no match links, because their matches are not in `mufc_matches.csv` (U-49). |
+| `tenure_id` | text | Optional | None. | FK → dataset 19; required when `link_basis` = `derived_from_tenure`. | |
+| `link_basis` | enum {`derived_from_tenure`, `documented`} | Required | None. | `derived_from_tenure` rows come only from the date rule; `documented` rows need their own `sources.csv` link. A documented row overrides a derived row for the same match and role. | |
+| `in_charge_of_team` | boolean | Required column | Value + status. | Exactly one `true` per played match, or two with a `joint` tenure; zero `true` flags the match for review. | Answers "who managed this match?". |
+| `absence_note` | free text | Optional | None. | When the tenure holder did not take charge (illness, injury, suspension), the reason as documented. | A touchline ban does not by itself remove charge. |
+| `needs_review` | boolean | Required | None. | | |
+
+### 7-6 — `mufc_owners.csv` (new dataset 21, owning entities)
+
+One row = one entity that held shares in the club or its holding company. Key `owner_id` (`OW#####`, chosen so it does not clash with `observation_id`'s `O#####`).
+
+| Field | Type | Req/Opt | Notes |
+|---|---|---|---|
+| `owner_id` | text | Required — key | |
+| `owner_name` | text | Required | As the entity was named at the time. |
+| `owner_type` | enum {`individual`, `family_group`, `company`, `public_shareholders`, `other_institution`} | Required | `public_shareholders` is one aggregate row for the free float, never a list of individual small shareholders. |
+| `controlled_by_owner_id` | text | Optional | Links a holding company to the person or group behind it; FK → this table. |
+| `staff_id` | text | Optional | Where the owner also held a club office. |
+| `needs_review` | boolean | Required | |
+
+### 7-7 — `mufc_ownership_stakes.csv` (new dataset 22, ownership share over time)
+
+One row = one owner's holding over one period during which the percentage did not change. Key `stake_id` (`OS#####`). A change in percentage closes the row and opens a new one.
+
+| Field | Type | Req/Opt | Value-state treatment | Notes |
+|---|---|---|---|---|
+| `stake_id` | text | Required — key | None. | |
+| `owner_id` | text | Required | None. | FK → dataset 21. |
+| `holding_entity` | text | Required | None. | Which company the shares are in (the club company, a plc, or a listed parent), because the legal top company changed over time. |
+| `start_date` / `end_date` | date | Required / NULL while current | Value + status + precision each. | Half-open interval (7-0). |
+| `equity_share_pct` | decimal (0–100) | Required column | Value + status + precision. | Share of economic ownership. |
+| `voting_share_pct` | decimal (0–100) | Optional column | Value + status + precision. | Kept separate because share classes can carry different votes. |
+| `control_role` | enum {`controlling`, `significant_minority`, `minority`, `public_float`} | Required column | Value + status. | |
+| `stake_note` | free text | Optional | None. | |
+| `needs_review` | boolean | Required | None. | |
+
+Rule: for any date and `holding_entity`, the percentages of all stakes in force sum to at most 100; where they cannot be shown to sum to 100 the shortfall is reported as unknown, never assigned.
+
+### 7-8 — `mufc_finance_events.csv` (new dataset 23, investment and debt creation) and `mufc_club_finances.csv` (new dataset 24, debt burden)
+
+**`mufc_finance_events.csv`:** one row = one dated transaction. Key `event_id` (`FE#####`).
+
+| Field | Type | Req/Opt | Value-state treatment | Notes |
+|---|---|---|---|---|
+| `event_id` | text | Required — key | None. | |
+| `event_date` | date | Required column | Value + status + precision. | |
+| `event_type` | enum {`share_purchase` (money to selling shareholders), `equity_investment` (new money into the club), `shareholder_loan`, `debt_raised`, `debt_refinanced`, `debt_repaid`, `dividend_paid`, `share_issue_to_public`} | Required | None. | Separates buying shares from others from putting money into the club, which is the distinction that "investment into the club" needs. |
+| `owner_id` | text | Optional | None. | FK → dataset 21. |
+| `amount_gbp` | decimal, whole pounds | Required column | Value + status + precision; `calculated` with a `derivation_rule` naming the exchange rate and its date when the source reported another currency. | The published figure, always in British pounds, nominal (no inflation adjustment; owner ruling 2026-12-04). |
+| `reported_amount` / `reported_currency` | decimal / ISO 4217 code | Optional; required when the source reported a currency other than GBP | None — as reported. | Kept only so a conversion can be audited; never published as the headline figure. |
+| `debt_borrower_entity` | text | Optional | None. | Which company carries the debt, so debt secured on the club can be told apart from debt held higher up an ownership chain. |
+| `event_note` | free text | Optional | None. | |
+| `needs_review` | boolean | Required | None. | |
+
+**`mufc_club_finances.csv`:** one row = one financial year for one reporting entity. Key `(fiscal_year_id, reporting_entity)`; `fiscal_year_id` is `FY` + the year the financial year ends (`FY2024`).
+
+| Field | Type | Value-state treatment | Notes |
+|---|---|---|---|
+| `fiscal_year_id`, `reporting_entity` | text | None — key. | |
+| `period_end_date` | date | None. | |
+| `season_id` | season_id | None. | The season the financial year covers; the join to matches. |
+| `gross_debt` | decimal, whole pounds | Value + status + precision. | Borrowings as reported. |
+| `cash` | decimal, whole pounds | Value + status + precision. | |
+| `net_debt` | decimal, whole pounds | Value + status; `calculated` when derived from the two above. | |
+| `finance_costs` | decimal, whole pounds | Value + status + precision. | Interest and other finance costs for the year. |
+| `net_transfer_payables` | decimal, whole pounds | Value + status + precision. | Kept separate from borrowings, not added into debt. |
+| `finance_note` | free text | None. | Changes of accounting basis or reporting entity. |
+| `needs_review` | boolean | None. | |
+
+All money columns in both tables are British pounds, nominal, never adjusted for inflation (owner ruling 2026-12-04). A figure the source reported in another currency is converted at a documented rate and marked `calculated`. Early eras without published accounts stay `unknown` or `not_tracked`; nothing is estimated.
+
+### 7-9 — Validation and cross-dataset rules
+
+1. **Keys and references:** every key is unique; every FK resolves.
+2. **One person in charge:** each `played` match has exactly one `in_charge_of_team` = `true` row (two with a `joint` tenure); otherwise the match is flagged.
+3. **Bridge reproducibility:** regenerating the `derived_from_tenure` rows from tenures and match dates must give the same rows; a difference flags review. `documented` rows are never overwritten by regeneration.
+4. **Tenure coverage:** a played match with a day-precise date and no `head_of_team` link is reported as a coverage gap, never filled by guess.
+5. **Date joins for owners and executives:** owner-to-match and executive-to-match joins use the half-open rule in 7-0 against `match_date`; a match whose date is not day-precise is not joined.
+6. **Stakes sum:** the 100 per cent rule in 7-7.
+7. **Results and progress:** a final in `mufc_matches.csv` must agree with the `champion` or `runner_up` row in dataset 14 and with `mufc_finals.csv`; disagreement flags, never auto-corrects.
+8. **People and players:** a `canonical_player_id` on a staff row must not be inferred from name alone (SPEC §3).
+9. **Money:** every published amount is in British pounds, nominal; a converted or summed figure is `calculated` with a `derivation_rule`, and a converted figure keeps its reported amount and currency for audit.
+11. **Team scope:** only `first_team` tenures produce bridge rows; a reserve, academy or women's team tenure must have `role_group` = `head_of_team`.
+10. **Source traceability:** every published row has at least one `sources.csv` link (`target_dataset`, `target_row_key`); conflicts follow Part 1 §3.
+
+### Decisions (Pass 7) — OWNER-APPROVED 2026-12-06
+
+- **P-7-1 Linking approach — OWNER-APPROVED 2026-12-06.** *Recommend:* dated intervals as the source of truth, a derived and evidence-corrected bridge for matchday staff, and date joins for owners and executives (7-0). *Alternatives considered:* date joins only — rejected: caretakers, absences and the secretary era make "who managed this match" wrong on exactly the matches people care about; an explicit per-match table for everyone — rejected: owners and executives would repeat on every match with no extra information.
+- **P-7-2 Club-level match register — OWNER-APPROVED 2026-12-06.** *Recommend:* add `mufc_matches.csv` now as a club fact table, and keep player-match data deferred (U-5, U-7). This also gives finals their result and venue (U-29) and gives captaincy's match-level acting-captain count a future anchor. *Alternative considered:* link staff to seasons only — rejected: the owner asked for links to games.
+- **P-7-3 Surrogate `match_id` — OWNER-APPROVED 2026-12-06.** *Recommend:* `M#####`. *Alternative considered:* a composite of date, competition and opponent — rejected: replays and restaged matches break uniqueness.
+- **P-7-4 Result convention — OWNER-APPROVED 2026-12-06.** *Recommend:* `result` after extra time, shootouts recorded separately in `decided_by` and the shootout scores. *Alternative considered:* count a shootout win as a win — rejected: it mixes eras and inflates win rates.
+- **P-7-5 Separate staff identities — OWNER-APPROVED 2026-12-06.** *Recommend:* `mufc_staff.csv` with an optional link to `canonical_player_id`. *Alternative considered:* add staff to `mufc_players.csv` — rejected: SPEC §1.3 limits that file to players with a competitive appearance.
+- **P-7-6 Normalized role plus title used — OWNER-APPROVED 2026-12-06.** *Recommend:* `role_code` with `title_as_used` on each tenure, so "secretary", "manager" and "head coach" share one role without rewriting history. *Alternative considered:* separate roles for manager and head coach — rejected: the owner treats them as one role, and the label is kept anyway.
+- **P-7-7 Staff scope (owner ruling 2026-12-04) — OWNER-APPROVED 2026-12-06.** First-team manager or head coach, coaching staff and football executives; the head coach of each reserve and academy team and age level where documented; the women's team head coach; no medical staff. Team held as `team_code` on each tenure, with a `teams.csv` reference (dataset 25). *Alternative considered:* separate roles per team (`u18_head_coach`, …) — rejected: age levels were renamed over time, and one role with a team code handles that.
+- **P-7-8 Matches managed are calculated — OWNER-APPROVED 2026-12-06.** *Recommend:* no stored totals on tenures; totals come from datasets 16 and 20. *Alternative considered:* store source-reported totals — rejected, as in SPEC §8.6: source totals go to `sources.csv` as validation observations.
+- **P-7-9 Owners as entities with a control chain — OWNER-APPROVED 2026-12-06.** *Recommend:* `mufc_owners.csv` with `controlled_by_owner_id` and one aggregate public-float row. *Alternative considered:* owner names as text on stakes — rejected: holding companies and the people behind them could not be joined.
+- **P-7-10 Stake periods — OWNER-APPROVED 2026-12-06.** *Recommend:* a new row whenever the percentage changes, with equity and voting shares kept apart. *Alternative considered:* one row per owner with a current percentage — rejected: it loses the history the owner asked for.
+- **P-7-11 Investment versus purchase — OWNER-APPROVED 2026-12-06.** *Recommend:* `mufc_finance_events.csv` with an `event_type` that separates money into the club from money to selling shareholders, and debt raised from debt refinanced or repaid. *Alternative considered:* a single "investment" figure per owner — rejected: it would mix the two and could not show debt creation.
+- **P-7-12 Annual debt burden — OWNER-APPROVED 2026-12-06.** *Recommend:* `mufc_club_finances.csv` per financial year and reporting entity, with gross debt, cash, net debt, finance costs and transfer payables as separate columns. *Alternative considered:* a single "total debt" column — rejected: definitions differ by year and entity.
+- **P-7-13 Money in pounds (owner ruling 2026-12-04) — OWNER-APPROVED 2026-12-06.** All published amounts in British pounds, nominal, with no inflation adjustment; amounts reported in another currency are converted at a documented rate and marked `calculated`, with the reported amount kept for audit. *Alternative considered:* publish in the reported currency — rejected by the owner.
+- **P-7-14 Registration and gating — OWNER-APPROVED 2026-12-06.** *Recommend:* after approval, register datasets 16 to 25 in Part 1 §4, add rows to SPEC §4.1 and an item to the Stage 1 "Working in parts" list, then write schema models and tests in Stage 1B style; gate collection on Stage 2+ reconnaissance. *Alternative considered:* collect now — rejected: the project's stage rules require reconnaissance first.
+
+### Unresolved questions (Pass 7)
+
+- **U-44 (RESOLVED by owner ruling, 2026-12-04).** See P-7-7.
+- **U-45.** Who counts as in charge in the early "secretary" era, where the committee or directors may have picked the team; decided at Stage 2+ from what sources say, with `needs_review` until then.
+- **Known limitation (owner-accepted 2026-12-06).** Coaching-staff tenures before the Ferguson era are sparse. The owner accepted this because clubs employed far fewer coaching staff then; missing early assistants and trainers are not treated as a defect, and no row is invented to fill the gap.
+- **U-46.** Whether to add a clubs (opponents) reference table; proposed later, once matches exist. Grounds are covered by the Part 8 club-history proposal (`part8_club_history.md`), which would replace `ground_name` here with a ground reference.
+- **U-47 (RESOLVED by owner ruling, 2026-12-04).** No inflation adjustment; all money in British pounds (P-7-13).
+- **U-48.** Which entity's accounts count as "the club" in each era (club company, plc, listed parent), and how to show debt held above the club, such as at a holding company; decided at Stage 2+ against the filings.
+- **U-49.** Whether to add match registers for the reserve, academy and women's teams, so their head coaches can link to games as the first-team staff do. Not proposed now: their tenures are recorded, and they link to the club by date and season only.
+- **U-50.** Which exchange-rate source to use for conversions to pounds (for example a central bank daily rate on the transaction date); decided at Stage 2+.
+
+*End of Part 7 — drafted 2026-12-04; P-7-7 and P-7-13 recorded as owner rulings 2026-12-04; all proposals P-7-1 to P-7-14 and the competition codes OWNER-APPROVED 2026-12-06.*
+
 ## Appendix A - Register of unresolved schema decisions (consolidated 2026-11-13)
 
 This register lists every open question U-1 to U-43 in one place, as the Stage 1 deliverable "list of unresolved schema decisions" requires. It summarizes the entries above; the Part that defines each question stays the authority. Status values: Resolved (decided), Deferred (the owner chose to wait), Open (waits on later-stage evidence). Count: 12 resolved, 1 deferred, 30 open.
@@ -947,5 +1190,414 @@ This register lists every open question U-1 to U-43 in one place, as the Stage 1
 | U-41 | Round-by-round source coverage by era | Open | Stage 2+ reconnaissance |
 | U-42 | Matches available for selection and other source-specific participation measures | Open | Stage 2+ reconnaissance; no catch-all field |
 | U-43 | Competition-level matchday inclusions and registration lists | Open | Stage 2+ reconnaissance |
+| U-44 | Staff scope (academy, reserve and women's head coaches) | Resolved | Owner ruling 2026-12-04 (P-7-7) |
+| U-45 | Who was in charge in the secretary era | Open | Stage 2+ reconnaissance; `needs_review` until then |
+| U-46 | Clubs (opponents) reference table | Open | Proposed once matches exist; grounds go to Part 8 |
+| U-47 | Inflation adjustment and currency | Resolved | Owner ruling 2026-12-04 (P-7-13): pounds, nominal |
+| U-48 | Which entity's accounts count as the club in each era | Open | Stage 2+, against the filings |
+| U-49 | Match registers for reserve, academy and women's teams | Open | Not proposed now |
+| U-50 | Exchange-rate source for conversions to pounds | Open | Stage 2+ |
 
 *End of Appendix A.*
+
+
+## Part 8 — club history: identities, grounds, seasons and events (owner addition 2026-12-04; extends SPEC §2.6 and §4.1)
+
+**Status:** APPROVED 2026-12-04 (drafted the same day) at the owner's direction ("Yes, please build that", in reply to the gaps review recommending club history tables). Proposals P-8-1 to P-8-12 OWNER-APPROVED 2026-12-04. First population built in Stage 3 from MUFCInfo match and history pages, with Wikipedia and Companies House for identity dates. Conventions per Part 1: identifiers (§1), value states (§2, D-03, D-05), provenance (§3). Every example below is illustrative, not a sourced record.
+
+**Scope split with Part 7.** Part 7 (owner-approved 2026-12-06 and merged into this dictionary) owns matches (dataset 16), staff and tenures (17–20), owners, stakes and finance (21–24) and `teams.csv` (25), plus the opponents/clubs reference table (its U-46). Part 8 owns the club's own identity over time, its grounds, a season dimension and a club-level events timeline. Datasets 26–30. ID prefixes already taken and avoided here: `P`, `N`, `O`, `M`, `S`, `T`, `OW`, `OS`, `FE`.
+
+**What is already covered elsewhere, and not repeated here.** League position, stage reached and outcome per competition and season are in dataset 14 (`mufc_competition_progress.csv`). Titles are in dataset 5. Player-level narrative is in dataset 9 (`mufc_historical_notes.csv`). Managers, owners and takeovers are Part 7 rows; events here point to them rather than repeating names or amounts.
+
+### 8-0 — Design in one paragraph
+
+Three reference tables give history its fixed points: who the club was (`mufc_club_identities.csv`), where it played (`grounds.csv`, `mufc_home_grounds.csv`) and which seasons exist (`mufc_seasons.csv`). One fact table, `mufc_club_events.csv`, records dated club-level events (founding, renaming, ground moves, the Munich air disaster, promotions and relegations, wartime suspension, takeovers, stadium development) and links each to the rows that hold the structured facts. A bridge, `mufc_club_event_players.csv`, says which players were involved in an event and how, so "players who survived Munich" is a query rather than a set of free-text notes. All intervals are half-open (`start_date <= d < end_date`, `end_date` NULL while current), matching Part 7.
+
+### 8-1 — `mufc_club_identities.csv` (new dataset 26, reference)
+
+One row = one name or organizational identity the club played under, for one period. Key `identity_code`. History is not rewritten: a match in 1890 belongs to the identity in force then (SPEC §1.2, §8.1 principle).
+
+| Field | Type | Req/Opt | Value-state treatment | Validation rules | Notes |
+|---|---|---|---|---|---|
+| `identity_code` | text, upper snake case | Required — key | None — identifier. | Unique; never reused. | Illustrative: `NEWTON_HEATH_LYR`, `NEWTON_HEATH`, `MANCHESTER_UNITED`. |
+| `official_name` | text | Required | None. | Name as used at the time. | |
+| `short_name` | text | Optional | None. | | |
+| `organization_type` | enum {`works_team`, `members_club`, `limited_company`, `plc`, `other`} | Required column | Value + `organization_type_status`. | `other` requires `identity_note`. | Legal ownership detail stays in Part 7. |
+| `start_date` / `end_date` | reduced-precision ISO 8601 date (P-1b-1) | `start_date` required column; `end_date` NULL while current | Value + status each; precision is carried by the reduced-precision form (P-1b-1). | Periods must not overlap; consecutive periods should abut (a gap flags `needs_review`). | Founding dates are often disputed; `disputed` status per Part 1 §2. |
+| `predecessor_identity_code` | text | Optional | None. | FK → this table; NULL only for the first identity. | |
+| `change_event_id` | text, `CE#####` | Optional | None. | FK → dataset 29; the event that started this identity. | Link, don't duplicate. |
+| `identity_note` | free text | Optional | None. | No unsourced claims. | |
+| `needs_review` | boolean | Required | None. | | Provenance per Part 1 §3. |
+
+### 8-2 — `grounds.csv` (new dataset 27, reference)
+
+One row = one physical ground. Key `ground_code`. The same ground under a later name (sponsorship, renaming) stays one row; names over time go in `ground_names` (below). Opponents' grounds are included only when needed as a neutral or away venue reference (P-8-4).
+
+| Field | Type | Req/Opt | Value-state treatment | Validation rules | Notes |
+|---|---|---|---|---|---|
+| `ground_code` | text, upper snake case | Required — key | None. | Unique; never reused. | Illustrative: `NORTH_ROAD`, `BANK_STREET`, `OLD_TRAFFORD`, `MAINE_ROAD`. |
+| `primary_name` | text | Required | None. | The best-known name, for display only. | |
+| `locality` | text | Optional | Value + `locality_status`. | Town or district as used at the time. | |
+| `latitude` / `longitude` | decimal | Optional | Value + status each. | WGS84; `unknown` for lost grounds without an established site. | |
+| `opened_date` / `closed_date` | reduced-precision date | Optional | Value + status each; precision is carried by the reduced-precision form (P-1b-1). | `closed_date` NULL while in use. | |
+| `ground_note` | free text | Optional | None. | | |
+| `needs_review` | boolean | Required | None. | | |
+
+**`ground_names.csv` (child of dataset 27):** one row = one name a ground carried in one period. Key `(ground_code, start_date)`. Lets a match in any year show the name used then.
+
+| Field | Type | Req/Opt | Value-state treatment | Validation rules | Notes |
+|---|---|---|---|---|---|
+| `ground_code` | text | Required — key | None. | FK → dataset 27. | |
+| `ground_name` | text | Required | None. | Name as used at the time. | |
+| `start_date` / `end_date` | reduced-precision date | `start_date` required (key) | Value + status each. | Half-open; names of one ground do not overlap. | |
+
+**`ground_capacities.csv` (child of dataset 27):** one row = one documented capacity figure in force from a date. Key `(ground_code, effective_date)`. Record attendances are not stored here: they are derived from `mufc_matches.csv` (P-8-10).
+
+| Field | Type | Req/Opt | Value-state treatment | Validation rules | Notes |
+|---|---|---|---|---|---|
+| `ground_code` | text | Required — key | None. | FK → dataset 27. | |
+| `effective_date` | reduced-precision date | Required (key) | Value + status. | | |
+| `capacity` | integer | Required column | Value + status + precision (D-05). | Positive integer; early figures are often estimates (`at_least`). | |
+| `capacity_basis` | enum {`official`, `licensed`, `estimated`, `other`} | Required | None. | | |
+
+### 8-3 — `mufc_home_grounds.csv` (new dataset 28)
+
+One row = one period in which the club's first team used one ground as home. Key `(ground_code, start_date)`. A period can be temporary (for example a ground-share after war damage), so more than one row can be in force only when `home_ground_type` differs.
+
+| Field | Type | Req/Opt | Value-state treatment | Validation rules | Notes |
+|---|---|---|---|---|---|
+| `ground_code` | text | Required — key | None. | FK → dataset 27. | |
+| `start_date` / `end_date` | reduced-precision date | `start_date` required | Value + status each; precision is carried by the reduced-precision form (P-1b-1). | Half-open. At most one `primary` row in force on any date. | |
+| `home_ground_type` | enum {`primary`, `temporary`, `occasional`} | Required | None. | `temporary` = the club's home for a period while its primary ground was unusable; `occasional` = individual home fixtures moved elsewhere. | |
+| `team_code` | text | Required | None. | FK → Part 7 dataset 25; `first_team` unless documented otherwise. | Reserve and women's home grounds can be added without a new table. |
+| `reason_event_id` | text, `CE#####` | Optional | None. | FK → dataset 29. | For example the event that forced a move. |
+| `needs_review` | boolean | Required | None. | | |
+
+**Proposed change to Part 7 (P-8-5):** `mufc_matches.csv` gains `ground_code` (FK → dataset 27, value + status), keeping `ground_name` as the raw source text. For `home` matches a missing `ground_code` can be derived from the primary or temporary row in force on `match_date` (`calculated`, rule id recorded), and a documented exception overrides it.
+
+### 8-4 — `mufc_seasons.csv` (new dataset 30, season dimension; resolves part of U-5)
+
+One row = one club season in scope. Key `season_id`. A missing row means a season is not in scope, never that nothing happened. Placed after events in numbering only because it was added last; it is referenced by every seasonal dataset.
+
+| Field | Type | Req/Opt | Value-state treatment | Validation rules | Notes |
+|---|---|---|---|---|---|
+| `season_id` | season_id `YYYY-YY` | Required — key | None. | Valid season_id (Part 1 §1). | |
+| `season_type` | enum {`regular`, `wartime`, `abandoned`, `in_progress`} | Required | None. | `wartime` = official competition suspended and regional or wartime competitions played; `abandoned` = the season started and was voided (for example the 1939-40 Football League season, illustrative). | Ties to P-2a-5 `competition_scope`, which decides whether wartime matches count. |
+| `start_date` / `end_date` | reduced-precision date | Optional | Value + status each. | Dates of the first and last competitive first-team match; `calculated` from dataset 16 once matches exist. | |
+| `identity_code` | text | Required | None. | FK → dataset 26; the identity in force at `start_date`. A mid-season change is flagged with `needs_review` and an event. | |
+| `primary_ground_code` | text | Optional | Value + status; `calculated` from dataset 28. | FK → dataset 27. | |
+| `league_competition_code` | text | Optional | Value + status (`not_applicable` before league football). | FK → dataset 11; the league the club played in that season. | Position and outcome stay in dataset 14 (no duplication). |
+| `league_tier` | integer | Optional | Value + status. | 1 = top division of the English pyramid at the time. | Makes promotions and relegations queryable across renamed divisions. |
+| `season_note` | free text | Optional | None. | | |
+| `needs_review` | boolean | Required | None. | | |
+
+### 8-5 — `mufc_club_events.csv` (new dataset 29, club-level events timeline)
+
+One row = one dated, documented event in club history. Key `event_id` (`CE#####`, assigned in chronological order at first capture, never reused). Events record what happened and why it matters; structured facts live in the linked rows.
+
+| Field | Type | Req/Opt | Value-state treatment | Validation rules | Notes |
+|---|---|---|---|---|---|
+| `event_id` | text, `CE#####` | Required — key | None. | Unique; never reused. | `CE` avoids the taken prefixes. |
+| `event_date` | reduced-precision date (P-1b-1) | Optional | Value + `event_date_status`; precision is carried by the reduced-precision form. | At least one of `event_date` and `event_season` whenever either can be established (SPEC §2.6 req. 3). | |
+| `event_end_date` | reduced-precision date | Optional | As above. | For events with a duration (a wartime suspension, a ground rebuild). | |
+| `event_season` | season_id | Optional | Value + status. | FK → dataset 30. | |
+| `event_category` | enum, provisional (P-8-7) | Required | None. | One token; `other` requires the reason in `event_text`. | |
+| `event_title` | text, at most 80 characters | Required | None. | Neutral wording; no promotional language. | Illustrative: "Club renamed Manchester United". |
+| `event_text` | free text | Required | None. | Fact-based, concise, attributable (SPEC §2.6 reqs 1, 4, 5). | |
+| `historical_significance` | free text, one sentence | Required | None. | | Same rule as dataset 9. |
+| `linked_match_id` | text, `M#####` | Optional | None. | FK → dataset 16. | |
+| `linked_competition_code` / `linked_season_id` | text / season_id | Optional | None. | FK → datasets 11 / 30; with both set, joins dataset 14. | Promotion and relegation events point here. |
+| `linked_ground_code` | text | Optional | None. | FK → dataset 27. | |
+| `linked_identity_code` | text | Optional | None. | FK → dataset 26. | |
+| `linked_staff_id` / `linked_tenure_id` | text | Optional | None. | FK → Part 7 datasets 17 / 19. | Manager appointments: the tenure is the fact; an event is created only when the change is historically significant (P-8-8). |
+| `linked_owner_id` / `linked_stake_id` / `linked_finance_event_id` | text | Optional | None. | FK → Part 7 datasets 21 / 22 / 23. | Takeovers point to the stake and finance rows; amounts are never repeated here. |
+| `needs_review` | boolean | Required | None. | | Provenance in `sources.csv` with `target_dataset` = `mufc_club_events`. |
+
+### 8-6 — `mufc_club_event_players.csv` (bridge, part of dataset 29)
+
+One row = one player's involvement in one club event. Key `(event_id, canonical_player_id, involvement_code)`.
+
+| Field | Type | Req/Opt | Notes |
+|---|---|---|---|
+| `event_id` | text | Required | FK → dataset 29. |
+| `canonical_player_id` | text | Required | FK → dataset 1. |
+| `involvement_code` | enum, provisional {`died`, `survived`, `injured`, `career_ended`, `participant`, `scorer`, `captain`, `other`} | Required | `other` requires `involvement_note`. |
+| `involvement_note` | free text | Optional | |
+| `player_note_id` | text, `N#####` | Optional | FK → dataset 9 when the player's own note describes the same event. |
+| `needs_review` | boolean | Required | |
+
+**Proposed change to Part 3 (P-8-9):** `mufc_historical_notes.csv` gains optional `linked_event_id` (FK → dataset 29), so a player note about a club event points to it (SPEC §2.6 req. 7, link don't duplicate).
+
+### 8-7 — Validation and cross-dataset rules
+
+1. Keys unique; every FK resolves, including Part 7 targets once those datasets exist.
+2. Identity periods (26) do not overlap; every `season_id` in dataset 30 maps to exactly one identity at its start date.
+3. At most one `primary` home-ground row in force on any date for a team (28).
+4. Every identity change and every primary ground change has a matching event in dataset 29 (`name_change`, `ground_move`), and the dates agree at their shared precision; a mismatch flags both rows.
+5. A `promotion` or `relegation` event's `league_tier` change must agree with dataset 30 for the two seasons either side.
+6. Events never carry statistics, scores or money; those belong to the linked rows. A reviewer check rejects numerals in `event_title` other than dates and ordinals.
+7. Nothing is inferred: an empty event bridge for a player is not evidence of non-involvement.
+8. MUFCInfo-derived rows carry `source` = `mufcinfo` and are credited per the owner's permission of 2026-11-21 (see `docs/SOURCES_PERMISSIONS.md`).
+
+### Decisions (Part 8) — proposed, awaiting owner
+
+- **P-8-1 Club identity table — OWNER-APPROVED 2026-12-04.** *Recommend:* one row per name or organizational identity with half-open dates. *Alternative:* a single `club_name` column on seasons; rejected, because a change can fall mid-season and the predecessor chain is lost.
+- **P-8-2 Grounds as a reference table, with names and capacities as child tables — OWNER-APPROVED 2026-12-04.** *Recommend* as above. *Alternative:* one row per ground name; rejected, because the same pitch would appear as several grounds.
+- **P-8-3 Home-ground periods separate from grounds — OWNER-APPROVED 2026-12-04.** *Recommend:* dataset 28 with `primary`, `temporary`, `occasional`. *Alternative:* `opened`/`closed` dates on grounds alone; rejected, because the club shared grounds it did not own.
+- **P-8-4 Grounds scope — OWNER-APPROVED 2026-12-04.** *Recommend:* every ground the club used as home, plus neutral venues of finals and replays when matches need them. Other clubs' grounds wait for Part 7's clubs table.
+- **P-8-5 Ground reference on matches — OWNER-APPROVED 2026-12-04.** *Recommend:* add `ground_code` to `mufc_matches.csv` (Part 7) alongside the raw `ground_name`.
+- **P-8-6 Season dimension — OWNER-APPROVED 2026-12-04.** *Recommend:* dataset 30 as the single list of in-scope seasons, with `season_type` and `league_tier`. League results stay in dataset 14.
+- **P-8-7 Event categories (provisional) — OWNER-APPROVED 2026-12-04.** `founding`, `name_change`, `organizational_change`, `ground_move`, `ground_development`, `disaster`, `promotion`, `relegation`, `competition_entry`, `competition_withdrawal`, `wartime_suspension`, `ownership_change`, `manager_change`, `financial_crisis`, `club_record`, `first_or_last`, `other`.
+- **P-8-8 Selectivity — OWNER-APPROVED 2026-12-04.** *Recommend:* an event row only when the change is historically significant on its own; routine appointments and transfers stay as tenure or player rows. This keeps the timeline from becoming a general web-research project (SPEC §2.6 closing paragraph).
+- **P-8-9 Player-event bridge and note link — OWNER-APPROVED 2026-12-04.** *Recommend* the bridge (8-6) plus `linked_event_id` on dataset 9.
+- **P-8-10 Club records are derived, not stored — OWNER-APPROVED 2026-12-04.** *Recommend:* record wins, defeats and attendances are calculated from `mufc_matches.csv` when it is populated, as a derived `mufc_club_records.csv` with a rule id. No hand-entered records.
+- **P-8-11 Numbering — OWNER-APPROVED 2026-12-04.** Datasets 26 (identities), 27 (grounds, with `ground_names.csv` and `ground_capacities.csv`), 28 (home grounds), 29 (events, with the player bridge), 30 (seasons).
+- **P-8-12 Source crediting — OWNER-APPROVED 2026-12-04.** *Recommend:* MUFCInfo is credited in the README, in `sources.csv` registry metadata and on every published release, as the condition of the owner's permission.
+
+### Unresolved questions (Part 8)
+
+- **U-51.** The founding date and the precise status of the early works team (Newton Heath LYR) are disputed in the literature; Stage 2 reconnaissance decides which sources are compared. No decision now.
+- **U-52.** Whether the women's team history (disbanded and refounded) gets its own identity rows or only `team_code` rows in Part 7. No decision now.
+- **U-53.** Whether to include non-competitive milestones (tours, testimonials, notable friendlies) as events; recommended out of scope unless the owner asks.
+
+
+## Part 9 — Player match appearances (dataset 31)
+
+**Status:** OWNER-APPROVED 2026-12-04. Model: `src/schema/match_appearances.py`.
+
+### 9-1 — `mufc_match_appearances.csv` (new dataset 31)
+
+One row = one player's participation in one competitive first-team match (started, or came on as a substitute). Key `(match_id, canonical_player_id)`. FKs to `mufc_matches.csv` (Part 7) and dataset 1. Unused substitutes get no row. Season and competition totals in dataset 2 are sums of these rows (rule `LINEUP_SUM_v1`).
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `match_id` | text `M#####` | Required — key | None. | FK → `mufc_matches.csv`. | |
+| `canonical_player_id` | text `P#####` | Required — key | None. | FK → dataset 1. | |
+| `season_id` | text `YYYY-YY` | Required | None. | Equals the match's `season_id`. | Denormalized for filtering. |
+| `competition_code` | text | Required | None. | Equals the match's `competition_code`. | Denormalized for filtering. |
+| `role` | enum {`starter`, `substitute`} | Required | None. | | |
+| `shirt_number` | text | Optional | None. | As printed in the source line-up. | |
+| `goals` | integer ≥ 0 | Required | None. | Own goals excluded (P-2a-13). Where an early line-up lacks goal minutes, the player page's higher tally is used. | |
+| `sent_off` | boolean | Required | None. | | |
+| `substitution_detail` | text | Optional | None. | Raw source text, e.g. "ON for X 67'". | |
+| `sub_on_minute` | integer | Optional | None. | Substitutes only. | |
+| `minutes` | integer | Optional | Value + `minutes_status` + `minutes_precision` (D-05). | Calculated (rule `MINUTES_FROM_LINEUP_v1`): starters from 0, substitutes from `sub_on_minute`, to the minute substituted off or the end of the match (90, or 120 after extra time). Stoppage time is not counted. Sent-off players and substitutions without a minute → `unknown`. Cup matches where extra time is not recorded either way → precision `at_least`. | Season sums in dataset 2 use `partial` when any match's minutes are unknown. |
+
+
+## Part 10 — External player-season statistics (dataset 32)
+
+**Status:** Requested by the owner 2026-12-05 ("Create a new table (seasonal player data) if it makes sense"). Model: `src/schema/external_season_stats.py`.
+
+### 10-1 — `external_player_season_stats.csv` (new dataset 32)
+
+One row = one outside source's figures for one player, season and competition group, stored exactly as the source reports them. It is a cross-check table: datasets 2–4 are not overwritten from it. First source: Wikipedia season pages ("Squad statistics") and player pages (club career table, Manchester United first-team rows only). Key `(source, source_page_type, source_player_ref or source_player_name, season_id, raw_competition_label)`. Differences against the MUFCInfo-derived tables are listed for review in `wiki_comparison.csv`.
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `canonical_player_id` | text `P#####` | Optional | None. | Present exactly when `match_status` = `matched`. | FK → dataset 1. |
+| `match_status` | enum {`matched`, `unmatched`, `ambiguous`} | Required | None. | Matched on the linked article first, then name within the season's players. | Unmatched rows are mostly squad members with no competitive appearance. |
+| `source` | text | Required | None. | e.g. `wikipedia`. | |
+| `source_page_type` | enum {`season_page`, `player_page`} | Required | None. | | |
+| `source_url` | text (https) | Required | None. | | |
+| `source_player_ref` | text | Optional | None. | Source's own identifier (Wikipedia article title). | One of ref or name is required. |
+| `source_player_name` | text | Optional | None. | Name as printed. | |
+| `season_id` | text `YYYY-YY` | Required | None. | | |
+| `competition_group` | enum {`league`, `fa_cup`, `league_cup`, `europe`, `other`, `non_league`, `total`} | Required | None. | `non_league` = competitions outside this dataset's competitive scope (e.g. the Football Alliance). | |
+| `raw_competition_label` | text | Required | None. | Column heading as printed (e.g. "Rumbelows Cup"). | |
+| `appearances` | integer | Optional | Value + status + precision (D-05). | On season pages using the "starts(sub)" format, = starts + substitute appearances. | |
+| `starts` | integer | Optional | Value + status + precision. | Only where the source separates substitute appearances; else `not_tracked`. | |
+| `substitute_appearances` | integer | Optional | Value + status + precision. | As above. | |
+| `goals` | integer | Optional | Value + status + precision. | | |
+| `yellow_cards` | integer | Optional | Value + status + precision. | Season-page "Discipline" column, total rows only; else `not_tracked`. | |
+| `red_cards` | integer | Optional | Value + status + precision. | As above. | |
+| `needs_review` | boolean | Required | None. | `true` when the row is not matched. | |
+
+
+## Part 11 — Individual awards (datasets 33–36)
+
+**Status:** Requested by the owner 2026-12-05 ("a table with individual awards … at domestic, European and international levels", including player of the match for every match). Proposed; decisions P-11-1 to P-11-6 below await owner approval. Model: `src/schema/individual_awards.py`. Build: `tools/awards/`.
+
+Sources: MUFCInfo is primary where it has the award (Sir Matt Busby Player of the Year list from 1971-72; Ballon d'Or winners). Everything else comes from Wikipedia award lists (`/wiki/` pages only, CC BY-SA) and the Wikipedia article for each United final. Transfermarkt is not used. Credit MUFCInfo when the data is shared.
+
+### 11-1 — `mufc_award_types.csv` (dataset 33, reference)
+
+One row = one award that a United player or staff member can win. The catalogue also lists awards with no permitted source yet (`collection_status` = `not_collected`), so gaps are visible.
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `award_id` | text `AW###` | Required | None. | Unique. | AW001–AW019 club, AW020–AW069 domestic, AW070–AW099 European, AW100+ international. |
+| `award_name` | text | Required | None. | Current name. | |
+| `former_names` | text | Optional | None. | Earlier names with their seasons. | |
+| `awarding_body` | text | Required | None. | | |
+| `award_level` | enum {`club`, `domestic`, `european`, `international`} | Required | None. | | |
+| `award_category` | enum {`player_of_season`, `player_of_month`, `player_of_week`, `young_player`, `team_selection`, `top_scorer`, `top_assists`, `goalkeeper`, `goal_award`, `save_award`, `manager_award`, `match_award`, `tournament_award`, `hall_of_fame`, `lifetime_achievement`, `special`} | Required | None. | | |
+| `recipient_type` | enum {`player`, `manager`, `group`, `any`} | Required | None. | | |
+| `team_scope` | text team code | Required | None. | FK → `teams.csv` (`first_team`, `reserves`, `academy`, `women`). | |
+| `award_period` | enum {`season`, `calendar_year`, `month`, `week`, `match`, `tournament`} | Required | None. | | |
+| `first_awarded` | text `YYYY` or `YYYY-YY` / `YYYY-MM` | Optional | None. | Blank when unknown. | |
+| `last_awarded` | text | Optional | None. | Blank = still awarded. | |
+| `records_placings` | boolean | Required | None. | `true` when the source ranks runners-up. | |
+| `primary_source` | text | Optional | None. | `mufcinfo`, `wikipedia` or `premierleague`. | |
+| `source_pages` | text | Optional | None. | `;`-separated page titles. Required unless `not_collected`. | |
+| `collection_status` | enum {`collected`, `partial`, `not_collected`} | Required | None. | `partial`/`not_collected` require `coverage_note`. | |
+| `coverage_note` | text | Optional | None. | Why coverage is incomplete. | |
+
+### 11-2 — `mufc_individual_awards.csv` (dataset 34)
+
+One row = one award won, one ranked placing, one team-of-the-year selection, or one hall-of-fame induction by a United player or staff member. Club-level awards list every winner; external awards list only rows where the source's club column names Manchester United, except career awards (hall of fame, lifetime/merit/tribute) which list United people whenever inducted, with `while_at_club` saying whether they were still at the club.
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `award_record_id` | text `AR#####` | Required | None. | Unique; reassigned on rebuild (sorted by season, award). | |
+| `award_id` | text `AW###` | Required | None. | FK → dataset 33. | |
+| `award_variant` | text | Optional | None. | Sub-award or name in use (e.g. "Best Goalkeeper", "Sharp Manchester United Player of the Year"). | |
+| `season_id` | text `YYYY-YY` | Required | None. | Season the award belongs to. | |
+| `season_id_status` | enum {`observed`, `calculated`} | Required | None. | `calculated` for calendar-year awards (season ending in that year, rule `AWARD_YEAR_TO_SEASON_ENDING_v1`) and month awards (August–December → season starting that year). | |
+| `award_year` | text `YYYY` | Optional | None. | Calendar year as printed. | |
+| `award_month` | text `YYYY-MM` | Optional | None. | Month awards only. | |
+| `award_date` | date | Optional | None. | Match awards: the match date. | |
+| `match_id` | text `M#####` | Optional | None. | FK → `mufc_matches.csv`. Set for match awards and for goal/save awards when the source dates the goal. | |
+| `team_code` | text | Required | None. | FK → `teams.csv`. | |
+| `recipient_type` | enum {`player`, `manager`, `group`} | Required | None. | `group` = a squad award (e.g. PFA Merit Award to the 1968 European Cup team). | |
+| `canonical_player_id` | text `P#####` | Optional | None. | FK → dataset 1. Blank for women's and staff awards. | Women's players are not in `mufc_players.csv` yet. |
+| `staff_id` | text `S#####` | Optional | None. | FK → `mufc_staff.csv`. Never both ids. | |
+| `recipient_name` | text | Required | None. | As printed by the source. | |
+| `recipient_link_method` | text | Optional | None. | `wiki_link`, `name`, `mufcinfo_player_page`, `mufcinfo_lineup`, `united_lineup_surname`, `not_in_players_table`, `group_award`, `curated_name` (premierleague.com rows, player id checked against the name), `unmatched`, `ambiguous`. | |
+| `while_at_club` | enum {`true`, `false`, `unknown`} | Required | None. | Players: season within first/last United season. Staff: overlaps a tenure. | |
+| `result` | enum {`winner`, `second`, `third`, `ranked`, `team_selection`, `inductee`, `special_award`} | Required | None. | `ranked` requires `placing_rank`. | |
+| `placing_rank` | integer | Optional | None. | | |
+| `position_in_award` | text | Optional | None. | Team selections: `goalkeeper`, `defender`, `midfielder`, `forward`. | |
+| `stat_value` | number | Optional | Value + `stat_value_status` ∈ {`observed`, `not_applicable`}. | Goals, clean sheets, assists or points behind the award, as printed. | |
+| `stat_unit` | text | Optional | None. | Required with a value. | |
+| `club_text` | text | Optional | None. | Club cell as printed (shows shared or mid-season moves). | |
+| `source` | text | Required | None. | `mufcinfo`, `wikipedia` or `premierleague`. | |
+| `source_url` | text | Required | None. | | |
+| `secondary_source` | text | Optional | None. | | |
+| `secondary_source_url` | text | Optional | None. | | |
+| `data_origin` | enum (§3) | Required | None. | | |
+| `verification_status` | enum (§3) | Required | None. | `corroborated` when MUFCInfo and Wikipedia agree. | |
+| `needs_review` | boolean | Required | None. | Requires `review_reason`. Required when a first-team player row has no player id. | |
+| `review_reason` | text | Optional | None. | | |
+| `notes` | text | Optional | None. | | |
+
+### 11-3 — `mufc_player_of_the_match.csv` (dataset 35)
+
+One row = one player-of-the-match award found for a United match, including awards that went to an opponent. Coverage is partial: no permitted source lists a player of the match for every match (see 11-4 and P-11-4).
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `potm_record_id` | text `PM#####` | Required | None. | Unique. | |
+| `match_id` | text `M#####` | Required | None. | FK → `mufc_matches.csv`. | |
+| `match_date` | date | Required | None. | | |
+| `season_id` | text | Required | None. | | |
+| `competition_code` | text | Required | None. | | |
+| `award_label` | text | Required | None. | As printed ("Man of the Match", "UEFA Man of the Match", "Fans' Man of the Match", "MOTM (MUFCInfo match note)"). | |
+| `awarded_by` | text | Required | None. | `UEFA`, `fan vote` or `not stated`. | |
+| `recipient_name` | text | Optional | None. | | |
+| `recipient_club` | text | Optional | None. | | |
+| `is_mufc_player` | enum {`true`, `false`, `unknown`} | Required | None. | | |
+| `canonical_player_id` | text | Optional | None. | Only for United players in that match's line-up. | |
+| `source` | text | Required | None. | | |
+| `source_url` | text | Required | None. | | |
+| `verification_status` | enum (§3) | Required | None. | | |
+| `needs_review` | boolean | Required | None. | `true` for pre-1980 finals (may be retrospective picks) and for notes where the player was inferred. | |
+| `review_reason` | text | Optional | None. | | |
+
+### 11-4 — `mufc_award_coverage.csv` (dataset 36)
+
+One row = one award and one season in which the award existed (from `first_awarded` to `last_awarded` or 2025-26). Says whether a United person won it, nobody from United won it, or it was not collected, so "no row in dataset 34" is never mistaken for "no award".
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `award_id` | text | Required | None. | FK → dataset 33. Key with `season_id`. | |
+| `season_id` | text | Required | None. | | |
+| `coverage_status` | enum {`mufc_recipient`, `no_mufc_recipient`, `partial`, `not_collected`} | Required | None. | `mufc_recipient` ⇔ `mufc_records` ≥ 1. | |
+| `mufc_records` | integer | Required | None. | Rows in dataset 34 for this award and season. | |
+| `note` | text | Optional | None. | For player of the match: matches covered out of matches played. | |
+
+### 11-5 — Validation and cross-dataset rules
+
+1. Keys unique: `award_record_id`, `potm_record_id`, (`award_id`, `season_id`) in dataset 36.
+2. FKs: `award_id` → 33; `canonical_player_id` → 1; `staff_id` → `mufc_staff.csv`; `match_id` → `mufc_matches.csv`.
+3. Build check: per award, the count of United winners equals the source page's own "by club" total where it has one (checked 2026-12-05 for 24 awards; all equal).
+
+### Decisions (Pass 11) — P-11-1 and P-11-2 OWNER-APPROVED 2026-12-05; others proposed
+
+- **P-11-1** (OWNER-APPROVED 2026-12-05: "Only MUFC awards or International (such as FIFA) awards should count … No 'other' club awards should be counted nor tracked.") Scope: club and international awards won while at United, plus career honours (halls of fame, lifetime/merit/tribute awards) for anyone who played for or managed United, flagged with `while_at_club`. Awards won at other clubs are not included or tracked. "At United" for national-team tournament awards = played for United in the season containing the tournament.
+- **P-11-2** (OWNER-APPROVED 2026-12-05) Calendar-year awards (Ballon d'Or to 2021, FIFA awards, halls of fame) take the season ending in that year (`calculated`).
+- **P-11-3** Ranked placings (2nd, 3rd, finalist ranks) are kept where the source ranks them.
+- **P-11-4** Player of the match for every match: no permitted source has it. Filled from Wikipedia final articles (48 of 83 finals) and MUFCInfo match notes that say "MOTM" (34 matches). Owner agreed 2026-12-05 to allow manutd.com and premierleague.com, and the network was opened 2026-12-06. manutd.com answers automated requests with a Cloudflare "Attention Required" check, so it is not used (anti-bot checks are not bypassed). premierleague.com carries Manchester United club articles from 2025 onward; their titles and summaries (the bodies are drawn by script) name the club's fan-vote Player of the Match, Player and Goal of the Month and Goal of the Season, men's and women's. These are transcribed in `tools/awards/premierleague_curated.csv`, one row per article with its URL and publication date (from the site map). Seasons before 2025 remain uncollected for these club awards.
+- **P-11-5** Women's, academy and reserve awards are included with blank `canonical_player_id` where the person is not in `mufc_players.csv`.
+- **P-11-6** FIFA World Cup, European Championship and Club World Cup awards are collected for players who played for United that season: official awards, the World Cup fans' Dream Team, and (flagged) the 1966 France Football/L'Équipe Golden Ball pick. Media all-star teams are not collected.
+- **P-11-7** Premier League Player of the Matchweek (AW060) is an official award from 2025-26 (it replaced the catalogue's earlier 'no official weekly award' entry). Winners come from the premierleague.com list for each season; a United winner is linked to the club's Nth league match of the season for matchweek N (checked against each article's publication date). New catalogue entries: AW011 club Goal of the Month, AW012 Women Player of the Month, AW013 Women Goal of the Month, AW014 Women Goal of the Season, AW015 Women Player of the Match (fan vote), AW061 Premier League Under-18 Player of the Season, AW062 WSL Goal of the Month. In `mufc_award_coverage.csv`, the current season (2026-27) is listed only for awards already won by a United player, as `partial` with note 'season in progress'; club awards with no known first edition list only the seasons that have a record.
+- **P-11-8** OWNER-APPROVED 2026-12-06: hall-of-fame and lifetime honours given to former United players are kept, with `while_at_club` = `false` so they can be filtered out.
+
+## Part 12 — Player movements and wages (datasets 37 and 39)
+
+**Status:** Requested by the owner 2026-12-05 ("the way players are acquired is important … academy, bought from another club and at what price, their wages per week, free transfer, temporary loaned player"). Assists, asked for in the same message, are Part 13 (PR 11); dataset 38 is not used. Decisions P-12-1 to P-12-6 OWNER-APPROVED 2026-12-06. Model: `src/schema/transfers.py`. Build: `tools/transfers/`.
+
+Sources: MUFCInfo is primary. Each MUFCInfo player page has a "Signing Info" line and a "Farewell" line (free text) that the build parses into movement rows. Wikipedia is secondary: the In/Out/Loan in/Loan out tables of the season articles (1984-85 onward) and the "Senior career" rows of player infoboxes (loans and wartime guest spells away from United). Wikipedia never overwrites a MUFCInfo value; it fills a fee MUFCInfo leaves blank, adds movements MUFCInfo does not record (loans out, youth players who never played), and is noted when it differs. Transfermarkt is not used. All money is GBP nominal, no inflation adjustment.
+
+### 12-1 — `mufc_player_transfers.csv` (dataset 37)
+
+One row = one movement of one player into, out of, or within (professional contract) the club. Players with two spells have rows for each spell. Loans out are one row with `loan_end_date`; loans in are two rows (arrival and `loan_in_ended`), as MUFCInfo writes them.
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `transfer_id` | text `TR#####` | Required | None. | Unique; reassigned on rebuild (sorted by player, date). | |
+| `canonical_player_id` | text `P#####` | Optional | None. | FK → dataset 1. Blank only when `player_link_status` is `not_in_players_table` or `ambiguous`. | Youth and reserve players who never played for the first team are kept without an id. |
+| `player_name` | text | Required | None. | Players table name when linked, else as printed. | |
+| `player_link_status` | enum {`mufcinfo_player_page`, `wikipedia_name`, `wikipedia_initial_surname`, `wikipedia_article`, `not_in_players_table`, `ambiguous`} | Required | None. | `mufcinfo_player_page` for MUFCInfo rows only. | How the row was tied to a player. |
+| `spell_number` | integer | Optional | None. | MUFCInfo rows: 1 for the first spell, 2 for the second. | |
+| `direction` | enum {`in`, `out`, `contract`} | Required | None. | `contract` only for `signed_professional`. | |
+| `movement_type` | enum {`academy_trainee`, `signed_professional`, `permanent_transfer`, `free_transfer`, `loan_in`, `loan_in_ended`, `loan_made_permanent`, `loan_out`, `wartime_guest`, `re_signed`, `returned_from_retirement`, `non_contract`, `released`, `contract_expired`, `contract_cancelled`, `retired`, `died`, `suspended`, `joined_armed_forces`, `unknown`} | Required | None. | Must fit `direction`. | `free_transfer` in = signed as a free agent / out of contract. `academy_trainee` = joined as a trainee/apprentice. |
+| `movement_date` | text `YYYY-MM-DD`, `YYYY-MM` or `YYYY` | Optional | Date + `movement_date_precision` ∈ {`day`, `month`, `year`, `unknown`}. | Blank when precision is `unknown`. | |
+| `season_id` | text `YYYY-YY` | Optional | None. | Season the date falls in (July–June). | |
+| `counterparty_club` | text | Optional | None. | Other club as printed. Blank for academy, release and retirement rows. | |
+| `counterparty_opponent_id` | text `OPP####` | Optional | None. | FK → `mufc_opponents.csv` (PR 8) when the club has played United. | |
+| `loan_end_date` | text | Optional | None. | Loans only. | |
+| `fee_gbp` | integer | Optional | Value + `fee_status` ∈ {`reported`, `free`, `undisclosed`, `swap`, `not_recorded`, `not_applicable`, `reported_non_gbp`}. | Whole pounds. Required for `reported`; 0 for `free`; blank otherwise. | `not_recorded` = MUFCInfo prints "£" with no amount (common before 1960). |
+| `fee_status` | enum | Required | None. | See `fee_gbp`. | |
+| `add_ons_gbp` | integer | Optional | None. | Add-ons or appearance clauses when the source gives an amount. | |
+| `fee_note` | text | Optional | None. | Swap players, "rising to", joint deals, as printed. | |
+| `fee_source` | enum {`mufcinfo`, `wikipedia`} | Optional | None. | Required when `fee_gbp` is set. | |
+| `source` | enum {`mufcinfo`, `wikipedia`} | Required | None. | Where the row came from. | |
+| `source_url` | text | Required | None. | | |
+| `source_text` | text | Optional | None. | The source text the row was read from. | |
+| `secondary_source` | enum | Optional | None. | Set when Wikipedia also has the movement. | |
+| `secondary_source_url` | text | Optional | None. | | |
+| `secondary_fee_text` | text | Optional | None. | Wikipedia's fee cell as printed. | |
+| `corroboration_status` | enum {`primary_only`, `secondary_only`, `corroborated`, `conflict`, `filled_from_secondary`} | Required | None. | `conflict` keeps MUFCInfo's fee (fees within 10% count as corroborated). | |
+| `needs_review` | boolean | Required | None. | | |
+| `review_note` | text | Optional | None. | Required when `needs_review` is true. | |
+
+### 12-2 — `mufc_player_wages.csv` (dataset 39)
+
+One row = one weekly wage paid by United to a player, as published. Only figures a permitted source states are kept; nothing is estimated.
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `wage_record_id` | text `WG####` | Required | None. | Unique. | |
+| `canonical_player_id` | text `P#####` | Required | None. | FK → dataset 1. | |
+| `player_name` | text | Required | None. | | |
+| `wage_gbp_per_week` | integer | Required | None. | Basic weekly wage, GBP nominal. | |
+| `wage_context` | text | Required | None. | e.g. `signing`, `contract_extension`, `loan_signing`, `professional_contract`. | |
+| `amount_status` | enum {`reported`, `reported_circa`, `reported_by_player`} | Required | None. | | |
+| `effective_date` | text | Optional | Date + `effective_date_precision`. | | |
+| `season_id` | text | Optional | None. | | |
+| `source` | enum | Required | None. | | |
+| `source_url` | text | Required | None. | | |
+| `source_quote` | text | Required | None. | | |
+
+### Decisions (Part 12) — OWNER-APPROVED 2026-12-06
+
+- **P-12-1** Movements get their own table (not the squad table), one row per movement, so two spells, loans out and back, and fees fit.
+- **P-12-2** MUFCInfo "£" with no amount is `not_recorded`, not zero. Wikipedia fills it where it has a figure (`filled_from_secondary`).
+- **P-12-3** Youth players who left without a first-team game are kept with a blank player id (`not_in_players_table`), for academy-pathway analysis.
+- **P-12-4** Assists are not in this part: see Part 13 (PR 11), which supersedes the assist table first proposed here.
+- **P-12-5** Wages: only figures stated in a permitted source are kept; no estimates.
+- **P-12-6** Wartime guest spells (1915–19, 1939–46) from Wikipedia infoboxes are kept as `wartime_guest`.
+
+## Part 13 — Goal assists (datasets 40–42; owner request 2026-12-06)
+
+`mufc_goal_assists.csv` (one row per United goal whose assist, or lack of one, a source states), `mufc_assist_coverage.csv` (per season) and `mufc_assist_totals_reported.csv` (totals as a source states them). Column meanings, sourcing rules and status values are in `tools/assists/GOAL_ASSISTS.md`. Season and career `assists` in datasets 3 and later stay `not_tracked`: the goal-level table is partial and must not be summed into totals. A goal with no row has an unknown assist, never zero.
