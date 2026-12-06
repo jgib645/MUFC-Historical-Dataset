@@ -1,6 +1,6 @@
 """Typed row models for player movements and wages (DATA_DICTIONARY Part 12).
 
-Authority: ``docs/DATA_DICTIONARY.md`` Part 12 (proposed 2026-12-05, awaiting owner approval).
+Authority: ``docs/DATA_DICTIONARY.md`` Part 12 (owner-approved 2026-12-06).
 
 - ``PlayerTransfer``     — dataset 37, ``mufc_player_transfers.csv`` (§12-1)
 - ``PlayerWage``         — dataset 39, ``mufc_player_wages.csv`` (§12-2)

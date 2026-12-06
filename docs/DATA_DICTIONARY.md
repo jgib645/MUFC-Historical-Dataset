@@ -1289,7 +1289,7 @@ One row = one award and one season in which the award existed (from `first_award
 
 ## Part 12 — Player movements and wages (datasets 37 and 39)
 
-**Status:** Requested by the owner 2026-12-05 ("the way players are acquired is important … academy, bought from another club and at what price, their wages per week, free transfer, temporary loaned player"). Assists, asked for in the same message, are Part 13 (PR 11); dataset 38 is not used. Proposed; decisions P-12-1 to P-12-6 below await owner approval. Model: `src/schema/transfers.py`. Build: `tools/transfers/`.
+**Status:** Requested by the owner 2026-12-05 ("the way players are acquired is important … academy, bought from another club and at what price, their wages per week, free transfer, temporary loaned player"). Assists, asked for in the same message, are Part 13 (PR 11); dataset 38 is not used. Decisions P-12-1 to P-12-6 OWNER-APPROVED 2026-12-06. Model: `src/schema/transfers.py`. Build: `tools/transfers/`.
 
 Sources: MUFCInfo is primary. Each MUFCInfo player page has a "Signing Info" line and a "Farewell" line (free text) that the build parses into movement rows. Wikipedia is secondary: the In/Out/Loan in/Loan out tables of the season articles (1984-85 onward) and the "Senior career" rows of player infoboxes (loans and wartime guest spells away from United). Wikipedia never overwrites a MUFCInfo value; it fills a fee MUFCInfo leaves blank, adds movements MUFCInfo does not record (loans out, youth players who never played), and is noted when it differs. Transfermarkt is not used. All money is GBP nominal, no inflation adjustment.
 
@@ -1344,7 +1344,7 @@ One row = one weekly wage paid by United to a player, as published. Only figures
 | `source_url` | text | Required | None. | | |
 | `source_quote` | text | Required | None. | | |
 
-### Decisions (Part 12) — proposed, awaiting owner
+### Decisions (Part 12) — OWNER-APPROVED 2026-12-06
 
 - **P-12-1** Movements get their own table (not the squad table), one row per movement, so two spells, loans out and back, and fees fit.
 - **P-12-2** MUFCInfo "£" with no amount is `not_recorded`, not zero. Wikipedia fills it where it has a figure (`filled_from_secondary`).
