@@ -1,0 +1,31 @@
+{
+ "new_player_records": 0,
+ "id_range": [],
+ "wartime_records": 71,
+ "by_war": {
+  "WWI": 19,
+  "WWII": 52
+ },
+ "by_identification": {
+  "identified": 28,
+  "probable": 3,
+  "name_only": 40
+ },
+ "by_role": {
+  "guest": 28,
+  "unknown": 40,
+  "club_player": 3
+ },
+ "not_in_scorer_records": 20,
+ "scorer_rows": 611,
+ "scorer_link_status": {
+  "matched_wartime_record": 44,
+  "uncertain": 9,
+  "matched_by_surname": 8,
+  "matched_by_name": 452,
+  "matched_wartime_record_name_only": 93,
+  "matched_wartime_record_probable": 3,
+  "matched_by_wikipedia_link": 2
+ },
+ "scorer_rows_unlinked": 9
+}
