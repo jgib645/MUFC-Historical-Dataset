@@ -21,7 +21,7 @@ Design stage. The schema and data dictionary (Stage 1) are owner-approved; no pl
 
 ## Sources
 
-MUFCInfo.com (with the site owner's permission) is the planned primary source for historical data.
+MUFCInfo.com (with the site owner's permission) is the planned primary source for historical data. Historical data in this project is drawn with thanks from [MUFCInfo](https://www.mufcinfo.com), an independent archive of Newton Heath and Manchester United history; crediting MUFCInfo is the condition of that permission (see `docs/SOURCES_PERMISSIONS.md`).
 
 ## Running the tests
 
