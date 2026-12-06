@@ -1,0 +1,10 @@
+canonical_player_id,wage_gbp_per_week,wage_context,amount_status,effective_date,effective_date_precision,source_title,source_quote
+P00511,15,season_wage_in_season,reported,,unknown,Duncan_Edwards,supplemented his wage of £15 per week during the season and £12 per week during the summer.
+P00511,12,season_wage_close_season,reported,,unknown,Duncan_Edwards,supplemented his wage of £15 per week during the season and £12 per week during the summer.
+P00603,22,professional_contract,reported,1972,year,Arnie_Sidebottom,"He joined Manchester United as an amateur in January 1971, and turned professional in 1972. He was paid £22 per week."
+P00750,400,signing,reported_by_player,1998-03-25,day,Jonathan_Greening,He later admitted that he signed for United on £400 a week without looking at the contract.
+P00774,130000,contract_extension,reported_circa,2008-04-18,day,Rio_Ferdinand,"It was announced on 18 April 2008 that, along with Michael Carrick and Wes Brown, Ferdinand had agreed to sign a new five-year contract, worth around £130,000 a week"
+P00878,265000,loan_signing,reported,2014-09-01,day,Radamel_Falcao,The deal saw him earn £265,000 per week at the club.
+P00895,20000,contract_extension,reported,2016-05-30,day,Marcus_Rashford,"On 30 May, Rashford signed a new contract with United worth £20,000 a week"
+P00895,325000,contract_extension,reported,2023-07-18,day,Marcus_Rashford,"On 18 July 2023, Rashford signed a new contract with United until 2028, worth a reported £325,000 per week (£16.9m per year)."
+P00899,200000,signing,reported,2016-07-01,day,Zlatan_Ibrahimović,His salary was reported to be £200,000 per week.

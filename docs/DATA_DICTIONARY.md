@@ -1289,3 +1289,69 @@ One row = one award and one season in which the award existed (from `first_award
 - **P-11-6** FIFA World Cup, European Championship and Club World Cup awards are collected for players who played for United that season: official awards, the World Cup fans' Dream Team, and (flagged) the 1966 France Football/L'Équipe Golden Ball pick. Media all-star teams are not collected.
 - **P-11-7** Premier League Player of the Matchweek (AW060) is an official award from 2025-26 (it replaced the catalogue's earlier 'no official weekly award' entry). Winners come from the premierleague.com list for each season; a United winner is linked to the club's Nth league match of the season for matchweek N (checked against each article's publication date). New catalogue entries: AW011 club Goal of the Month, AW012 Women Player of the Month, AW013 Women Goal of the Month, AW014 Women Goal of the Season, AW015 Women Player of the Match (fan vote), AW061 Premier League Under-18 Player of the Season, AW062 WSL Goal of the Month. In `mufc_award_coverage.csv`, the current season (2026-27) is listed only for awards already won by a United player, as `partial` with note 'season in progress'; club awards with no known first edition list only the seasons that have a record.
 - **P-11-8** OWNER-APPROVED 2026-12-06: hall-of-fame and lifetime honours given to former United players are kept, with `while_at_club` = `false` so they can be filtered out.
+
+## Part 12 — Player movements and wages (datasets 37 and 39)
+
+**Status:** Requested by the owner 2026-12-05 ("the way players are acquired is important … academy, bought from another club and at what price, their wages per week, free transfer, temporary loaned player"). Assists, asked for in the same message, are Part 13 (PR 11); dataset 38 is not used. Decisions P-12-1 to P-12-6 OWNER-APPROVED 2026-12-06. Model: `src/schema/transfers.py`. Build: `tools/transfers/`.
+
+Sources: MUFCInfo is primary. Each MUFCInfo player page has a "Signing Info" line and a "Farewell" line (free text) that the build parses into movement rows. Wikipedia is secondary: the In/Out/Loan in/Loan out tables of the season articles (1984-85 onward) and the "Senior career" rows of player infoboxes (loans and wartime guest spells away from United). Wikipedia never overwrites a MUFCInfo value; it fills a fee MUFCInfo leaves blank, adds movements MUFCInfo does not record (loans out, youth players who never played), and is noted when it differs. Transfermarkt is not used. All money is GBP nominal, no inflation adjustment.
+
+### 12-1 — `mufc_player_transfers.csv` (dataset 37)
+
+One row = one movement of one player into, out of, or within (professional contract) the club. Players with two spells have rows for each spell. Loans out are one row with `loan_end_date`; loans in are two rows (arrival and `loan_in_ended`), as MUFCInfo writes them.
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `transfer_id` | text `TR#####` | Required | None. | Unique; reassigned on rebuild (sorted by player, date). | |
+| `canonical_player_id` | text `P#####` | Optional | None. | FK → dataset 1. Blank only when `player_link_status` is `not_in_players_table` or `ambiguous`. | Youth and reserve players who never played for the first team are kept without an id. |
+| `player_name` | text | Required | None. | Players table name when linked, else as printed. | |
+| `player_link_status` | enum {`mufcinfo_player_page`, `wikipedia_name`, `wikipedia_initial_surname`, `wikipedia_article`, `not_in_players_table`, `ambiguous`} | Required | None. | `mufcinfo_player_page` for MUFCInfo rows only. | How the row was tied to a player. |
+| `spell_number` | integer | Optional | None. | MUFCInfo rows: 1 for the first spell, 2 for the second. | |
+| `direction` | enum {`in`, `out`, `contract`} | Required | None. | `contract` only for `signed_professional`. | |
+| `movement_type` | enum {`academy_trainee`, `signed_professional`, `permanent_transfer`, `free_transfer`, `loan_in`, `loan_in_ended`, `loan_made_permanent`, `loan_out`, `wartime_guest`, `re_signed`, `returned_from_retirement`, `non_contract`, `released`, `contract_expired`, `contract_cancelled`, `retired`, `died`, `suspended`, `joined_armed_forces`, `unknown`} | Required | None. | Must fit `direction`. | `free_transfer` in = signed as a free agent / out of contract. `academy_trainee` = joined as a trainee/apprentice. |
+| `movement_date` | text `YYYY-MM-DD`, `YYYY-MM` or `YYYY` | Optional | Date + `movement_date_precision` ∈ {`day`, `month`, `year`, `unknown`}. | Blank when precision is `unknown`. | |
+| `season_id` | text `YYYY-YY` | Optional | None. | Season the date falls in (July–June). | |
+| `counterparty_club` | text | Optional | None. | Other club as printed. Blank for academy, release and retirement rows. | |
+| `counterparty_opponent_id` | text `OPP####` | Optional | None. | FK → `mufc_opponents.csv` (PR 8) when the club has played United. | |
+| `loan_end_date` | text | Optional | None. | Loans only. | |
+| `fee_gbp` | integer | Optional | Value + `fee_status` ∈ {`reported`, `free`, `undisclosed`, `swap`, `not_recorded`, `not_applicable`, `reported_non_gbp`}. | Whole pounds. Required for `reported`; 0 for `free`; blank otherwise. | `not_recorded` = MUFCInfo prints "£" with no amount (common before 1960). |
+| `fee_status` | enum | Required | None. | See `fee_gbp`. | |
+| `add_ons_gbp` | integer | Optional | None. | Add-ons or appearance clauses when the source gives an amount. | |
+| `fee_note` | text | Optional | None. | Swap players, "rising to", joint deals, as printed. | |
+| `fee_source` | enum {`mufcinfo`, `wikipedia`} | Optional | None. | Required when `fee_gbp` is set. | |
+| `source` | enum {`mufcinfo`, `wikipedia`} | Required | None. | Where the row came from. | |
+| `source_url` | text | Required | None. | | |
+| `source_text` | text | Optional | None. | The source text the row was read from. | |
+| `secondary_source` | enum | Optional | None. | Set when Wikipedia also has the movement. | |
+| `secondary_source_url` | text | Optional | None. | | |
+| `secondary_fee_text` | text | Optional | None. | Wikipedia's fee cell as printed. | |
+| `corroboration_status` | enum {`primary_only`, `secondary_only`, `corroborated`, `conflict`, `filled_from_secondary`} | Required | None. | `conflict` keeps MUFCInfo's fee (fees within 10% count as corroborated). | |
+| `needs_review` | boolean | Required | None. | | |
+| `review_note` | text | Optional | None. | Required when `needs_review` is true. | |
+
+### 12-2 — `mufc_player_wages.csv` (dataset 39)
+
+One row = one weekly wage paid by United to a player, as published. Only figures a permitted source states are kept; nothing is estimated.
+
+| Field | Type | Required | Value state | Rules | Notes |
+|---|---|---|---|---|---|
+| `wage_record_id` | text `WG####` | Required | None. | Unique. | |
+| `canonical_player_id` | text `P#####` | Required | None. | FK → dataset 1. | |
+| `player_name` | text | Required | None. | | |
+| `wage_gbp_per_week` | integer | Required | None. | Basic weekly wage, GBP nominal. | |
+| `wage_context` | text | Required | None. | e.g. `signing`, `contract_extension`, `loan_signing`, `professional_contract`. | |
+| `amount_status` | enum {`reported`, `reported_circa`, `reported_by_player`} | Required | None. | | |
+| `effective_date` | text | Optional | Date + `effective_date_precision`. | | |
+| `season_id` | text | Optional | None. | | |
+| `source` | enum | Required | None. | | |
+| `source_url` | text | Required | None. | | |
+| `source_quote` | text | Required | None. | | |
+
+### Decisions (Part 12) — OWNER-APPROVED 2026-12-06
+
+- **P-12-1** Movements get their own table (not the squad table), one row per movement, so two spells, loans out and back, and fees fit.
+- **P-12-2** MUFCInfo "£" with no amount is `not_recorded`, not zero. Wikipedia fills it where it has a figure (`filled_from_secondary`).
+- **P-12-3** Youth players who left without a first-team game are kept with a blank player id (`not_in_players_table`), for academy-pathway analysis.
+- **P-12-4** Assists are not in this part: see Part 13 (PR 11), which supersedes the assist table first proposed here.
+- **P-12-5** Wages: only figures stated in a permitted source are kept; no estimates.
+- **P-12-6** Wartime guest spells (1915–19, 1939–46) from Wikipedia infoboxes are kept as `wartime_guest`.
