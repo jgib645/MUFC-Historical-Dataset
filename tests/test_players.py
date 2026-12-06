@@ -64,8 +64,16 @@ def test_field_names_match_dictionary_order():
         "academy_end_date_approximate",
         "academy_note",
         "academy_needs_review",
+        "player_scope",
     )
     assert tuple(MufcPlayer.model_fields) == expected
+
+
+def test_player_scope_defaults_to_official_and_accepts_wartime_only():
+    assert MufcPlayer(**_base()).player_scope.value == "official"
+    assert MufcPlayer(**_base(player_scope="wartime_only")).player_scope.value == "wartime_only"
+    with pytest.raises(ValidationError):
+        MufcPlayer(**_base(player_scope="guest"))
 
 
 def test_valid_minimal_row():
