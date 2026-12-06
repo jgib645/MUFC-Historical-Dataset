@@ -1,0 +1,406 @@
+season_id,competition_code,competition_format,progress_outcome,progress_outcome_status,stage_reached,stage_reached_status,raw_stage_name,final_position,final_position_status,league_participants,league_participants_status,progress_note,needs_review
+1892-93,FIRST_DIV,league,completed,observed,,not_applicable,,16,observed,16,calculated,P30 W6 D6 L18 F50 A85 Pts18.,false
+1893-94,FIRST_DIV,league,completed,observed,,not_applicable,,16,observed,16,calculated,Relegated (source marks (R)). P30 W6 D2 L22 F36 A72 Pts14.,false
+1894-95,SECOND_DIV,league,completed,observed,,not_applicable,,3,observed,16,calculated,P30 W15 D8 L7 F78 A44 Pts38.,false
+1895-96,SECOND_DIV,league,completed,observed,,not_applicable,,6,observed,16,calculated,P30 W15 D3 L12 F66 A57 Pts33.,false
+1896-97,SECOND_DIV,league,completed,observed,,not_applicable,,2,observed,16,calculated,P30 W17 D5 L8 F56 A34 Pts39.,false
+1897-98,SECOND_DIV,league,completed,observed,,not_applicable,,4,observed,16,calculated,P30 W16 D6 L8 F64 A35 Pts38.,false
+1898-99,SECOND_DIV,league,completed,observed,,not_applicable,,4,observed,18,calculated,P34 W19 D5 L10 F67 A43 Pts43.,false
+1899-00,SECOND_DIV,league,completed,observed,,not_applicable,,4,observed,18,calculated,P34 W20 D4 L10 F63 A27 Pts44.,false
+1900-01,SECOND_DIV,league,completed,observed,,not_applicable,,10,observed,18,calculated,P34 W14 D4 L16 F42 A38 Pts32.,false
+1901-02,SECOND_DIV,league,completed,observed,,not_applicable,,15,observed,18,calculated,P34 W11 D6 L17 F38 A53 Pts28.,false
+1902-03,SECOND_DIV,league,completed,observed,,not_applicable,,5,observed,18,calculated,P34 W15 D8 L11 F53 A38 Pts38.,false
+1903-04,SECOND_DIV,league,completed,observed,,not_applicable,,3,observed,18,calculated,P34 W20 D8 L6 F65 A33 Pts48.,false
+1904-05,SECOND_DIV,league,completed,observed,,not_applicable,,3,observed,18,calculated,P34 W24 D5 L5 F81 A30 Pts53.,false
+1905-06,SECOND_DIV,league,completed,observed,,not_applicable,,2,observed,20,calculated,Promoted (source marks (P)). P38 W28 D6 L4 F90 A28 Pts62.,false
+1906-07,FIRST_DIV,league,completed,observed,,not_applicable,,8,observed,20,calculated,P38 W17 D8 L13 F53 A56 Pts42.,false
+1907-08,FIRST_DIV,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W23 D6 L9 F81 A48 Pts52.,false
+1908-09,FIRST_DIV,league,completed,observed,,not_applicable,,13,observed,20,calculated,P38 W15 D7 L16 F58 A68 Pts37.,false
+1909-10,FIRST_DIV,league,completed,observed,,not_applicable,,5,observed,20,calculated,P38 W19 D7 L12 F69 A61 Pts45.,false
+1910-11,FIRST_DIV,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W22 D8 L8 F72 A40 Pts52.,false
+1911-12,FIRST_DIV,league,completed,observed,,not_applicable,,13,observed,20,calculated,P38 W13 D11 L14 F45 A60 Pts37.,false
+1912-13,FIRST_DIV,league,completed,observed,,not_applicable,,4,observed,20,calculated,P38 W19 D8 L11 F69 A43 Pts46.,false
+1913-14,FIRST_DIV,league,completed,observed,,not_applicable,,14,observed,20,calculated,P38 W15 D6 L17 F52 A62 Pts36.,false
+1914-15,FIRST_DIV,league,completed,observed,,not_applicable,,18,observed,20,calculated,P38 W9 D12 L17 F46 A62 Pts30.,false
+1919-20,FIRST_DIV,league,completed,observed,,not_applicable,,12,observed,22,calculated,P42 W13 D14 L15 F54 A50 Pts40.,false
+1920-21,FIRST_DIV,league,completed,observed,,not_applicable,,13,observed,22,calculated,P42 W15 D10 L17 F64 A68 Pts40.,false
+1921-22,FIRST_DIV,league,completed,observed,,not_applicable,,22,observed,22,calculated,Relegated (source marks (R)). P42 W8 D12 L22 F41 A73 Pts28.,false
+1922-23,SECOND_DIV,league,completed,observed,,not_applicable,,4,observed,22,calculated,P42 W17 D14 L11 F51 A36 Pts48.,false
+1923-24,SECOND_DIV,league,completed,observed,,not_applicable,,14,observed,22,calculated,P42 W13 D14 L15 F52 A44 Pts40.,false
+1924-25,SECOND_DIV,league,completed,observed,,not_applicable,,2,observed,22,calculated,Promoted (source marks (P)). P42 W23 D11 L8 F57 A23 Pts57.,false
+1925-26,FIRST_DIV,league,completed,observed,,not_applicable,,9,observed,22,calculated,P42 W19 D6 L17 F66 A73 Pts44.,false
+1926-27,FIRST_DIV,league,completed,observed,,not_applicable,,15,observed,22,calculated,P42 W13 D14 L15 F52 A64 Pts40.,false
+1927-28,FIRST_DIV,league,completed,observed,,not_applicable,,18,observed,22,calculated,P42 W16 D7 L19 F72 A80 Pts39.,false
+1928-29,FIRST_DIV,league,completed,observed,,not_applicable,,12,observed,22,calculated,P42 W14 D13 L15 F66 A76 Pts41.,false
+1929-30,FIRST_DIV,league,completed,observed,,not_applicable,,17,observed,22,calculated,P42 W15 D8 L19 F67 A88 Pts38.,false
+1930-31,FIRST_DIV,league,completed,observed,,not_applicable,,22,observed,22,calculated,Relegated (source marks (R)). P42 W7 D8 L27 F53 A115 Pts22.,false
+1931-32,SECOND_DIV,league,completed,observed,,not_applicable,,12,observed,22,calculated,P42 W17 D8 L17 F71 A72 Pts42.,false
+1932-33,SECOND_DIV,league,completed,observed,,not_applicable,,6,observed,22,calculated,P42 W15 D13 L14 F71 A68 Pts43.,false
+1933-34,SECOND_DIV,league,completed,observed,,not_applicable,,20,observed,22,calculated,P42 W14 D6 L22 F59 A85 Pts34.,false
+1934-35,SECOND_DIV,league,completed,observed,,not_applicable,,5,observed,22,calculated,P42 W23 D4 L15 F76 A55 Pts50.,false
+1935-36,SECOND_DIV,league,champion,observed,,not_applicable,,1,observed,22,calculated,Promoted (source marks (P)). P42 W22 D12 L8 F85 A43 Pts56.,false
+1936-37,FIRST_DIV,league,completed,observed,,not_applicable,,21,observed,22,calculated,Relegated (source marks (R)). P42 W10 D12 L20 F55 A78 Pts32.,false
+1937-38,SECOND_DIV,league,completed,observed,,not_applicable,,2,observed,22,calculated,Promoted (source marks (P)). P42 W22 D9 L11 F82 A50 Pts53.,false
+1938-39,FIRST_DIV,league,completed,observed,,not_applicable,,14,observed,22,calculated,P42 W11 D16 L15 F57 A65 Pts38.,false
+1939-40,FIRST_DIV,league,abandoned_or_void,observed,,not_applicable,,,not_applicable,,unknown,Season abandoned after three matches on the outbreak of the Second World War (source).,false
+1946-47,FIRST_DIV,league,completed,observed,,not_applicable,,2,observed,22,calculated,P42 W22 D12 L8 F95 A54 Pts56.,false
+1947-48,FIRST_DIV,league,completed,observed,,not_applicable,,2,observed,22,calculated,P42 W19 D14 L9 F81 A48 Pts52.,false
+1948-49,FIRST_DIV,league,completed,observed,,not_applicable,,2,observed,22,calculated,P42 W21 D11 L10 F77 A44 Pts53.,false
+1949-50,FIRST_DIV,league,completed,observed,,not_applicable,,4,observed,22,calculated,P42 W18 D14 L10 F69 A44 Pts50.,false
+1950-51,FIRST_DIV,league,completed,observed,,not_applicable,,2,observed,22,calculated,P42 W24 D8 L10 F74 A40 Pts56.,false
+1951-52,FIRST_DIV,league,champion,observed,,not_applicable,,1,observed,22,calculated,P42 W23 D11 L8 F95 A52 Pts57.,false
+1952-53,FIRST_DIV,league,completed,observed,,not_applicable,,8,observed,22,calculated,P42 W18 D10 L14 F69 A72 Pts46.,false
+1953-54,FIRST_DIV,league,completed,observed,,not_applicable,,4,observed,22,calculated,P42 W18 D12 L12 F73 A58 Pts48.,false
+1954-55,FIRST_DIV,league,completed,observed,,not_applicable,,5,observed,22,calculated,P42 W20 D7 L15 F84 A74 Pts47.,false
+1955-56,FIRST_DIV,league,champion,observed,,not_applicable,,1,observed,22,calculated,P42 W25 D10 L7 F83 A51 Pts60.,false
+1956-57,FIRST_DIV,league,champion,observed,,not_applicable,,1,observed,22,calculated,P42 W28 D8 L6 F103 A54 Pts64.,false
+1957-58,FIRST_DIV,league,completed,observed,,not_applicable,,9,observed,22,calculated,P42 W16 D11 L15 F85 A75 Pts43.,false
+1958-59,FIRST_DIV,league,completed,observed,,not_applicable,,2,observed,22,calculated,P42 W24 D7 L11 F103 A66 Pts55.,false
+1959-60,FIRST_DIV,league,completed,observed,,not_applicable,,7,observed,22,calculated,P42 W19 D7 L16 F102 A80 Pts45.,false
+1960-61,FIRST_DIV,league,completed,observed,,not_applicable,,7,observed,22,calculated,P42 W18 D9 L15 F88 A76 Pts45.,false
+1961-62,FIRST_DIV,league,completed,observed,,not_applicable,,15,observed,22,calculated,P42 W15 D9 L18 F72 A75 Pts39.,false
+1962-63,FIRST_DIV,league,completed,observed,,not_applicable,,19,observed,22,calculated,P42 W12 D10 L20 F67 A81 Pts34.,false
+1963-64,FIRST_DIV,league,completed,observed,,not_applicable,,2,observed,22,calculated,P42 W23 D7 L12 F90 A62 Pts53.,false
+1964-65,FIRST_DIV,league,champion,observed,,not_applicable,,1,observed,22,calculated,P42 W26 D9 L7 F89 A39 Pts61.,false
+1965-66,FIRST_DIV,league,completed,observed,,not_applicable,,4,observed,22,calculated,P42 W18 D15 L9 F84 A59 Pts51.,false
+1966-67,FIRST_DIV,league,champion,observed,,not_applicable,,1,observed,22,calculated,P42 W24 D12 L6 F84 A45 Pts60.,false
+1967-68,FIRST_DIV,league,completed,observed,,not_applicable,,2,observed,22,calculated,P42 W24 D8 L10 F89 A55 Pts56.,false
+1968-69,FIRST_DIV,league,completed,observed,,not_applicable,,11,observed,22,calculated,P42 W15 D12 L15 F57 A53 Pts42.,false
+1969-70,FIRST_DIV,league,completed,observed,,not_applicable,,8,observed,22,calculated,P42 W14 D17 L11 F66 A61 Pts45.,false
+1970-71,FIRST_DIV,league,completed,observed,,not_applicable,,8,observed,22,calculated,P42 W16 D11 L15 F65 A66 Pts43.,false
+1971-72,FIRST_DIV,league,completed,observed,,not_applicable,,8,observed,22,calculated,P42 W19 D10 L13 F69 A61 Pts48.,false
+1972-73,FIRST_DIV,league,completed,observed,,not_applicable,,18,observed,22,calculated,P42 W12 D13 L17 F44 A60 Pts37.,false
+1973-74,FIRST_DIV,league,completed,observed,,not_applicable,,21,observed,22,calculated,Relegated (source marks (R)). P42 W10 D12 L20 F38 A48 Pts32.,false
+1974-75,SECOND_DIV,league,champion,observed,,not_applicable,,1,observed,22,calculated,Promoted (source marks (P)). P42 W26 D9 L7 F66 A30 Pts61.,false
+1975-76,FIRST_DIV,league,completed,observed,,not_applicable,,3,observed,22,calculated,P42 W23 D10 L9 F68 A42 Pts56.,false
+1976-77,FIRST_DIV,league,completed,observed,,not_applicable,,6,observed,22,calculated,P42 W18 D11 L13 F71 A62 Pts47.,false
+1977-78,FIRST_DIV,league,completed,observed,,not_applicable,,10,observed,22,calculated,P42 W16 D10 L16 F67 A63 Pts42.,false
+1978-79,FIRST_DIV,league,completed,observed,,not_applicable,,9,observed,22,calculated,P42 W15 D15 L12 F60 A63 Pts45.,false
+1979-80,FIRST_DIV,league,completed,observed,,not_applicable,,2,observed,22,calculated,P42 W24 D10 L8 F65 A35 Pts58.,false
+1980-81,FIRST_DIV,league,completed,observed,,not_applicable,,8,observed,22,calculated,P42 W15 D18 L9 F51 A36 Pts48.,false
+1981-82,FIRST_DIV,league,completed,observed,,not_applicable,,3,observed,22,calculated,P42 W22 D12 L8 F59 A29 Pts78.,false
+1982-83,FIRST_DIV,league,completed,observed,,not_applicable,,3,observed,22,calculated,P42 W19 D13 L10 F56 A38 Pts70.,false
+1983-84,FIRST_DIV,league,completed,observed,,not_applicable,,4,observed,22,calculated,P42 W20 D14 L8 F71 A41 Pts74.,false
+1984-85,FIRST_DIV,league,completed,observed,,not_applicable,,4,observed,22,calculated,P42 W22 D10 L10 F77 A47 Pts76.,false
+1985-86,FIRST_DIV,league,completed,observed,,not_applicable,,4,observed,22,calculated,P42 W22 D10 L10 F70 A36 Pts76.,false
+1986-87,FIRST_DIV,league,completed,observed,,not_applicable,,11,observed,22,calculated,P42 W14 D14 L14 F52 A45 Pts56.,false
+1987-88,FIRST_DIV,league,completed,observed,,not_applicable,,2,observed,21,calculated,P40 W23 D12 L5 F71 A38 Pts81.,false
+1988-89,FIRST_DIV,league,completed,observed,,not_applicable,,11,observed,20,calculated,P38 W13 D12 L13 F45 A35 Pts51.,false
+1989-90,FIRST_DIV,league,completed,observed,,not_applicable,,13,observed,20,calculated,P38 W13 D9 L16 F46 A47 Pts48.,false
+1990-91,FIRST_DIV,league,completed,observed,,not_applicable,,6,observed,20,calculated,P38 W16 D12 L10 F58 A45 Pts59.,false
+1991-92,FIRST_DIV,league,completed,observed,,not_applicable,,2,observed,22,calculated,P42 W21 D15 L6 F63 A33 Pts78.,false
+1992-93,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,22,calculated,P42 W24 D12 L6 F67 A31 Pts84.,false
+1993-94,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,22,calculated,P42 W27 D11 L4 F80 A38 Pts92.,false
+1994-95,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,2,observed,22,calculated,P42 W26 D10 L6 F77 A28 Pts88.,false
+1995-96,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W25 D7 L6 F73 A35 Pts82.,false
+1996-97,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W21 D12 L5 F76 A44 Pts75.,false
+1997-98,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,2,observed,20,calculated,P38 W23 D8 L7 F73 A26 Pts77.,false
+1998-99,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W22 D13 L3 F80 A37 Pts79.,false
+1999-00,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W28 D7 L3 F97 A45 Pts91.,false
+2000-01,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W24 D8 L6 F79 A31 Pts80.,false
+2001-02,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,3,observed,20,calculated,P38 W24 D5 L9 F87 A45 Pts77.,false
+2002-03,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W25 D8 L5 F74 A34 Pts83.,false
+2003-04,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,3,observed,20,calculated,P38 W23 D6 L9 F64 A35 Pts75.,false
+2004-05,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,3,observed,20,calculated,P38 W22 D11 L5 F58 A26 Pts77.,false
+2005-06,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,2,observed,20,calculated,P38 W25 D8 L5 F72 A34 Pts83.,false
+2006-07,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W28 D5 L5 F83 A27 Pts89.,false
+2007-08,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W27 D6 L5 F80 A22 Pts87.,false
+2008-09,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W28 D6 L4 F68 A24 Pts90.,false
+2009-10,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,2,observed,20,calculated,P38 W27 D4 L7 F86 A28 Pts85.,false
+2010-11,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W23 D11 L4 F78 A37 Pts80.,false
+2011-12,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,2,observed,20,calculated,P38 W28 D5 L5 F89 A33 Pts89.,false
+2012-13,PREMIER_LEAGUE,league,champion,observed,,not_applicable,,1,observed,20,calculated,P38 W28 D5 L5 F86 A43 Pts89.,false
+2013-14,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,7,observed,20,calculated,P38 W19 D7 L12 F64 A43 Pts64.,false
+2014-15,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,4,observed,20,calculated,P38 W20 D10 L8 F62 A37 Pts70.,false
+2015-16,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,5,observed,20,calculated,P38 W19 D9 L10 F49 A35 Pts66.,false
+2016-17,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,6,observed,20,calculated,P38 W18 D15 L5 F54 A29 Pts69.,false
+2017-18,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,2,observed,20,calculated,P38 W25 D6 L7 F68 A28 Pts81.,false
+2018-19,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,6,observed,20,calculated,P38 W19 D9 L10 F65 A54 Pts66.,false
+2019-20,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,3,observed,20,calculated,P38 W18 D12 L8 F66 A36 Pts66.,false
+2020-21,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,2,observed,20,calculated,P38 W21 D11 L6 F73 A44 Pts74.,false
+2021-22,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,6,observed,20,calculated,P38 W16 D10 L12 F57 A57 Pts58.,false
+2022-23,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,3,observed,20,calculated,P38 W23 D6 L9 F58 A43 Pts75.,false
+2023-24,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,8,observed,20,calculated,P38 W18 D6 L14 F57 A58 Pts60.,false
+2024-25,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,15,observed,20,calculated,P38 W11 D9 L18 F44 A54 Pts42.,false
+2025-26,PREMIER_LEAGUE,league,completed,observed,,not_applicable,,3,observed,20,calculated,P38 W20 D11 L7 F69 A50 Pts71.,false
+1886-87,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,R1,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,true
+1889-90,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1890-91,FA_CUP,knockout,eliminated,calculated,qualifying,calculated,2nd Qualifying Round,,not_applicable,,not_applicable,,false
+1891-92,FA_CUP,knockout,eliminated,calculated,qualifying,calculated,4th Qualifying Round,,not_applicable,,not_applicable,,false
+1892-93,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1893-94,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1894-95,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1895-96,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1896-97,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1897-98,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1898-99,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1899-00,FA_CUP,knockout,eliminated,calculated,qualifying,calculated,3rd Qualifying Round,,not_applicable,,not_applicable,,false
+1900-01,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1901-02,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,INTER,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1902-03,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1903-04,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1904-05,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,Intermediate - 2nd Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1905-06,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1906-07,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1907-08,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1908-09,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1908-09,FA_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1909-10,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1910-11,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1911-12,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1911-12,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1912-13,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1913-14,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1914-15,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1919-20,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1920-21,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1921-22,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1922-23,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1923-24,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1924-25,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1925-26,FA_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final,,not_applicable,,not_applicable,,false
+1926-27,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - 2nd Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1927-28,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1928-29,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1929-30,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1930-31,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1931-32,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1932-33,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1933-34,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1934-35,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1935-36,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1936-37,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1937-38,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1938-39,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1945-46,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round - 2nd Leg (agg 2-3),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1946-47,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1947-48,FA_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1948-49,CHARITY_SHIELD,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1948-49,FA_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - Replay,,not_applicable,,not_applicable,,false
+1949-50,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1950-51,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1951-52,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1952-53,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1952-53,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1953-54,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1954-55,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1955-56,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1956-57,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1956-57,EUROPEAN_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 3-5),,not_applicable,,not_applicable,,false
+1956-57,FA_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1957-58,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1957-58,EUROPEAN_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 2-5),,not_applicable,,not_applicable,,false
+1957-58,FA_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1958-59,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1959-60,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1960-61,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1960-61,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1961-62,FA_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final,,not_applicable,,not_applicable,,false
+1962-63,FA_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1963-64,CHARITY_SHIELD,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1963-64,CUP_WINNERS_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - 2nd Leg (agg 4-6),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1963-64,FA_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final,,not_applicable,,not_applicable,,false
+1964-65,FAIRS_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 3-3),,not_applicable,,not_applicable,,false
+1964-65,FA_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - Replay,,not_applicable,,not_applicable,,false
+1964-65,UEFA_CUP,knockout,eliminated,calculated,qualifying,calculated,Play Off,,not_applicable,,not_applicable,,false
+1965-66,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,Shared Charity Shield.,false
+1965-66,EUROPEAN_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 1-2),,not_applicable,,not_applicable,,false
+1965-66,FA_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final,,not_applicable,,not_applicable,,false
+1966-67,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1966-67,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1967-68,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,Shared Charity Shield.,false
+1967-68,EUROPEAN_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1967-68,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1968-69,EUROPEAN_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 1-2),,not_applicable,,not_applicable,,false
+1968-69,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1968-69,INTERCONTINENTAL_CUP,knockout,runner_up,calculated,final,calculated,Final - 2nd Leg (agg 1-2),,not_applicable,,not_applicable,,false
+1969-70,FA_CUP,knockout,eliminated,calculated,qualifying,calculated,Play Off,,not_applicable,,not_applicable,,true
+1969-70,LEAGUE_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 3-4),,not_applicable,,not_applicable,,false
+1970-71,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1970-71,LEAGUE_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 2-3),,not_applicable,,not_applicable,,false
+1971-72,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1971-72,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round - 2nd Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1972-73,ANGLO_ITALIAN_CUP,group_and_knockout,eliminated,calculated,group_stage,calculated,Group stage,,not_applicable,,not_applicable,,true
+1972-73,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1972-73,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1973-74,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1973-74,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1974-75,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1974-75,LEAGUE_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 2-3),,not_applicable,,not_applicable,,false
+1975-76,FA_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1975-76,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1976-77,FA_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1976-77,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1976-77,UEFA_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round - 2nd Leg (agg 1-3),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1977-78,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,Shared Charity Shield.,false
+1977-78,CUP_WINNERS_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round - 2nd Leg (agg 5-6),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1977-78,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1977-78,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1978-79,FA_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1978-79,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1979-80,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1979-80,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1980-81,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1980-81,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round - 2nd Leg (agg 0-2),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1980-81,UEFA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round - 2nd Leg (agg 1-1),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1981-82,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1981-82,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round - 2nd Leg (agg 0-2),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1982-83,FA_CUP,knockout,champion,calculated,final,calculated,Final - Replay,,not_applicable,,not_applicable,,false
+1982-83,LEAGUE_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1982-83,UEFA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round - 2nd Leg (agg 1-2),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1983-84,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1983-84,CUP_WINNERS_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 2-3),,not_applicable,,not_applicable,,false
+1983-84,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1983-84,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round - 2nd Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1984-85,FA_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1984-85,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1984-85,UEFA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round - 2nd Leg (agg 1-1),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1985-86,CHARITY_SHIELD,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1985-86,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1985-86,FOOTBALL_LEAGUE_SUPER_CUP,group_and_knockout,eliminated,calculated,group_stage,calculated,Group stage,,not_applicable,,not_applicable,,true
+1985-86,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1986-87,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1986-87,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1987-88,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1987-88,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1988-89,CENTENARY_TROPHY,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1988-89,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1988-89,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1989-90,FA_CUP,knockout,champion,calculated,final,calculated,Final - Replay,,not_applicable,,not_applicable,,false
+1989-90,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1990-91,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,Shared Charity Shield.,false
+1990-91,CUP_WINNERS_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1990-91,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1990-91,LEAGUE_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1991-92,CUP_WINNERS_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round - 2nd Leg (agg 1-4),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1991-92,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,true
+1991-92,LEAGUE_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1991-92,UEFA_SUPER_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1992-93,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1992-93,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1992-93,UEFA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round - 2nd Leg (agg 0-0),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1993-94,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1993-94,EUROPEAN_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round - 2nd Leg (agg 3-3),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1993-94,FA_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1993-94,LEAGUE_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1994-95,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1994-95,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,group_stage,calculated,Group A - Matchday 06,,not_applicable,,not_applicable,,true
+1994-95,FA_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1994-95,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1995-96,FA_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1995-96,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round - 2nd Leg (agg 3-4),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1995-96,UEFA_CUP,knockout,eliminated,calculated,earlier_round,calculated,1st Round - 2nd Leg (agg 2-2),,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1996-97,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1996-97,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 0-2),,not_applicable,,not_applicable,,false
+1996-97,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1996-97,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1997-98,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1997-98,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,quarter_final,calculated,Quarter-Final - 2nd Leg (agg 1-1),,not_applicable,,not_applicable,,false
+1997-98,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1997-98,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1998-99,CHARITY_SHIELD,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1998-99,EUROPEAN_CUP,group_and_knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1998-99,FA_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1998-99,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1999-00,CHARITY_SHIELD,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1999-00,CLUB_WORLD_CUP,group_and_knockout,eliminated,calculated,group_stage,calculated,Group B - Matchday 03,,not_applicable,,not_applicable,,true
+1999-00,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,quarter_final,calculated,Quarter-Final - 2nd Leg (agg 2-3),,not_applicable,,not_applicable,,false
+1999-00,INTERCONTINENTAL_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+1999-00,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+1999-00,UEFA_SUPER_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2000-01,CHARITY_SHIELD,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2000-01,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,quarter_final,calculated,Quarter-Final - 2nd Leg (agg 1-3),,not_applicable,,not_applicable,,false
+2000-01,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2000-01,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2001-02,CHARITY_SHIELD,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2001-02,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 3-3),,not_applicable,,not_applicable,,false
+2001-02,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2001-02,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2002-03,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,quarter_final,calculated,Quarter-Final - 2nd Leg (agg 5-6),,not_applicable,,not_applicable,,false
+2002-03,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2002-03,LEAGUE_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2003-04,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2003-04,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,round_of_16,calculated,1st K.O. Stage - 2nd Leg (agg 2-3),,not_applicable,,not_applicable,,false
+2003-04,FA_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2003-04,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2004-05,CHARITY_SHIELD,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2004-05,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,round_of_16,calculated,1st K.O. Stage - 2nd Leg (agg 0-2),,not_applicable,,not_applicable,,false
+2004-05,FA_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2004-05,LEAGUE_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 1-2),,not_applicable,,not_applicable,,false
+2005-06,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,group_stage,calculated,Phase 01 - Group D - Matchday 06,,not_applicable,,not_applicable,,false
+2005-06,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2005-06,LEAGUE_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2006-07,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 3-5),,not_applicable,,not_applicable,,false
+2006-07,FA_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2006-07,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2007-08,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2007-08,EUROPEAN_CUP,group_and_knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2007-08,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2007-08,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2008-09,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2008-09,CLUB_WORLD_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2008-09,EUROPEAN_CUP,group_and_knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2008-09,FA_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final,,not_applicable,,not_applicable,,true
+2008-09,LEAGUE_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2008-09,UEFA_SUPER_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2009-10,CHARITY_SHIELD,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2009-10,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,quarter_final,calculated,Quarter-Final - 2nd Leg (agg 4-4),,not_applicable,,not_applicable,,false
+2009-10,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2009-10,LEAGUE_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2010-11,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2010-11,EUROPEAN_CUP,group_and_knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2010-11,FA_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final,,not_applicable,,not_applicable,,false
+2010-11,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2011-12,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2011-12,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,group_stage,calculated,Group C - Matchday 06,,not_applicable,,not_applicable,,false
+2011-12,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2011-12,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2011-12,UEFA_CUP,knockout,eliminated,calculated,round_of_16,calculated,Last 16 - 2nd Leg (agg 3-5),,not_applicable,,not_applicable,,false
+2012-13,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,round_of_16,calculated,1st K.O. Stage - 2nd Leg (agg 2-3),,not_applicable,,not_applicable,,false
+2012-13,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round - Replay,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2012-13,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2013-14,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2013-14,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,quarter_final,calculated,Quarter-Final - 2nd Leg (agg 2-4),,not_applicable,,not_applicable,,false
+2013-14,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2013-14,LEAGUE_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi Final - 2nd Leg (agg 3-3),,not_applicable,,not_applicable,,false
+2014-15,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2014-15,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2015-16,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,group_stage,calculated,Group B - Matchday 06,,not_applicable,,not_applicable,,false
+2015-16,FA_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2015-16,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,true
+2015-16,UEFA_CUP,knockout,eliminated,calculated,round_of_16,calculated,Round of 16 - 2nd Leg (agg 1-3),,not_applicable,,not_applicable,,false
+2016-17,CHARITY_SHIELD,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2016-17,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2016-17,LEAGUE_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2016-17,UEFA_CUP,group_and_knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2017-18,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,round_of_16,calculated,Last of 16 (agg 1-2),,not_applicable,,not_applicable,,false
+2017-18,FA_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2017-18,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2017-18,UEFA_SUPER_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2018-19,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,quarter_final,calculated,Quarter Final - 2nd Leg (agg 0-4),,not_applicable,,not_applicable,,false
+2018-19,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2018-19,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,true
+2019-20,FA_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final,,not_applicable,,not_applicable,,false
+2019-20,LEAGUE_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final - 2nd Leg (agg 2-3),,not_applicable,,not_applicable,,false
+2019-20,UEFA_CUP,group_and_knockout,eliminated,calculated,semi_final,calculated,Semi-Final,,not_applicable,,not_applicable,,false
+2020-21,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,group_stage,calculated,Matchday 06 - Group H,,not_applicable,,not_applicable,,false
+2020-21,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,6th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2020-21,LEAGUE_CUP,knockout,eliminated,calculated,semi_final,calculated,Semi-Final,,not_applicable,,not_applicable,,false
+2020-21,UEFA_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2021-22,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,round_of_16,calculated,Round of 16 - 2nd Leg (agg 1-2),,not_applicable,,not_applicable,,false
+2021-22,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,true
+2021-22,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2022-23,FA_CUP,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2022-23,LEAGUE_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2022-23,UEFA_CUP,group_and_knockout,eliminated,calculated,quarter_final,calculated,Quarter-Final - 2nd Leg (agg 2-5),,not_applicable,,not_applicable,,false
+2023-24,EUROPEAN_CUP,group_and_knockout,eliminated,calculated,group_stage,calculated,Group A - Matchday 06,,not_applicable,,not_applicable,,false
+2023-24,FA_CUP,knockout,champion,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2023-24,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,4th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2024-25,CHARITY_SHIELD,knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2024-25,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,true
+2024-25,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,5th Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2024-25,UEFA_CUP,group_and_knockout,runner_up,calculated,final,calculated,Final,,not_applicable,,not_applicable,,false
+2025-26,FA_CUP,knockout,eliminated,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false
+2025-26,LEAGUE_CUP,knockout,eliminated,calculated,earlier_round,calculated,2nd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,true
+2026-27,EUROPEAN_CUP,group_and_knockout,in_progress,calculated,league_phase,calculated,League Stage - Matchday 05,,not_applicable,,not_applicable,,false
+2026-27,LEAGUE_CUP,knockout,in_progress,calculated,earlier_round,calculated,3rd Round,,not_applicable,,not_applicable,Numbered round; its depth relative to the final varies by era (see raw_stage_name).,false

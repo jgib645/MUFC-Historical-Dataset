@@ -1,0 +1,65 @@
+{
+ "rows": 3245,
+ "by_source": {
+  "mufcinfo": 2250,
+  "wikipedia": 995
+ },
+ "by_movement_type": {
+  "in:permanent_transfer": 748,
+  "out:permanent_transfer": 862,
+  "out:retired": 52,
+  "out:released": 120,
+  "out:joined_armed_forces": 3,
+  "in:academy_trainee": 268,
+  "out:contract_cancelled": 12,
+  "out:died": 13,
+  "contract:signed_professional": 250,
+  "out:loan_out": 639,
+  "out:free_transfer": 173,
+  "out:wartime_guest": 23,
+  "out:suspended": 2,
+  "in:unknown": 1,
+  "in:re_signed": 4,
+  "in:free_transfer": 22,
+  "in:loan_in": 28,
+  "out:loan_in_ended": 18,
+  "out:contract_expired": 4,
+  "in:non_contract": 1,
+  "in:returned_from_retirement": 1,
+  "in:loan_made_permanent": 1
+ },
+ "by_fee_status": {
+  "not_recorded": 1596,
+  "not_applicable": 493,
+  "reported": 533,
+  "free": 206,
+  "swap": 8,
+  "undisclosed": 158,
+  "reported_non_gbp": 1
+ },
+ "corroboration": {
+  "primary_only": 1850,
+  "secondary_only": 995,
+  "corroborated": 326,
+  "conflict": 27,
+  "filled_from_secondary": 47
+ },
+ "player_link_status": {
+  "mufcinfo_player_page": 2250,
+  "wikipedia_article": 117,
+  "wikipedia_name": 299,
+  "wikipedia_initial_surname": 27,
+  "not_in_players_table": 552
+ },
+ "needs_review": 18,
+ "players_with_rows": 988,
+ "wikipedia_rows_read": {
+  "in": 195,
+  "out": 516,
+  "loan_in": 23,
+  "loan_out": 545
+ },
+ "wikipedia_infobox_rows_added": 117,
+ "counterparty_linked_to_opponent": 1523,
+ "counterparty_named": 2340
+}

@@ -1,0 +1,218 @@
+{
+ "name_vs_title_conflict": [
+  "2011-12 Ritchie De Laet: name->P00848 title->P00837",
+  "2012-13 Will Keane: name->P00854 title->P00855",
+  "2014-15 Will Keane: name->P00854 title->P00855",
+  "2015-16 Joel Castro Pereira: name->P00875 title->P00901",
+  "2016-17 Andreas Pereira: name->P00901 title->P00875",
+  "2017-18 Andreas Pereira: name->P00901 title->P00875",
+  "2018-19 Joel Castro Pereira: name->P00875 title->P00901",
+  "2019-20 Joel Castro Pereira: name->P00875 title->P00901",
+  "2020-21 James Garner: name->P00917 title->P00915",
+  "2021-22 James Garner: name->P00917 title->P00915"
+ ],
+ "unknown_wiki_label": [
+  "State league",
+  "State league",
+  "State League",
+  "State League",
+  "State League",
+  "State League",
+  "State League",
+  "State League",
+  "State League",
+  "State League",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State league",
+  "State League",
+  "State League"
+ ],
+ "duplicate_wiki_rows": [
+  "('player_page', 'Mike_Duxbury', '1989-90', 'League')",
+  "('player_page', 'Mike_Duxbury', '1989-90', 'FA Cup')",
+  "('player_page', 'Mike_Duxbury', '1989-90', 'League Cup')",
+  "('player_page', 'Mike_Duxbury', '1989-90', 'Europe')",
+  "('player_page', 'Mike_Duxbury', '1989-90', 'Other')",
+  "('player_page', 'Mike_Duxbury', '1989-90', 'Total')"
+ ],
+ "red_cards_wiki_vs_mufcinfo": [
+  "P00822 2010-11: wikipedia 0 mufcinfo 1"
+ ],
+ "comparison_summary": [
+  {
+   "season_page agree": 10837,
+   "player_page agree": 7599,
+   "player_page differ": 172,
+   "season_page differ": 126
+  }
+ ],
+ "mufcinfo_players_not_found_in_wiki_season_table": [
+  "1934-35 P00418 Thomas (1934-1935) Jones",
+  "1934-35 P00335 Thomas (1924-1937) Jones",
+  "1948-49 P00456 Jimmy Hanlon",
+  "1956-57 P00527 David Gaskell",
+  "1957-58 P00531 Ernest Jones",
+  "2014-15 P00817 Luis Nani",
+  "2014-15 P00842 Javier Hernández",
+  "2024-25 P00953 Facundo Pellistri",
+  "2024-25 P00939 Jadon Sancho",
+  "2024-25 P00965 Ethan Wheatley"
+ ],
+ "match_status_counts": [
+  {
+   "matched": 11937,
+   "unmatched": 473,
+   "ambiguous": 6
+  }
+ ],
+ "national_team_unmapped": [
+  "P00224 Great Britain",
+  "P00702 Wales XI"
+ ],
+ "caps_biography_vs_wikipedia": [
+  "P00779 SCO: biography 80 wikipedia 79 (Wikipedia used)"
+ ],
+ "death_date_mufcinfo_vs_wikipedia": [
+  "P00014 Alfred Farman: MUFCInfo 1926-12-16, Wikipedia 1926-11",
+  "P00166 Thomas Arkesden: MUFCInfo 1951-06-25, Wikipedia 1921-06-18",
+  "P00181 Dick Duckworth: MUFCInfo 1951-04-14, Wikipedia 1965",
+  "P00199 James Dyer: MUFCInfo 1972-03-10, Wikipedia 1971",
+  "P00201 George Wall: MUFCInfo 1962-04, Wikipedia 1962-06",
+  "P00204 Franklin Buckley: MUFCInfo 1964-12-22, Wikipedia 1964-12-21",
+  "P00209 Herbert Burgess: MUFCInfo 1954-07, Wikipedia 1961",
+  "P00215 George Stacey: MUFCInfo 1973-01-14, Wikipedia 1972",
+  "P00226 Thomas Wilcox: MUFCInfo 1963-09-10, Wikipedia 1962",
+  "P00375 Thomas Parker: MUFCInfo 1965-11-17, Wikipedia 1964-11-11",
+  "P00395 Thomas Frame: MUFCInfo 1988-01-17, Wikipedia 1986-01-17",
+  "P00398 Ernest Hine: MUFCInfo 1977-10-31, Wikipedia 1974-04-15",
+  "P00403 Charles Hillam: MUFCInfo 1958-06-06, Wikipedia 1958-06-16",
+  "P00408 David Byrne: MUFCInfo 1990-05-17, Wikipedia 1990-05-01",
+  "P00412 Alfred Ainsworth: MUFCInfo 1975-05-25, Wikipedia 1975-04-25",
+  "P00414 Jack Griffiths: MUFCInfo 1982-10, Wikipedia 1975",
+  "P00448 Johnny Carey: MUFCInfo 1995-08-23, Wikipedia 1995-08-22",
+  "P00450 Stan Pearson: MUFCInfo 1997-02-18, Wikipedia 1997-02-20",
+  "P00461 Henry Cockburn: MUFCInfo 2004-02-04, Wikipedia 2004-02-02",
+  "P00470 Ronald Burke: MUFCInfo 2004-01-05, Wikipedia 2003",
+  "P00473 Harold Worrall: MUFCInfo 1979-10, Wikipedia 1979-12-05",
+  "P00494 Edward McIlvenny: MUFCInfo 1959-05-18, Wikipedia 1989-05-18",
+  "P00515 Noel McFarlane: MUFCInfo 2019-03-11, Wikipedia 2019-03-19",
+  "P00518 Frederick Goodwin: MUFCInfo 2016-02-22, Wikipedia 2016-02-19",
+  "P00534 Shay Brennan: MUFCInfo 2000-06-10, Wikipedia 2000-06-09",
+  "P00598 Jim Holton: MUFCInfo 1993-10-05, Wikipedia 1993-10-04",
+  "P00689 Ralph Milne: MUFCInfo 2015-09-07, Wikipedia 2015-09-06"
+ ],
+ "death_conflict_living_on_wikipedia": [
+  "P00543 Reg Hunter: MUFCInfo '09/09/2020 (age 81)', Wikipedia shows age",
+  "P00566 Wilfred Tranter: MUFCInfo '02/07/2021 (age 76)', Wikipedia shows age"
+ ],
+ "death_counts": [
+  {
+   "date unknown": 148,
+   "place unknown": 472,
+   "date observed": 423,
+   "place observed": 126,
+   "date disputed": 27,
+   "date not_applicable": 390,
+   "place not_applicable": 390
+  }
+ ],
+ "captains_wiki_unmatched": [
+  "1886-87 Sam Black"
+ ],
+ "captains_matched_by_surname": [
+  "1891-92 Bob McFarlane -> P00036 Robert McFarlane",
+  "1919-20 Lal Hilditch -> P00274 Clarence Hilditch",
+  "1920-21 Lal Hilditch -> P00274 Clarence Hilditch",
+  "1921-22 Lal Hilditch -> P00274 Clarence Hilditch",
+  "1934-35 Bill McKay -> P00416 William McKay",
+  "1937-38 George Roughton -> P00439 William Roughton",
+  "1938-39 George Roughton -> P00439 William Roughton",
+  "1958-59 Bill Foulkes -> P00509 William Foulkes"
+ ],
+ "captains_wiki_vs_mufcinfo": [
+  "1896-97: MUFCInfo ['P00087'], Wikipedia P00091 Ceaser Jenkyns",
+  "1912-13: MUFCInfo ['P00181', 'P00215'], Wikipedia P00187 Charlie Roberts",
+  "1913-14: MUFCInfo ['P00266'], Wikipedia P00215 George Stacey",
+  "1914-15: MUFCInfo ['P00268'], Wikipedia P00266 George Hunter",
+  "1929-30: MUFCInfo ['P00351'], Wikipedia P00362 Charles Spencer",
+  "1930-31: MUFCInfo ['P00351'], Wikipedia P00277 Jack Silcock",
+  "1937-38: MUFCInfo ['P00427'], Wikipedia P00439 William Roughton",
+  "1938-39: MUFCInfo ['P00427'], Wikipedia P00439 William Roughton",
+  "1953-54: MUFCInfo ['P00450'], Wikipedia P00460 Allenby Chilton",
+  "1964-65: MUFCInfo ['P00559'], Wikipedia P00553 Noel Cantwell",
+  "1965-66: MUFCInfo ['P00559'], Wikipedia P00553 Noel Cantwell",
+  "1966-67: MUFCInfo ['P00559'], Wikipedia P00553 Noel Cantwell",
+  "1967-68: MUFCInfo ['P00526'], Wikipedia P00559 Denis Law",
+  "1973-74: MUFCInfo ['P00580'], Wikipedia P00597 George Graham",
+  "2010-11: MUFCInfo ['P00710'], Wikipedia P00807 Nemanja Vidic",
+  "2019-20: MUFCInfo ['P00918'], Wikipedia P00850 Ashley Young"
+ ],
+ "captains_wiki_single_year_skipped": [
+  "1932 Louis Page",
+  "1953 Stan Pearson"
+ ],
+ "captaincy_added_from_wikipedia": [
+  {
+   "seasonal_captain": 12,
+   "secondary_captain_note": 16,
+   "seasonal_vice_captain": 16
+  }
+ ],
+ "seasons_still_without_captain": [
+  "1886-87",
+  "1939-40"
+ ],
+ "yellow_cards_two_wiki_rows_differ": [
+  "P00822 2009-10",
+  "P00822 2010-11",
+  "P00822 2008-09"
+ ],
+ "secondary_source_summary": {
+  "yellow_cards_filled": 666,
+  "player_seasons_corroborated": 2262,
+  "player_seasons_with_resolved_conflict": 139
+ }
+}

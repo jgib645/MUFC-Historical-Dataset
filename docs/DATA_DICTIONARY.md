@@ -1601,3 +1601,45 @@ One row = one weekly wage paid by United to a player, as published. Only figures
 ## Part 13 — Goal assists (datasets 40–42; owner request 2026-12-06)
 
 `mufc_goal_assists.csv` (one row per United goal whose assist, or lack of one, a source states), `mufc_assist_coverage.csv` (per season) and `mufc_assist_totals_reported.csv` (totals as a source states them). Column meanings, sourcing rules and status values are in `tools/assists/GOAL_ASSISTS.md`. Season and career `assists` in datasets 3 and later stay `not_tracked`: the goal-level table is partial and must not be summed into totals. A goal with no row has an unknown assist, never zero.
+
+## Part 14 — Research release packages and extracts (owner approval 2026-12-06)
+
+The owner approved a research release on 2026-12-06: themed packages in CSV, Parquet and SQLite, a match modelling table and network edge lists, CC BY 4.0, `CITATION.cff` and a datasheet. `tools/release/build_release.py` builds `release/` from `data/published/` and `data/review/`; it adds no new source data. Package membership and primary keys are in `tools/release/packages.py`, and `release/TABLES.md` and `release/manifest.csv` list every table with its row count. Package CSVs are byte-identical copies of the published files, so Parts 1 to 13 define their columns. Parquet and SQLite types are inferred per column: identifiers, codes and URLs stay text; `true`/`false` become booleans (SQLite 0/1); whole numbers become integers; a column becomes a date only if every value is a full ISO date. Blank values become nulls, and each `_status` column still says why a value is blank.
+
+### 14-1 — `research/match_model` (one row per match; key `match_id`)
+
+All 6,637 matches, so filter on `counts_as_competitive`. Features use only facts fixed before kick-off or results from strictly earlier dates. Form, season, head-to-head and manager records count official matches only (`counts_as_competitive` = true and a result recorded); rest days and player experience count every played match. A match on a date shared with another match does not see that match.
+
+| Column | Meaning |
+|---|---|
+| `match_id`, `match_date`, `match_date_granularity`, `season_id`, `match_category`, `counts_as_competitive`, `match_status`, `competition_code`, `raw_round_name`, `club_name_at_time`, `venue_type`, `ground_name`, `opponent_id`, `ownership_period_id` | As in `mufc_matches` |
+| `year`, `month`, `day_of_week` | From `match_date`; month and ISO weekday (1 = Monday) blank when only the year is known |
+| `competition_category`, `competition_scope` | From `competitions` |
+| `opponent_country`, `opponent_team_level` | From `mufc_opponents` |
+| `ownership_era`, `ownership_structure` | From `mufc_ownership_periods` |
+| `manager_staff_id`, `manager_role_code`, `manager_link_basis` | The person with `in_charge_of_team` = true in `mufc_match_staff` |
+| `manager_prior_matches` | Matches of any category this person had been in charge of before this date |
+| `manager_prior_official_matches`, `manager_prior_official_ppg` | His earlier official matches and points per game (3 for a win, 1 for a draw, whatever the era's rules) |
+| `days_since_last_match`, `days_since_last_official_match` | Days since the previous played match, and the previous official one |
+| `season_prior_official_matches`, `season_prior_official_ppg`, `season_prior_goal_difference` | Official record so far in this season, all competitions |
+| `form5_*`, `form10_*` | Over the last 5 and 10 official matches: `matches`, `wins`, `draws`, `losses`, `ppg`, `goals_for_avg`, `goals_against_avg` |
+| `h2h_prior_official_matches`, `h2h_prior_wins`, `h2h_prior_draws`, `h2h_prior_losses`, `h2h_last_result`, `h2h_days_since_last_meeting` | Earlier official meetings with the same `opponent_id` |
+| `lineup_available` | Whether the starting XI is recorded |
+| `starters_listed`, `starters_with_birth_date`, `starters_mean_age_years` | Size of the recorded XI, how many have a full birth date, and their mean age on the day |
+| `starters_mean_prior_appearances`, `starters_total_prior_appearances`, `starters_debutants`, `starters_total_prior_goals` | Earlier recorded appearances and goals of the starters; a debutant has none |
+| `captain_player_id`, `captain_status` | Observed captain, from `mufc_match_captains` (104 matches) |
+| `season_captain_in_xi_player_id` | The season's club captain when he started; a proxy, since captain lists can reflect mid-season changes |
+| `target_result`, `target_points_3pt`, `target_mufc_goals`, `target_opponent_goals`, `target_goal_difference`, `target_decided_by` | Outcomes. Never use as features. In shootout matches `target_result` normally records the score after extra time (24 of 26 are draws) |
+
+Substitutes are left out of the line-up features because who came on is decided during the match.
+
+### 14-2 — Network extracts
+
+| Table | Key | Columns |
+|---|---|---|
+| `research/player_coappearance_edges` | `player_id_a`, `player_id_b` (a < b) | `matches_together`, `official_matches_together`, `both_started`, `seasons_together`, `first_match_date`, `last_match_date`. Two players are linked when both appear in a match's line-up rows (starters and used substitutes) |
+| `research/player_manager_edges` | `canonical_player_id`, `staff_id` | `appearances`, `official_appearances`, `starts`, `goals`, `first_match_date`, `last_match_date` under that person in charge |
+| `research/player_nodes` | `canonical_player_id` | Identity, `player_scope` when present, position, nationality, birth date, first and last season, academy flag, `match_appearances_in_line_ups` |
+| `research/manager_nodes` | `staff_id` | Name, `canonical_player_id` if he also played, `matches_in_charge`, first and last match dates |
+
+Wartime matches have no line-ups, so they add no edges.

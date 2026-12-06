@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: >-
+  If you use this dataset, please cite it as below, and credit MUFCInfo
+  (www.mufcinfo.com), whose archive is the primary source of the match and
+  player data.
+type: dataset
+title: "MUFC Historical Dataset: Newton Heath and Manchester United, 1878 to present"
+abstract: >-
+  A linked historical dataset of Newton Heath LYR and Manchester United F.C.:
+  every first-team match from 1880 (official, wartime, friendly and pre-season,
+  flagged), player line-ups and minutes, player season and competition
+  statistics, honours, captaincy, transfers, individual awards, managers and
+  staff tenures, ownership periods and stakes, club finances and club history.
+  Released as themed CSV, Parquet and SQLite packages with a leakage-free match
+  modelling table and player network edge lists for applied data science.
+authors:
+  - given-names: Jeff
+    family-names: Gibson
+repository-code: "https://github.com/jgib645/MUFC-Historical-Dataset"
+license: CC-BY-4.0
+keywords:
+  - football
+  - soccer
+  - Manchester United
+  - sports analytics
+  - match outcome prediction
+  - network analysis
+  - historical dataset
+references:
+  - type: website
+    title: "MUFCInfo: Manchester United and Newton Heath archive"
+    authors:
+      - name: MUFCInfo (Mark Graham)
+    url: "https://www.mufcinfo.com"
+    notes: "Primary source for matches, line-ups and player records, used with the site owner's permission on condition of credit."
+  - type: website
+    title: "Wikipedia: Manchester United F.C. season and player articles"
+    authors:
+      - name: Wikipedia contributors
+    url: "https://en.wikipedia.org"
+  - type: website
+    title: "mufc1878.com"
+    authors:
+      - name: mufc1878.com
+    url: "https://www.mufc1878.com"
+  - type: website
+    title: "Companies House: Manchester United Limited (00095489) and Red Football group filings"
+    authors:
+      - name: Companies House
+    url: "https://find-and-update.company-information.service.gov.uk"
