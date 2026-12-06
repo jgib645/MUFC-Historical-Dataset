@@ -1,0 +1,37 @@
+fiscal_year_id,period_end_date,listing_id,listing_status,shares_outstanding_total,class_a_shares,class_b_shares,class_b_voting_pct,year_end_price_gbp,year_end_market_value_gbp,year_end_market_value_status,gross_debt_gbp,net_debt_gbp,debt_reporting_entity,net_debt_to_market_value,dividends_gbp,dividends_basis,panel_note
+FY1991,1991-07-31,SL01,listed_lse,12163402,,,,,,unknown,,,,,,,
+FY1992,1992-07-31,SL01,listed_lse,12163402,,,,,,unknown,,,,,2189000,declared_for_year,
+FY1993,1993-07-31,SL01,listed_lse,12163402,,,,,,unknown,,,,,2381000,declared_for_year,
+FY1994,1994-07-31,SL01,listed_lse,12163402,,,,,,unknown,,,,,2554000,declared_for_year,
+FY1995,1995-07-31,SL01,listed_lse,60817010,,,,1.55,94266366,calculated,,,,,2737000,declared_for_year,
+FY1996,1996-07-31,SL01,listed_lse,61942010,,,,,,unknown,,,,,3221000,declared_for_year,
+FY1997,1997-07-31,SL01,listed_lse,64942010,,,,,,unknown,,,,,4026000,declared_for_year,
+FY1998,1998-07-31,SL01,listed_lse,259768040,,,,1.65,428617266,calculated,,,,,4416000,declared_for_year,
+FY1999,1999-07-31,SL01,listed_lse,259768040,,,,2.16,561098966,calculated,,,,,4676000,declared_for_year,
+FY2000,2000-07-31,SL01,listed_lse,259768040,,,,3.21,833855408,calculated,,,,,4936000,declared_for_year,
+FY2001,2001-07-31,SL01,listed_lse,259768040,,,,1.75,454594070,calculated,,,,,5195000,declared_for_year,
+FY2002,2002-07-31,SL01,listed_lse,259768040,,,,1.04,270158762,calculated,,,,,8053000,declared_for_year,
+FY2003,2003-07-31,SL01,listed_lse,259768040,,,,1.6275,422772485,calculated,,,,,10391000,declared_for_year,
+FY2004,2004-07-31,SL01,listed_lse,262187628,,,,2.535,664645637,calculated,,,,,6974000,declared_for_year,
+FY2005,2005-06-30,SL01,listed_lse,265192483,,,,,,unknown,,,,,3439000,declared_for_year,
+FY2006,2006-06-30,SL02,unlisted,,,,,,,unknown,271000000,264971000,Red Football Limited (group; Companies House 05370076),,0,paid_in_fiscal_year,Unlisted: no market price
+FY2007,2007-06-30,SL02,unlisted,,,,,,,unknown,514545000,452416000,Red Football Limited (group; Companies House 05370076),,0,paid_in_fiscal_year,Unlisted: no market price
+FY2008,2008-06-30,SL02,unlisted,,,,,,,unknown,523695000,473950000,Red Football Limited (group; Companies House 05370076),,0,paid_in_fiscal_year,Unlisted: no market price
+FY2009,2009-06-30,SL02,unlisted,,,,,,,unknown,514492000,363962000,Red Football Limited (group; Companies House 05370076),,0,paid_in_fiscal_year,Unlisted: no market price
+FY2010,2010-06-30,SL02,unlisted,,,,,,,unknown,540741000,376908000,Red Football Limited (group; Companies House 05370076),,0,paid_in_fiscal_year,Unlisted: no market price
+FY2011,2011-06-30,SL02,unlisted,,,,,,,unknown,458903000,308258000,Red Football Limited (group; Companies House 05370076),,0,paid_in_fiscal_year,Unlisted: no market price
+FY2012,2012-06-30,SL02,unlisted,,,,,,,unknown,436875000,366272000,Red Football Limited (group; Companies House 05370076),,10000000,paid_in_fiscal_year,Unlisted: no market price
+FY2013,2013-06-30,SL03,listed_nyse,163825595,39825595,124000000,96.8882,,,unknown,,,Manchester United plc (consolidated),,0,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2014,2014-06-30,SL03,listed_nyse,163777957,39777957,124000000,96.8918,,,unknown,341800000,275400000,Manchester United plc (consolidated),,0,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2015,2015-06-30,SL03,listed_nyse,163873074,39873074,124000000,96.8846,,,unknown,411000000,255200000,Manchester United plc (consolidated),,0,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2016,2016-06-30,SL03,listed_nyse,164025280,40025280,124000000,96.8731,,,unknown,490092000,260900000,Manchester United plc (consolidated),,20084000,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2017,2017-06-30,SL03,listed_nyse,164194754,40194754,124000000,96.8603,,,unknown,503354000,213100000,Manchester United plc (consolidated),,23295000,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2018,2018-06-30,SL03,listed_nyse,164526390,40526390,124000000,96.8352,,,unknown,495768000,253700000,Manchester United plc (consolidated),,21982000,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2019,2019-06-30,SL03,listed_nyse,164570967,40570967,124000000,96.8318,,,unknown,511200000,203600000,Manchester United plc (consolidated),,23326000,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2020,2020-06-30,SL03,listed_nyse,162939193,38939193,124000000,96.9554,,,unknown,525600000,474100000,Manchester United plc (consolidated),,23229000,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2021,2021-06-30,SL03,listed_nyse,162994418,43286805,119707613,96.5102,,,unknown,530200000,419500000,Manchester United plc (consolidated),,10718000,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2022,2022-06-30,SL03,listed_nyse,164744973,54537360,110207613,95.2847,,,unknown,636100000,514900000,Manchester United plc (consolidated),,33553000,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2023,2023-06-30,SL03,listed_nyse,164744973,54537360,110207613,95.2847,,,unknown,613300000,537300000,Manchester United plc (consolidated),,0,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2024,2024-06-30,SL03,listed_nyse,169317768,55016448,114301320,95.4078,,,unknown,546600000,473100000,Manchester United plc (consolidated),,0,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2025,2025-06-30,SL03,listed_nyse,172428859,56080686,116348173,95.4016,,,unknown,637000000,550900000,Manchester United plc (consolidated),,0,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally
+FY2026,2026-06-30,SL03,listed_nyse,,,,,,,unknown,689000000,621800000,Manchester United plc (consolidated),,0,paid_in_fiscal_year,No year-end price in the sources used; run tools/stock/fetch_daily.py locally

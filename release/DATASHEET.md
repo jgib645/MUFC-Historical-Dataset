@@ -22,6 +22,7 @@ This follows the structure of *Datasheets for Datasets* (Gebru et al., 2021). Fi
 | Staff, tenures, match-staff links | 87, 112, 9,002 | Manager in charge for 6,167 of 6,203 official matches |
 | Ownership periods, owners, stakes | 12, 19, 29 | |
 | Annual finance rows | 27 | FY2006 to FY2026 |
+| Share and dividend tables | 8 tables | LSE listing 1991 to 2005, private years 2005 to 2012, NYSE (MANU) from 2012; fiscal-year panel FY1991 to FY2026 |
 | Transfers and loans | 3,245 | Fees reported for 533; GBP nominal |
 | Individual award records | 777 | 92 award types |
 | Goal assists | 974 goals | Partial, see below |
@@ -42,8 +43,9 @@ This follows the structure of *Datasheets for Datasets* (Gebru et al., 2021). Fi
 | MUFCInfo.com | Matches, line-ups, scorers, managers, player records and season statistics | Owner's written permission, 21 Nov 2026; credit required |
 | Wikipedia (`/wiki/` pages) | Early Newton Heath matches 1880 to 1902, wartime matches, transfers, awards, ownership, secondary player statistics | CC BY-SA; facts only, with page URLs |
 | mufc1878.com | 20 matches MUFCInfo lacks (minor cups, expunged 1939-40 games) | robots.txt permits |
-| Companies House | Red Football group accounts FY2006 to FY2012 | Public filings |
-| Club results releases and SEC filings | Debt and finance FY2013 onward | Public filings |
+| Companies House | Red Football group accounts FY2006 to FY2025; Manchester United PLC annual reports 1991 to 2005 (shares, prices, dividends) | Public filings |
+| Club results releases and SEC filings | Debt and finance FY2013 onward; shares by class, dividends, IPO and share sales | Public filings |
+| FRED (series DEXUSUK) | US dollar to pound rates for converting NYSE figures | Federal Reserve data, public domain |
 | Premier League and other award pages | Individual awards | Facts with URLs |
 
 **Authority rules.** MUFCInfo wins where sources disagree; Wikipedia fills fields MUFCInfo lacks and the disagreement is recorded in `sources.csv`. The club's trophy room is the authority for honours years. Transfermarkt was never used (its robots.txt bars the crawler).
@@ -75,7 +77,8 @@ From the analyst gap audit (`docs/ANALYST_GAP_AUDIT.md`), ranked by how much the
 10. **91 matches** name a manager outside his recorded tenure; flagged, not corrected.
 11. **Player attributes.** Preferred foot is empty; primary position is filled for 38% and date of birth for 84%.
 12. **Coaching staff before the Ferguson era is sparse**, which reflects how few staff clubs had.
-13. **Finance starts in FY2006.**
+13. **Debt figures start in FY2006.** Share and dividend data go back to the 1991 flotation.
+14. **No daily share prices.** Commercial price feeds forbid redistribution; NYSE prices are given only on dated events (IPO, share sales, the 2024 tender). `tools/stock/fetch_daily.py` builds a daily series locally from prices the user downloads.
 
 ## Uses
 

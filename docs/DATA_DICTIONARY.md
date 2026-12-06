@@ -1644,3 +1644,20 @@ Substitutes are left out of the line-up features because who came on is decided 
 | `research/manager_nodes` | `staff_id` | Name, `canonical_player_id` if he also played, `matches_in_charge`, first and last match dates |
 
 Wartime matches have no line-ups, so they add no edges.
+
+## Part 15 — Shares, market value and dividends (datasets 43–50; owner request 2026-12-06)
+
+Requested by the owner on 2026-12-06: share price, shares outstanding and market value, for debt-to-equity analysis and for correlation with ownership and results, plus dividends including those the owners took while the club was private. Built by `tools/stock/build.py` from figures transcribed in `tools/stock/curated.py`; column meanings, rules and gaps are in `tools/stock/README_STOCK.md` (copied to `data/published/README_STOCK.md`). All eight tables are in the `ownership_finance` release package.
+
+| # | Table | One row is | Key |
+|---|---|---|---|
+| 43 | `mufc_share_listings.csv` | a listing era: LSE 1991–2005, unlisted 2005–2012, NYSE (MANU) from 2012 | `listing_id` |
+| 44 | `mufc_share_capital.csv` | one share class on one date, with votes per share and equity and voting percentages | `share_capital_id` |
+| 45 | `mufc_share_prices.csv` | one sourced price (year end, year high or low, offer, tender, last sale) | `price_obs_id` |
+| 46 | `mufc_market_value.csv` | one market value: price x shares (`calculated`) or a value a source states | `market_value_id` |
+| 47 | `mufc_dividends.csv` | one LSE-era dividend, or one fiscal year's dividends in the private and NYSE eras | `dividend_id` |
+| 48 | `mufc_share_transactions.csv` | one share issue, split, offer, sale, tender or subscription | `share_txn_id` |
+| 49 | `mufc_owner_payouts.csv` | one payment between the club and its owners (dividend, fee, loan, bond interest, owners' share-sale proceeds) | `payout_id` |
+| 50 | `mufc_fiscal_year_equity.csv` | one fiscal year: shares, Class B voting share, year-end price and market value, debt, dividends | `fiscal_year_id` |
+
+Rules: money in pounds, nominal (owner rule). Dollar figures keep the dollar original beside the pounds value, converted at that day's FRED DEXUSUK rate, with `fx_usd_per_gbp` and `fx_source` on the row. LSE prices and dividends are as printed; `split_factor` and the `_split_adjusted` columns put them on the post-1997 share basis. NYSE market value prices both classes at the Class A price. Daily prices are not published because commercial price feeds forbid redistribution; `tools/stock/fetch_daily.py` builds a daily series with match-day flags on the user's own machine (output in the git-ignored `data/local/`). `owner_id` values are from `mufc_owners.csv`; `fiscal_year_id` joins `mufc_club_finances.csv` and, through `period_end_date`, the season the year ends.

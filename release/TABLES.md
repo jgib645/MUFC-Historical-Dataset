@@ -59,7 +59,7 @@ Managers, coaches and executives, their roles and dated tenures.
 
 ## Ownership and finance (`ownership_finance/`)
 
-Owners, shareholdings, ownership periods, investment and debt events, and annual debt figures (GBP, nominal).
+Owners, shareholdings, ownership periods, investment and debt events, annual debt figures, share listings, share capital, prices, market value, dividends and payouts to owners (GBP, nominal).
 
 | Table | Rows | Columns | Primary key |
 |---|---:|---:|---|
@@ -68,6 +68,14 @@ Owners, shareholdings, ownership periods, investment and debt events, and annual
 | `mufc_ownership_stakes` | 29 | 19 | stake_id |
 | `mufc_finance_events` | 25 | 16 | event_id |
 | `mufc_club_finances` | 27 | 19 | fiscal_year_id + reporting_entity |
+| `mufc_share_listings` | 3 | 15 | listing_id |
+| `mufc_share_capital` | 51 | 15 | share_capital_id |
+| `mufc_share_prices` | 33 | 17 | price_obs_id |
+| `mufc_market_value` | 22 | 17 | market_value_id |
+| `mufc_dividends` | 51 | 19 | dividend_id |
+| `mufc_share_transactions` | 20 | 22 | share_txn_id |
+| `mufc_owner_payouts` | 21 | 18 | payout_id |
+| `mufc_fiscal_year_equity` | 36 | 18 | fiscal_year_id |
 
 ## Club history (`club_history/`)
 

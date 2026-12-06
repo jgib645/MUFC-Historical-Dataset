@@ -13,7 +13,7 @@ Read [`DATASHEET.md`](DATASHEET.md) before you analyse anything. It explains wha
 | `matches/` | 6,637 matches (6,203 official), 72,932 player line-up rows, staff in charge, captains, winning goals, partial goal assists, opponents |
 | `players/` | Player records, competition and season statistics, honours, finals, captaincy, international careers, transfers, wages, individual awards |
 | `staff/` | Managers, coaches and executives with dated tenures |
-| `ownership_finance/` | Ownership periods, owners, shareholdings, finance events, annual debt (GBP, nominal) |
+| `ownership_finance/` | Ownership periods, owners, shareholdings, finance events, annual debt, share listings, share capital, prices, market value, dividends and payouts to owners (GBP, nominal) |
 | `club_history/` | Seasons, club names, grounds, competition progress, dated club events |
 | `reference/` | Competition, nation and team code lists |
 | `provenance/` | Source observation register and open review lists |
