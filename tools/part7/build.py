@@ -185,7 +185,8 @@ def main(jsonl, out):
     brows = []; mismatch = 0; nomgr = 0
     mgr_tenures = [(k, v) for k, v in tid.items() if v[2] == 'first_team' and group[v[1]] == 'head_of_team' and v[3]]
     for m in matches:
-        d = datetime.date.fromisoformat(m['match_date'])
+        md = m['match_date']  # year- or month-only dates use the first day of that period for tenure checks
+        d = datetime.date.fromisoformat(md + {4: '-01-01', 7: '-01'}.get(len(md), ''))
         slugs = [s for s in m['mufcinfo_manager'].split(';') if s]
         if not slugs: nomgr += 1
         in_force = [k for k, v in mgr_tenures if v[3][0] <= d <= v[3][1]]  # end day counted: sources give the last day in charge
@@ -196,7 +197,7 @@ def main(jsonl, out):
             if not match_t: mismatch += 1
             brows.append([m['match_id'], sid, name, role, match_t[0] if match_t else '', 'documented', 'true', 'observed', '',
                           '' if match_t else 'MUFCInfo names this manager but no tenure in force on this date',
-                          'false' if match_t else 'true', m['source_url']])
+                          'false' if (match_t and len(md) == 10) else 'true', m['source_url']])
         for k, (sid, role, team, b) in tid.items():
             if team != 'first_team' or group[role] != 'coaching_staff' or not b: continue
             if b[0] <= d < b[1]:

@@ -31,7 +31,8 @@ def test_references():
 
 def test_one_person_in_charge_per_match():
     c = collections.Counter(r['match_id'] for r in load('mufc_match_staff.csv') if r['in_charge_of_team'] == 'true')
-    assert set(c) == {r['match_id'] for r in load('mufc_matches.csv')}
+    # Matches with no documented manager (the 1880s, before the club named a secretary) have no in-charge row.
+    assert set(c) == {r['match_id'] for r in load('mufc_matches.csv') if r['mufcinfo_manager']}
     assert all(v == 1 for v in c.values())
 
 def test_unknown_is_not_zero():
