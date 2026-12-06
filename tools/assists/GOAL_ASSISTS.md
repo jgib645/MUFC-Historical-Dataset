@@ -1,4 +1,4 @@
-# Goal assists (Part 12)
+# Goal assists (Part 13)
 
 Assists were never recorded officially before the Premier League era, and no permitted
 source publishes a complete United assist list. This tool collects every assist that a
@@ -42,3 +42,10 @@ data (its licence forbids redistribution).
 | `assists_build_report.json` | Counts, coverage by era, and any problems (none at build time). |
 
 A goal with no row has an **unknown** assist, never zero.
+
+## Relation to `mufc_assist_observations.csv` (PR 10)
+
+PR 10 keeps 58 assist mentions from MUFCInfo match notes at player-per-match grain. Every
+one of them is also in this table (linked to the goal where possible) or in
+`mufc_assist_totals_reported.csv`, except Beckham's 1999-2000 league total, which PR 10
+derives from a note that does not give the number. This table can replace dataset 38.

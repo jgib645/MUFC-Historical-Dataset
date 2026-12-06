@@ -1287,6 +1287,6 @@ One row = one award and one season in which the award existed (from `first_award
 - **P-11-5** Women's, academy and reserve awards are included with blank `canonical_player_id` where the person is not in `mufc_players.csv`.
 - **P-11-6** FIFA World Cup, European Championship and Club World Cup awards are collected for players who played for United that season: official awards, the World Cup fans' Dream Team, and (flagged) the 1966 France Football/L'Équipe Golden Ball pick. Media all-star teams are not collected.
 
-## Part 12 — Goal assists (datasets 37–39; owner request 2026-12-06)
+## Part 13 — Goal assists (datasets 40–42; owner request 2026-12-06)
 
-`mufc_goal_assists.csv` (one row per United goal whose assist, or lack of one, a source states), `mufc_assist_coverage.csv` (per season) and `mufc_assist_totals_reported.csv` (totals as a source states them). Column meanings, sourcing rules and status values are in `tools/assists/README.md`. Season and career `assists` in datasets 3 and later stay `not_tracked`: the goal-level table is partial and must not be summed into totals. A goal with no row has an unknown assist, never zero.
+`mufc_goal_assists.csv` (one row per United goal whose assist, or lack of one, a source states), `mufc_assist_coverage.csv` (per season) and `mufc_assist_totals_reported.csv` (totals as a source states them). Column meanings, sourcing rules and status values are in `tools/assists/GOAL_ASSISTS.md`. Season and career `assists` in datasets 3 and later stay `not_tracked`: the goal-level table is partial and must not be summed into totals. A goal with no row has an unknown assist, never zero.
