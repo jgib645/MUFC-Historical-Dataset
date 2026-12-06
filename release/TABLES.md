@@ -100,7 +100,7 @@ Source observation register, cross-source comparisons and open review lists.
 
 | Table | Rows | Columns | Primary key |
 |---|---:|---:|---|
-| `sources` | 45,265 | 15 | observation_id |
+| `sources` | 57,812 | 15 | observation_id |
 | `early_matches_overlap` | 398 | 12 | match_id |
 | `wartime_matches_overlap` | 8 | 10 | match_id |
 | `captaincy_conflicts` | 16 | 3 | (none) |
