@@ -61,3 +61,12 @@ sentence quoted (Duncan Edwards £15/£12, Arnie Sidebottom £22 in 1972, Jonath
 c. £130,000 in 2008, Falcao £265,000 on loan in 2014, Ibrahimović £200,000 in 2016, Rashford £20,000 in 2016 and
 £325,000 in 2023). MUFCInfo has no wage data. Wage databases (Capology, Spotrac) are blocked by the network policy and
 publish estimates, so nothing else is included.
+
+## Academy graduates (owner ruling 2026-12-06)
+
+The owner ruled that MUFCInfo's signing records decide the academy flag. `apply_academy_flags.py` (run after the
+builds) updates `mufc_players.csv`: a player MUFCInfo records as "Signed Trainee" or "Signed Professional" before any
+transfer in is an academy graduate, with `academy_start_date` from the trainee signing. Result: 295 graduates
+(224 confirmed, 50 added, 225 start dates). The 21 players on the owner's Academy_Grads sheet whom MUFCInfo records
+as youth transfers (e.g. Pogba from Le Havre, Garnacho from Atlético Madrid, Piqué from Barcelona) stay flagged,
+with a note and `academy_needs_review = true`.
