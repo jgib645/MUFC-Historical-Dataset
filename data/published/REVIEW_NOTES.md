@@ -54,7 +54,7 @@ Source: MUFCInfo (credit required). Build details: `tools/mufcinfo/README.md` in
 - **Transfermarkt not used**: its robots.txt bans Claude's crawlers. So there are no transfer fees, market values or minutes played.
 - **International careers**: caps and goals from Wikipedia national-team tables (biography caps kept where Wikipedia has none). No debuts or tournaments.
 - **Minutes** are calculated from line-ups without stoppage time. 893 of 72,840 appearances have unknown minutes (sent off, or no substitution minute in the source). Cup matches where extra time is not recorded are marked `at_least`.
-- **Assists** stay `not_tracked`: MUFCInfo records them only in occasional match notes, and Transfermarkt (the usual source) bans Claude's crawlers.
+- **Assists**: player totals stay `not_tracked`. A separate goal-level table, `mufc_goal_assists.csv` (see `tools/assists/GOAL_ASSISTS.md`), holds 303 assist rows and 93 goals scored direct from a free kick or corner, from MUFCInfo notes and Wikipedia, plus 581 penalties marked unassisted. Coverage is partial: about 16% of goals in 2004-2012 have a known assist, under 3% before 2004.
 - **Not collected** (status `not_tracked`): yellow cards by competition (season totals come from Wikipedia), shots and other detailed stats.
 - **Squad membership** counts line-up entries only, so it is a lower bound (unused substitutes aren't listed).
 - **Grounds**: names and home-ground periods come from home matches; locations, opening dates and capacities are `unknown`.

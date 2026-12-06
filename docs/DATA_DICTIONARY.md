@@ -1355,3 +1355,7 @@ One row = one weekly wage paid by United to a player, as published. Only figures
 - **P-12-4** Assists are not in this part: see Part 13 (PR 11), which supersedes the assist table first proposed here.
 - **P-12-5** Wages: only figures stated in a permitted source are kept; no estimates.
 - **P-12-6** Wartime guest spells (1915–19, 1939–46) from Wikipedia infoboxes are kept as `wartime_guest`.
+
+## Part 13 — Goal assists (datasets 40–42; owner request 2026-12-06)
+
+`mufc_goal_assists.csv` (one row per United goal whose assist, or lack of one, a source states), `mufc_assist_coverage.csv` (per season) and `mufc_assist_totals_reported.csv` (totals as a source states them). Column meanings, sourcing rules and status values are in `tools/assists/GOAL_ASSISTS.md`. Season and career `assists` in datasets 3 and later stay `not_tracked`: the goal-level table is partial and must not be summed into totals. A goal with no row has an unknown assist, never zero.
