@@ -74,6 +74,19 @@ class IdentityVerificationStatus(str, Enum):
     VERIFIED = "verified"
 
 
+class PlayerScope(str, Enum):
+    """Which kind of United player the record is for (added 2026-12-06).
+
+    ``official``: the record's United career is in official competitive matches (every record before 2026-12-06).
+    ``wartime_only``: the person played for United only in unofficial wartime football (1915-19, 1939-46), as a
+    guest or as a registered player who never made an official appearance. These records honour those players;
+    they never count toward official player totals.
+    """
+
+    OFFICIAL = "official"
+    WARTIME_ONLY = "wartime_only"
+
+
 class PlayerRecordStatus(str, Enum):
     """P-1b-3 record lifecycle state (default ``candidate``)."""
 
@@ -316,6 +329,9 @@ class MufcPlayer(BaseModel):
     academy_end_date_approximate: Optional[bool] = None
     academy_note: Optional[str] = None
     academy_needs_review: bool
+
+    # Added 2026-12-06: official vs wartime-only records (see PlayerScope).
+    player_scope: PlayerScope = PlayerScope.OFFICIAL
 
     # --- field-level normalization ------------------------------------------
 

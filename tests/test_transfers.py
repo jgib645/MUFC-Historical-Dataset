@@ -96,5 +96,6 @@ def test_published_keys_and_foreign_keys():
 def test_every_player_has_an_arrival():
     rows = _rows("mufc_player_transfers.csv")
     arrived = {r["canonical_player_id"] for r in rows if r["direction"] in ("in", "contract") and r["source"] == "mufcinfo"}
-    players = {r["canonical_player_id"] for r in _rows("mufc_players.csv")}
+    # Wartime-only records (player_scope, 2026-12-06) have no MUFCInfo signing record.
+    players = {r["canonical_player_id"] for r in _rows("mufc_players.csv") if r.get("player_scope", "official") == "official"}
     assert players == arrived

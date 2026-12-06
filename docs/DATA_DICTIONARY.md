@@ -107,7 +107,7 @@ Purpose, row grain, proposed primary key, and foreign-key/relationship notes for
 
 | # | Dataset | Purpose | Row grain — one row represents… | Proposed primary key | Relationships / FKs |
 |---|---|---|---|---|---|
-| 1 | `mufc_players.csv` | Canonical player identity and metadata (SPEC §3). | One distinct individual (canonical person), plus retired-ID redirect rows (`player_record_status` = `merged` or `excluded`). Counts of people must filter to `candidate` and `confirmed` rows. Ambiguous candidates await resolution (§3: flagged, not merged). | `canonical_player_id` | None outgoing; parent table for all player-keyed datasets. |
+| 1 | `mufc_players.csv` | Canonical player identity and metadata (SPEC §3). | One distinct individual (canonical person), plus retired-ID redirect rows (`player_record_status` = `merged` or `excluded`). Counts of people must filter to `candidate` and `confirmed` rows. Official player counts also filter to `player_scope` = `official` (wartime-only records, added 2026-12-06, are `wartime_only`). Ambiguous candidates await resolution (§3: flagged, not merged). | `canonical_player_id` | None outgoing; parent table for all player-keyed datasets. |
 | 2 | `mufc_seasonal_stats.csv` | MUFC playing time and performance by player-season, all competitions combined (§2.1–§2.2). | One player × one MUFC season. | Composite `(canonical_player_id, season_id)` | FK → dataset 1. **Derived from** dataset 3 (§4.2 rules 4–5): seasonal rows must be reproducible from competition-level validated records; this is a derived-from relationship, not an ordinary FK — never hand-edited independently of the finer grain. |
 | 3 | `mufc_competition_stats.csv` | MUFC statistics by player, season, and normalized competition (§2.1–§2.2). | One player × one MUFC season × one normalized competition. | Composite `(canonical_player_id, season_id, competition_code)` | FK → dataset 1; parent grain of dataset 2 on join key `(canonical_player_id, season_id)`. No double-counting across overlapping source tables (§4.2 rule 5). |
 | 4 | `mufc_finals.csv` | Documented MUFC final appearances and final-specific events (titles domain §2.3; fields in Pass 2). | One player's participation in one specific match of one final event (finals may consist of multiple matches: legs or replays). | Composite `(canonical_player_id, competition_code, season_id, final_match_marker)` (P-2c-7), where `final_match_marker` identifies which match of the final it is (`single_match`, `first_leg`, `second_leg`, `replay_1`, …; ordinal for multiple replays). Key set in Part 2c (P-2c-7; U-4 resolved). | FK → dataset 1; shares join keys with datasets 2 and 5 on `(player, season)`. |
@@ -195,6 +195,7 @@ Relationship summary:
 | `player_record_status` | enum P-1b-3: `candidate`, `confirmed`, `merged`, `excluded`; default `candidate` | Required | State column itself; no sibling. | `confirmed`: the SPEC §1.3 inclusion criterion is evidenced (≥1 competitive senior first-team appearance). `merged`: duplicate of another record — retired-ID redirect to the survivor via `merged_into_player_id` per Part 1 §1; duplicates use `merged`, never `excluded`. `excluded`: a record that never qualified under SPEC §1.3 or is not a distinct person; its ID is likewise retired. | Record lifecycle — distinct from identity verification state (allowed-combination matrix below). |
 | `aliases` | text list of documented name variants, spellings, titles (SPEC §3), pipe-separated | Optional | No status column — additive evidence; disputed variants go to the conflict record. | Non-empty items only. | Input to identity resolution (§3). |
 | `identity_notes` | free text | Optional | No status column. | Required when `player_record_status` is `merged` or `excluded`, or verification status is `pending_review`: document rationale + evidence pointers. | Identity-resolution notes only; no unsourced narrative claims (SPEC §14.8). |
+| `player_scope` | enum: `official`, `wartime_only` (added 2026-12-06) | Required; default `official` | State column itself; no sibling. | `wartime_only` rows have no official appearance: debut, last appearance and first/last season are blank with status `not_applicable`, `player_record_status` = `candidate`. | `wartime_only` honours players who appeared for United only in unofficial 1915-19 / 1939-46 wartime football (guests and registered players who never played officially); built by `tools/wartime_players/build.py`, details in `mufc_wartime_players.csv`. Official player counts filter to `player_scope` = `official`. |
 
 ### `player_source_identities.csv` — separate dataset (SPEC §4.1; U-5)
 
@@ -1601,3 +1602,45 @@ One row = one weekly wage paid by United to a player, as published. Only figures
 ## Part 13 — Goal assists (datasets 40–42; owner request 2026-12-06)
 
 `mufc_goal_assists.csv` (one row per United goal whose assist, or lack of one, a source states), `mufc_assist_coverage.csv` (per season) and `mufc_assist_totals_reported.csv` (totals as a source states them). Column meanings, sourcing rules and status values are in `tools/assists/GOAL_ASSISTS.md`. Season and career `assists` in datasets 3 and later stay `not_tracked`: the goal-level table is partial and must not be summed into totals. A goal with no row has an unknown assist, never zero.
+
+## Part 14 — Research release packages and extracts (owner approval 2026-12-06)
+
+The owner approved a research release on 2026-12-06: themed packages in CSV, Parquet and SQLite, a match modelling table and network edge lists, CC BY 4.0, `CITATION.cff` and a datasheet. `tools/release/build_release.py` builds `release/` from `data/published/` and `data/review/`; it adds no new source data. Package membership and primary keys are in `tools/release/packages.py`, and `release/TABLES.md` and `release/manifest.csv` list every table with its row count. Package CSVs are byte-identical copies of the published files, so Parts 1 to 13 define their columns. Parquet and SQLite types are inferred per column: identifiers, codes and URLs stay text; `true`/`false` become booleans (SQLite 0/1); whole numbers become integers; a column becomes a date only if every value is a full ISO date. Blank values become nulls, and each `_status` column still says why a value is blank.
+
+### 14-1 — `research/match_model` (one row per match; key `match_id`)
+
+All 6,637 matches, so filter on `counts_as_competitive`. Features use only facts fixed before kick-off or results from strictly earlier dates. Form, season, head-to-head and manager records count official matches only (`counts_as_competitive` = true and a result recorded); rest days and player experience count every played match. A match on a date shared with another match does not see that match.
+
+| Column | Meaning |
+|---|---|
+| `match_id`, `match_date`, `match_date_granularity`, `season_id`, `match_category`, `counts_as_competitive`, `match_status`, `competition_code`, `raw_round_name`, `club_name_at_time`, `venue_type`, `ground_name`, `opponent_id`, `ownership_period_id` | As in `mufc_matches` |
+| `year`, `month`, `day_of_week` | From `match_date`; month and ISO weekday (1 = Monday) blank when only the year is known |
+| `competition_category`, `competition_scope` | From `competitions` |
+| `opponent_country`, `opponent_team_level` | From `mufc_opponents` |
+| `ownership_era`, `ownership_structure` | From `mufc_ownership_periods` |
+| `manager_staff_id`, `manager_role_code`, `manager_link_basis` | The person with `in_charge_of_team` = true in `mufc_match_staff` |
+| `manager_prior_matches` | Matches of any category this person had been in charge of before this date |
+| `manager_prior_official_matches`, `manager_prior_official_ppg` | His earlier official matches and points per game (3 for a win, 1 for a draw, whatever the era's rules) |
+| `days_since_last_match`, `days_since_last_official_match` | Days since the previous played match, and the previous official one |
+| `season_prior_official_matches`, `season_prior_official_ppg`, `season_prior_goal_difference` | Official record so far in this season, all competitions |
+| `form5_*`, `form10_*` | Over the last 5 and 10 official matches: `matches`, `wins`, `draws`, `losses`, `ppg`, `goals_for_avg`, `goals_against_avg` |
+| `h2h_prior_official_matches`, `h2h_prior_wins`, `h2h_prior_draws`, `h2h_prior_losses`, `h2h_last_result`, `h2h_days_since_last_meeting` | Earlier official meetings with the same `opponent_id` |
+| `lineup_available` | Whether the starting XI is recorded |
+| `starters_listed`, `starters_with_birth_date`, `starters_mean_age_years` | Size of the recorded XI, how many have a full birth date, and their mean age on the day |
+| `starters_mean_prior_appearances`, `starters_total_prior_appearances`, `starters_debutants`, `starters_total_prior_goals` | Earlier recorded appearances and goals of the starters; a debutant has none |
+| `captain_player_id`, `captain_status` | Observed captain, from `mufc_match_captains` (104 matches) |
+| `season_captain_in_xi_player_id` | The season's club captain when he started; a proxy, since captain lists can reflect mid-season changes |
+| `target_result`, `target_points_3pt`, `target_mufc_goals`, `target_opponent_goals`, `target_goal_difference`, `target_decided_by` | Outcomes. Never use as features. In shootout matches `target_result` normally records the score after extra time (24 of 26 are draws) |
+
+Substitutes are left out of the line-up features because who came on is decided during the match.
+
+### 14-2 — Network extracts
+
+| Table | Key | Columns |
+|---|---|---|
+| `research/player_coappearance_edges` | `player_id_a`, `player_id_b` (a < b) | `matches_together`, `official_matches_together`, `both_started`, `seasons_together`, `first_match_date`, `last_match_date`. Two players are linked when both appear in a match's line-up rows (starters and used substitutes) |
+| `research/player_manager_edges` | `canonical_player_id`, `staff_id` | `appearances`, `official_appearances`, `starts`, `goals`, `first_match_date`, `last_match_date` under that person in charge |
+| `research/player_nodes` | `canonical_player_id` | Identity, `player_scope` when present, position, nationality, birth date, first and last season, academy flag, `match_appearances_in_line_ups` |
+| `research/manager_nodes` | `staff_id` | Name, `canonical_player_id` if he also played, `matches_in_charge`, first and last match dates |
+
+Wartime matches have no line-ups, so they add no edges.

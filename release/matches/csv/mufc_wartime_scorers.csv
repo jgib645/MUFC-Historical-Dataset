@@ -1,0 +1,612 @@
+match_id,match_date,scorer_name,goals,canonical_player_id,canonical_player_id_status,source_url,candidate_player_id,link_note
+M06235,1915-09-04,Halligan,1,P00989,matched_wartime_record,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Wikipedia: guested for Manchester United during the First World War.
+M06235,1915-09-04,Wilson,1,,uncertain,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,P00218,"Surname only. The earlier automatic match was Thomas Wilson (P00218), whose last United season was 1907-08, eight years earlier; kept as a candidate, not linked."
+M06236,1915-09-11,Wilson,2,,uncertain,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,P00218,"Surname only. The earlier automatic match was Thomas Wilson (P00218), whose last United season was 1907-08, eight years earlier; kept as a candidate, not linked."
+M06237,1915-09-18,West,2,P00240,matched_by_surname,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06237,1915-09-18,Wilf Woodcock,2,P00257,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06237,1915-09-18,A. Davies,1,P00994,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Recorded by initial and surname only.
+M06238,1915-09-25,Halligan,1,P00989,matched_wartime_record,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Wikipedia: guested for Manchester United during the First World War.
+M06240,1915-10-09,D. Davies,1,P00995,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Recorded by initial and surname only; may or may not be the same person as A. Davies.
+M06240,1915-10-09,Wilson,1,,uncertain,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,P00218,"Surname only. The earlier automatic match was Thomas Wilson (P00218), whose last United season was 1907-08, eight years earlier; kept as a candidate, not linked."
+M06240,1915-10-09,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06242,1915-10-23,Halligan,1,P00989,matched_wartime_record,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Wikipedia: guested for Manchester United during the First World War.
+M06242,1915-10-23,Hughes,1,P00990,matched_wartime_record_probable,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,"In Wikipedia's 'Manchester United F.C. wartime guest players' category. His career gap (Northampton to 1915, Hull from 1917) fits the 1915-16 scorer 'Hughes', but the article does not name the season."
+M06242,1915-10-23,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06243,1915-10-30,West,1,P00240,matched_by_surname,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06243,1915-10-30,Wilson,1,,uncertain,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,P00218,"Surname only. The earlier automatic match was Thomas Wilson (P00218), whose last United season was 1907-08, eight years earlier; kept as a candidate, not linked."
+M06244,1915-11-06,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06245,1915-11-13,A. Davies,1,P00994,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Recorded by initial and surname only.
+M06245,1915-11-13,Tommy Gipps,1,P00253,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06246,1915-11-20,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06248,1915-12-04,Anderson,1,P00244,matched_by_surname,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06248,1915-12-04,Halligan,1,P00989,matched_wartime_record,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Wikipedia: guested for Manchester United during the First World War.
+M06250,1915-12-18,Bracegirdle,1,P00998,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Recorded by surname only.
+M06251,1915-12-25,Halligan,1,P00989,matched_wartime_record,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Wikipedia: guested for Manchester United during the First World War.
+M06252,1916-01-01,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06253,1916-01-08,Travis,4,P00993,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,"Recorded by surname only. Possible candidate: Aaron Travis (b. 1890, Manchester), on United's books from March 1915 (https://en.wikipedia.org/wiki/Aaron_Travis), but no source ties him to these matches."
+M06254,1916-01-15,Wilf Woodcock,2,P00257,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06254,1916-01-15,Hughes,1,P00990,matched_wartime_record_probable,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,"In Wikipedia's 'Manchester United F.C. wartime guest players' category. His career gap (Northampton to 1915, Hull from 1917) fits the 1915-16 scorer 'Hughes', but the article does not name the season."
+M06254,1916-01-15,Halligan,1,P00989,matched_wartime_record,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Wikipedia: guested for Manchester United during the First World War.
+M06255,1916-01-22,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06256,1916-01-29,Cookson,1,P00269,matched_by_surname,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06257,1916-02-05,Travis,1,P00993,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,"Recorded by surname only. Possible candidate: Aaron Travis (b. 1890, Manchester), on United's books from March 1915 (https://en.wikipedia.org/wiki/Aaron_Travis), but no source ties him to these matches."
+M06258,1916-02-12,Halligan,1,P00989,matched_wartime_record,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Wikipedia: guested for Manchester United during the First World War.
+M06258,1916-02-12,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06259,1916-02-19,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06265,1916-04-01,Campey,2,P01000,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Recorded by surname only.
+M06265,1916-04-01,Winterburn,1,P01007,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Recorded by surname only.
+M06266,1916-04-08,Forster,1,P00283,matched_by_surname,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06267,1916-04-15,Crossley,1,P01001,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Recorded by surname only.
+M06267,1916-04-15,Halligan,1,P00989,matched_wartime_record,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Wikipedia: guested for Manchester United during the First World War.
+M06267,1916-04-15,Knowles,1,P00250,matched_by_surname,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06268,1916-04-21,Crossley,1,P01001,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Recorded by surname only.
+M06268,1916-04-21,Halligan,1,P00989,matched_wartime_record,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Wikipedia: guested for Manchester United during the First World War.
+M06268,1916-04-21,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06269,1916-04-22,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,
+M06270,1916-04-29,Crossley,1,P01001,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1915–16_Manchester_United_F.C._season,,Recorded by surname only.
+M06271,1916-09-02,Wilf Woodcock,2,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06272,1916-09-09,Armstrong,1,P00996,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,Recorded by surname only.
+M06272,1916-09-09,Patrick O'Connell,1,P00268,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06273,1916-09-16,Wilf Woodcock,2,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06274,1916-09-23,Armstrong,1,P00996,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,Recorded by surname only.
+M06275,1916-09-30,Wilf Woodcock,2,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06278,1916-10-21,Armstrong,2,P00996,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,Recorded by surname only.
+M06280,1916-11-04,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06281,1916-11-11,George Anderson,1,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06281,1916-11-11,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06282,1916-11-18,George Anderson,1,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06282,1916-11-18,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06283,1916-11-25,George Anderson,1,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06283,1916-11-25,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06284,1916-12-02,George Anderson,1,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06285,1916-12-09,George Anderson,1,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06286,1916-12-23,George Anderson,2,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06286,1916-12-23,Ogden,1,P01005,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,Recorded by surname only.
+M06287,1916-12-30,George Anderson,1,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06287,1916-12-30,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06288,1917-01-06,George Anderson,2,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06288,1917-01-06,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06289,1917-01-13,Wilf Woodcock,2,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06289,1917-01-13,Crossley,1,P01001,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,Recorded by surname only.
+M06290,1917-01-20,George Anderson,3,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06292,1917-02-03,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06293,1917-02-10,Wilf Woodcock,2,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06293,1917-02-10,Ellis,1,P01002,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,Recorded by surname only. David Ellis (P00327) played for United only in 1923-24; not linked.
+M06293,1917-02-10,Robinson,1,P00285,matched_by_surname,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06294,1917-02-17,Ellis,1,P01002,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,Recorded by surname only. David Ellis (P00327) played for United only in 1923-24; not linked.
+M06295,1917-02-24,George Anderson,1,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06299,1917-03-24,Wilf Woodcock,3,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06299,1917-03-24,George Anderson,2,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06299,1917-03-24,Lal Hilditch,1,P00274,matched_by_wikipedia_link,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,The season page links this scorer to Lal Hilditch (Clarence Hilditch); he joined United during the First World War.
+M06301,1917-03-31,Ellis,1,P01002,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,Recorded by surname only. David Ellis (P00327) played for United only in 1923-24; not linked.
+M06302,1917-04-07,George Anderson,3,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06302,1917-04-07,Wilf Woodcock,2,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06303,1917-04-09,George Anderson,3,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06303,1917-04-09,Travis,2,P00993,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,"Recorded by surname only. Possible candidate: Aaron Travis (b. 1890, Manchester), on United's books from March 1915 (https://en.wikipedia.org/wiki/Aaron_Travis), but no source ties him to these matches."
+M06304,1917-04-14,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06305,1917-04-21,George Anderson,1,P00244,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06306,1917-04-28,McMenemy,1,P01004,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,Recorded by surname only.
+M06306,1917-04-28,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1916–17_Manchester_United_F.C._season,,
+M06307,1917-09-01,George Anderson,3,P00244,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06307,1917-09-01,Tommy Meehan,1,P00279,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06307,1917-09-01,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06308,1917-09-08,George Anderson,4,P00244,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06308,1917-09-08,Wilf Woodcock,2,P00257,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06310,1917-09-22,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06311,1917-09-29,George Anderson,1,P00244,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06312,1917-10-06,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06315,1917-10-27,George Anderson,1,P00244,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06315,1917-10-27,Connor,1,,uncertain,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,P00236,"Surname only. The earlier automatic match was Edward Connor (P00236), who left United in 1911; kept as a candidate, not linked."
+M06315,1917-10-27,Ellis,1,P01002,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,Recorded by surname only. David Ellis (P00327) played for United only in 1923-24; not linked.
+M06316,1917-11-03,George Anderson,1,P00244,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06316,1917-11-03,Ellis,1,P01002,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,Recorded by surname only. David Ellis (P00327) played for United only in 1923-24; not linked.
+M06317,1917-11-10,Ellis,1,P01002,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,Recorded by surname only. David Ellis (P00327) played for United only in 1923-24; not linked.
+M06318,1917-11-17,George Anderson,1,P00244,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06318,1917-11-17,Ellis,1,P01002,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,Recorded by surname only. David Ellis (P00327) played for United only in 1923-24; not linked.
+M06319,1917-11-24,George Anderson,2,P00244,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06321,1917-12-08,Ellis,1,P01002,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,Recorded by surname only. David Ellis (P00327) played for United only in 1923-24; not linked.
+M06322,1917-12-15,Wilf Woodcock,2,P00257,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06322,1917-12-15,Tommy Meehan,1,P00279,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06323,1917-12-22,George Anderson,3,P00244,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06323,1917-12-22,Connor,1,,uncertain,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,P00236,"Surname only. The earlier automatic match was Edward Connor (P00236), who left United in 1911; kept as a candidate, not linked."
+M06323,1917-12-22,Tommy Meehan,1,P00279,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06324,1917-12-29,Connor,1,,uncertain,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,P00236,"Surname only. The earlier automatic match was Edward Connor (P00236), who left United in 1911; kept as a candidate, not linked."
+M06327,1918-01-19,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06329,1918-02-02,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06330,1918-02-09,Ellis,1,P01002,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,Recorded by surname only. David Ellis (P00327) played for United only in 1923-24; not linked.
+M06330,1918-02-09,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06332,1918-02-23,Massey,1,P01003,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,Recorded by surname only.
+M06332,1918-02-23,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06333,1918-03-02,Ellis,1,P01002,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,Recorded by surname only. David Ellis (P00327) played for United only in 1923-24; not linked.
+M06333,1918-03-02,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06335,1918-03-16,Buckley,2,P00999,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,"Recorded by surname only. Not Franklin Buckley (P00204, United 1906-07)."
+M06336,1918-03-23,Buckley,1,P00999,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,"Recorded by surname only. Not Franklin Buckley (P00204, United 1906-07)."
+M06338,1918-03-30,Stafford,1,P01006,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,"Recorded by surname only. Not Harry Stafford (P00087, United to 1903)."
+M06338,1918-03-30,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06339,1918-04-01,Buckley,1,P00999,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,"Recorded by surname only. Not Franklin Buckley (P00204, United 1906-07)."
+M06339,1918-04-01,Wilf Woodcock,1,P00257,matched_by_name,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,
+M06341,1918-04-13,Bourne,2,P00997,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1917–18_Manchester_United_F.C._season,,Recorded by surname only.
+M06380,1939-10-28,Stan Pearson,2,P00450,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06380,1939-10-28,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06381,1939-11-11,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06381,1939-11-11,Jimmy Hanlon,1,P00456,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06381,1939-11-11,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06381,1939-11-11,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06381,1939-11-11,George Vose,1,P00405,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06383,1939-11-25,Billy Wrigglesworth,5,P00445,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06383,1939-11-25,Beaumont Asquith,1,P01012,matched_wartime_record,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,Wikipedia infobox: Manchester United 1939-1942 with no Football League appearances.
+M06383,1939-11-25,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06383,1939-11-25,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06384,1939-12-02,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06384,1939-12-02,Jimmy Hanlon,1,P00456,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06384,1939-12-02,Jack Warner,1,P00455,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06385,1939-12-09,Stan Pearson,2,P00450,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06385,1939-12-09,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06385,1939-12-09,Jimmy Hanlon,1,P00456,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06385,1939-12-09,Bill McKay,1,P00416,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06386,1939-12-23,Stan Pearson,2,P00450,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06386,1939-12-23,George Roughton,1,P00439,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06386,1939-12-23,Jimmy Hanlon,1,P00456,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06386,1939-12-23,Butt,1,P01044,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,Recorded by surname only.
+M06387,1940-01-06,Bill McKay,1,P00416,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06387,1940-01-06,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06388,1940-01-20,Jones,2,,uncertain,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,P00451,"Surname only (2 goals, 20 Jan 1940). Possible: David Jones (P00451, United 1937-38). Not Sid Jones, whose one United game was in 1940-41."
+M06388,1940-01-20,Butt,1,P01044,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,Recorded by surname only.
+M06388,1940-01-20,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06390,1940-02-24,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06390,1940-02-24,Tom Manley,1,P00383,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06390,1940-02-24,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06391,1940-03-09,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06391,1940-03-09,Butt,1,P01044,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,Recorded by surname only.
+M06391,1940-03-09,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06392,1940-03-16,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06393,1940-03-23,Bill McKay,2,P00416,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06393,1940-03-23,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06394,1940-03-30,Jack Smith,3,P00453,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06394,1940-03-30,Bill McKay,1,P00416,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06394,1940-03-30,Roberts,1,P01057,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,Recorded by surname only.
+M06394,1940-03-30,George Roughton,1,P00439,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06395,1940-04-06,Butt,2,P01044,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,Recorded by surname only.
+M06395,1940-04-06,Stan Pearson,2,P00450,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06395,1940-04-06,George Roughton,1,P00439,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06395,1940-04-06,Billy Wrigglesworth,1,P00445,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06396,1940-05-06,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06396,1940-05-06,Beaumont Asquith,1,P01012,matched_wartime_record,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,Wikipedia infobox: Manchester United 1939-1942 with no Football League appearances.
+M06396,1940-05-06,Butt,1,P01044,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,Recorded by surname only.
+M06396,1940-05-06,Bert Whalley,1,P00434,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06396,1940-05-06,Billy Wrigglesworth,1,P00445,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06397,1940-05-13,Butt,2,P01044,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,Recorded by surname only.
+M06399,1940-05-25,Burdett,2,P01042,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,Recorded by surname only.
+M06402,1940-04-27,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06402,1940-04-27,Billy Wrigglesworth,1,P00445,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06403,1940-05-04,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06403,1940-05-04,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06404,1940-05-11,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1939–40_Manchester_United_F.C._season,,
+M06405,1940-08-31,John Aston Sr.,1,P00469,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06405,1940-08-31,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06405,1940-08-31,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06407,1940-09-14,Farrow,1,P01047,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,Recorded by surname only.
+M06408,1940-09-21,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06409,1940-09-28,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06411,1940-10-12,Jack Warner,1,P00455,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06412,1940-10-19,Dodds,2,P01015,matched_wartime_record,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,Wikipedia: Blackpool player who played guest matches for United in the Second World War. The 1940-41 scorer 'Dodds' is taken to be him (the only Dodds in the guest category).
+M06412,1940-10-19,Buchan,1,P01041,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,Recorded by surname only (1940-41 and 1942-43; may be more than one person).
+M06412,1940-10-19,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06413,1940-10-26,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06414,1940-11-02,Butt,2,P01044,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,Recorded by surname only.
+M06414,1940-11-02,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06414,1940-11-02,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06415,1940-11-09,Dodds,1,P01015,matched_wartime_record,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,Wikipedia: Blackpool player who played guest matches for United in the Second World War. The 1940-41 scorer 'Dodds' is taken to be him (the only Dodds in the guest category).
+M06415,1940-11-09,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06417,1940-11-23,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06417,1940-11-23,Jack Warner,1,P00455,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06418,1940-11-30,Butt,1,P01044,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,Recorded by surname only.
+M06418,1940-11-30,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06419,1940-12-07,Dodds,2,P01015,matched_wartime_record,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,Wikipedia: Blackpool player who played guest matches for United in the Second World War. The 1940-41 scorer 'Dodds' is taken to be him (the only Dodds in the guest category).
+M06419,1940-12-07,John Aston Sr.,1,P00469,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06419,1940-12-07,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06419,1940-12-07,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06420,1940-12-14,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06420,1940-12-14,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06421,1940-12-21,Bill McKay,1,P00416,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06422,1940-12-25,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06422,1940-12-25,Burrows,1,P01043,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,Recorded by surname only.
+M06423,1940-12-28,Jack Smith,5,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06423,1940-12-28,Johnny Carey,2,P00448,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06423,1940-12-28,John Aston Sr.,1,P00469,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06423,1940-12-28,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06424,1941-01-04,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06426,1941-01-18,Mears,1,P01054,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,Recorded by surname only.
+M06426,1941-01-18,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06427,1941-01-25,Stan Pearson,2,P00450,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06427,1941-01-25,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06427,1941-01-25,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06428,1941-03-01,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06429,1941-03-08,Johnny Carey,3,P00448,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06429,1941-03-08,Jack Rowley,3,P00449,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06429,1941-03-08,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06430,1941-03-22,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06432,1941-04-05,Mears,1,P01054,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,Recorded by surname only.
+M06432,1941-04-05,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06433,1941-04-12,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06434,1941-04-14,Jack Rowley,4,P00449,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06434,1941-04-14,Stan Pearson,2,P00450,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06434,1941-04-14,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06435,1941-04-19,Jack Rowley,5,P00449,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06435,1941-04-19,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06436,1941-04-26,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06437,1941-05-03,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06438,1941-05-10,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06439,1941-05-17,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06440,1941-02-15,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06440,1941-02-15,Bert Whalley,1,P00434,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06441,1941-02-22,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1940–41_Manchester_United_F.C._season,,
+M06442,1941-08-30,Jack Rowley,7,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06442,1941-08-30,Jack Smith,3,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06442,1941-08-30,Billy Bryant,2,P00423,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06442,1941-08-30,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06443,1941-09-06,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06443,1941-09-06,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06443,1941-09-06,Bert Whalley,1,P00434,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06444,1941-09-13,Jack Rowley,4,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06444,1941-09-13,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06445,1941-09-20,Jack Rowley,4,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06445,1941-09-20,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06445,1941-09-20,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06445,1941-09-20,Jack Warner,1,P00455,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06446,1941-09-27,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06446,1941-09-27,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06447,1941-10-04,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06447,1941-10-04,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06447,1941-10-04,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06448,1941-10-11,Charlie Mitten,2,P00468,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06448,1941-10-11,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06448,1941-10-11,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06448,1941-10-11,Jack Warner,1,P00455,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06448,1941-10-11,Bert Whalley,1,P00434,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06449,1941-10-18,Jack Rowley,4,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06449,1941-10-18,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06449,1941-10-18,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06449,1941-10-18,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06450,1941-10-25,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06451,1941-11-01,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06451,1941-11-01,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06451,1941-11-01,Bert Whalley,1,P00434,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06452,1941-11-08,Jack Rowley,5,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06452,1941-11-08,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06453,1941-11-15,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06454,1941-11-22,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06455,1941-11-29,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06456,1941-12-06,Johnny Carey,4,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06456,1941-12-06,Jack Rowley,3,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06456,1941-12-06,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06456,1941-12-06,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06457,1941-12-13,Johnny Morris,4,P00471,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06458,1941-12-20,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06459,1941-12-25,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06459,1941-12-25,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06460,1941-12-27,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06460,1941-12-27,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06461,1942-01-03,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06461,1942-01-03,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06462,1942-01-10,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06463,1942-01-17,Johnny Carey,2,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06463,1942-01-17,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06464,1942-01-31,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06464,1942-01-31,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06464,1942-01-31,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06465,1942-02-14,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06465,1942-02-14,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06467,1942-02-28,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06467,1942-02-28,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06468,1942-03-21,Harry Catterick,1,P01009,matched_wartime_record,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,Wikipedia: Everton player who also played for United during the war; later Everton manager.
+M06468,1942-03-21,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06469,1942-03-28,Harry Catterick,2,P01009,matched_wartime_record,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,Wikipedia: Everton player who also played for United during the war; later Everton manager.
+M06469,1942-03-28,Johnny Carey,2,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06470,1942-04-04,Harry Catterick,1,P01009,matched_wartime_record,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,Wikipedia: Everton player who also played for United during the war; later Everton manager.
+M06470,1942-04-04,Walker,1,P01059,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,Recorded by surname only.
+M06471,1942-04-06,Johnny Carey,2,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06471,1942-04-06,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06472,1942-04-11,Harry Catterick,2,P01009,matched_wartime_record,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,Wikipedia: Everton player who also played for United during the war; later Everton manager.
+M06472,1942-04-11,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06472,1942-04-11,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06472,1942-04-11,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06474,1942-04-25,Johnny Carey,2,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06474,1942-04-25,Johnny Morris,2,P00471,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06474,1942-04-25,Harry Catterick,1,P01009,matched_wartime_record,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,Wikipedia: Everton player who also played for United during the war; later Everton manager.
+M06475,1942-05-02,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06475,1942-05-02,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06476,1942-05-09,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06478,1942-05-23,Harry Worrall,2,P00473,matched_by_wikipedia_link,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,The season page links this scorer to Harry Worrall (Harold Worrall); he joined United in 1937.
+M06478,1942-05-23,Bert Whalley,1,P00434,matched_by_name,https://en.wikipedia.org/wiki/1941–42_Manchester_United_F.C._season,,
+M06479,1942-08-29,Harry Catterick,1,P01009,matched_wartime_record,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,Wikipedia: Everton player who also played for United during the war; later Everton manager.
+M06479,1942-08-29,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06480,1942-09-05,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06480,1942-09-05,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06482,1942-09-19,Harry Catterick,1,P01009,matched_wartime_record,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,Wikipedia: Everton player who also played for United during the war; later Everton manager.
+M06482,1942-09-19,George Roughton,1,P00439,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06483,1942-09-26,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06483,1942-09-26,Harry Catterick,1,P01009,matched_wartime_record,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,Wikipedia: Everton player who also played for United during the war; later Everton manager.
+M06484,1942-10-03,Jack Smith,3,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06484,1942-10-03,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06484,1942-10-03,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06485,1942-10-10,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06485,1942-10-10,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06486,1942-10-17,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06487,1942-10-24,Alf Bellis,2,P01008,matched_wartime_record,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,"Wikipedia: Port Vale player who guested for United in the Second World War, mainly 1942-43 and 1943-44."
+M06487,1942-10-24,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06488,1942-10-31,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06488,1942-10-31,Alf Bellis,1,P01008,matched_wartime_record,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,"Wikipedia: Port Vale player who guested for United in the Second World War, mainly 1942-43 and 1943-44."
+M06489,1942-11-11,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06490,1942-11-14,Jack Smith,3,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06490,1942-11-14,Billy Bryant,2,P00423,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06491,1942-11-21,Johnny Morris,2,P00471,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06491,1942-11-21,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06492,1942-11-28,Stan Pearson,2,P00450,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06492,1942-11-28,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06492,1942-11-28,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06493,1942-12-05,Jack Smith,3,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06493,1942-12-05,Alf Bellis,2,P01008,matched_wartime_record,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,"Wikipedia: Port Vale player who guested for United in the Second World War, mainly 1942-43 and 1943-44."
+M06493,1942-12-05,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06494,1942-12-12,Jack Smith,3,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06494,1942-12-12,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06494,1942-12-12,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06495,1942-12-19,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06495,1942-12-19,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06496,1942-12-25,Johnny Carey,2,P00448,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06496,1942-12-25,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06496,1942-12-25,George Roughton,1,P00439,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06497,1942-12-26,Alf Bellis,2,P01008,matched_wartime_record,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,"Wikipedia: Port Vale player who guested for United in the Second World War, mainly 1942-43 and 1943-44."
+M06497,1942-12-26,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06498,1943-01-02,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06499,1943-01-09,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06500,1943-01-16,Buchan,3,P01041,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,Recorded by surname only (1940-41 and 1942-43; may be more than one person).
+M06500,1943-01-16,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06501,1943-01-23,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06502,1943-01-30,Jack Smith,3,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06502,1943-01-30,Buchan,1,P01041,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,Recorded by surname only (1940-41 and 1942-43; may be more than one person).
+M06502,1943-01-30,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06504,1943-02-13,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06505,1943-02-20,Jack Smith,3,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06505,1943-02-20,Stan Pearson,2,P00450,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06505,1943-02-20,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06505,1943-02-20,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06506,1943-02-27,Billy Bryant,2,P00423,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06506,1943-02-27,Broadis,1,P01039,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,Recorded by surname only.
+M06509,1943-03-20,Jack Rowley,3,P00449,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06509,1943-03-20,Broadis,1,P01039,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,Recorded by surname only.
+M06510,1943-03-27,Alf Bellis,1,P01008,matched_wartime_record,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,"Wikipedia: Port Vale player who guested for United in the Second World War, mainly 1942-43 and 1943-44."
+M06510,1943-03-27,Hyde,1,P01049,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,Recorded by surname only.
+M06510,1943-03-27,Bill McKay,1,P00416,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06510,1943-03-27,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06511,1943-04-03,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06511,1943-04-03,Bill McKay,1,P00416,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06511,1943-04-03,Hyde,1,P01049,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,Recorded by surname only.
+M06512,1943-04-10,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06512,1943-04-10,Black,1,P01037,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,"Recorded by surname only. Not Arthur Black (P00391, United to 1934)."
+M06512,1943-04-10,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06512,1943-04-10,W. Griffiths,1,P01035,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,"Recorded by initial and surname. Not Jack Griffiths (P00414) or William Griffiths (P00115, United to 1905)."
+M06512,1943-04-10,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06513,1943-04-17,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06513,1943-04-17,Alf Bellis,1,P01008,matched_wartime_record,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,"Wikipedia: Port Vale player who guested for United in the Second World War, mainly 1942-43 and 1943-44."
+M06514,1943-04-24,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06515,1943-05-01,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06515,1943-05-01,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06516,1943-05-15,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06516,1943-05-15,George Roughton,1,P00439,matched_by_name,https://en.wikipedia.org/wiki/1942–43_Manchester_United_F.C._season,,
+M06517,1943-08-28,Alf Bellis,2,P01008,matched_wartime_record,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,"Wikipedia: Port Vale player who guested for United in the Second World War, mainly 1942-43 and 1943-44."
+M06517,1943-08-28,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06517,1943-08-28,Jack McDonald,1,P01010,matched_wartime_record,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,Wikipedia: wartime guest for many clubs including Manchester United.
+M06517,1943-08-28,Bill McKay,1,P00416,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06518,1943-09-04,Jack McDonald,2,P01010,matched_wartime_record,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,Wikipedia: wartime guest for many clubs including Manchester United.
+M06518,1943-09-04,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06519,1943-09-11,Jack McDonald,2,P01010,matched_wartime_record,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,Wikipedia: wartime guest for many clubs including Manchester United.
+M06519,1943-09-11,Broadis,1,P01039,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,Recorded by surname only.
+M06519,1943-09-11,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06520,1943-09-18,Alf Bellis,1,P01008,matched_wartime_record,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,"Wikipedia: Port Vale player who guested for United in the Second World War, mainly 1942-43 and 1943-44."
+M06521,1943-09-25,Billy Bryant,2,P00423,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06522,1943-10-02,George Roughton,1,P00439,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06523,1943-10-09,Alf Bellis,3,P01008,matched_wartime_record,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,"Wikipedia: Port Vale player who guested for United in the Second World War, mainly 1942-43 and 1943-44."
+M06524,1943-10-16,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06524,1943-10-16,Bill McKay,1,P00416,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06525,1943-10-23,Stan Pearson,2,P00450,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06525,1943-10-23,Jack McDonald,1,P01010,matched_wartime_record,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,Wikipedia: wartime guest for many clubs including Manchester United.
+M06525,1943-10-23,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06526,1943-10-30,Bill McKay,1,P00416,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06527,1943-11-06,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06527,1943-11-06,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06528,1943-11-13,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06528,1943-11-13,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06528,1943-11-13,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06529,1943-11-20,Charlie Mitten,4,P00468,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06529,1943-11-20,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06530,1943-11-27,Bill McKay,1,P00416,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06531,1943-12-04,Johnny Morris,2,P00471,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06531,1943-12-04,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06531,1943-12-04,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06532,1943-12-11,Stan Pearson,3,P00450,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06532,1943-12-11,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06533,1943-12-18,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06533,1943-12-18,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06533,1943-12-18,Jack Warner,1,P00455,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06534,1943-12-25,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06534,1943-12-25,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06535,1943-12-27,Stan Pearson,3,P00450,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06535,1943-12-27,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06535,1943-12-27,Arthur Rowley,1,P01014,matched_wartime_record,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,Wikipedia: younger brother of Jack Rowley (P00449); signed for United as an amateur in 1941 and left in 1944 without an official appearance.
+M06536,1944-01-01,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06537,1944-01-08,Brook,2,P01040,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,Recorded by surname only.
+M06537,1944-01-08,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06538,1944-01-15,Jack Smith,3,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06538,1944-01-15,Brook,1,P01040,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,Recorded by surname only.
+M06539,1944-01-22,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06540,1944-01-29,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06540,1944-01-29,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06541,1944-02-05,Stan Pearson,2,P00450,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06541,1944-02-05,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06542,1944-02-12,Brook,1,P01040,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,Recorded by surname only.
+M06542,1944-02-12,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06542,1944-02-12,Bill McKay,1,P00416,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06543,1944-02-19,Jack Smith,3,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06544,1944-02-26,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06545,1944-03-04,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06545,1944-03-04,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06545,1944-03-04,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06545,1944-03-04,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06546,1944-03-11,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06546,1944-03-11,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06547,1944-03-18,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06548,1944-03-25,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06550,1944-04-08,Billy Bryant,2,P00423,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06550,1944-04-08,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06551,1944-04-10,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06552,1944-04-15,Jack Smith,3,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06552,1944-04-15,Brook,2,P01040,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,Recorded by surname only.
+M06552,1944-04-15,Billy Bryant,2,P00423,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06552,1944-04-15,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06553,1944-04-22,Brook,2,P01040,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,Recorded by surname only.
+M06553,1944-04-22,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06555,1944-05-06,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,
+M06555,1944-05-06,Sloan,1,P01058,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1943–44_Manchester_United_F.C._season,,Recorded by surname only.
+M06556,1944-08-26,Mycock,1,P01055,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06556,1944-08-26,Currier,1,P01046,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06557,1944-09-02,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06558,1944-09-09,Mycock,2,P01055,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06558,1944-09-09,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06559,1944-09-16,Mycock,2,P01055,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06559,1944-09-16,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06559,1944-09-16,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06560,1944-09-23,Mycock,1,P01055,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06560,1944-09-23,Walton,1,P00465,matched_by_surname,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06561,1944-09-30,McCock,1,P01051,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06561,1944-09-30,Woodcock,1,P01036,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,"Recorded by surname only (1944). Not Wilf Woodcock (P00257), who left United in 1920."
+M06563,1944-10-14,Freer,1,P01048,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06564,1944-10-21,Mycock,2,P01055,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06564,1944-10-21,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06564,1944-10-21,Chadwick,1,P01045,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06564,1944-10-21,Tommy Dougan,1,P00459,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06564,1944-10-21,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06565,1944-10-28,Billy Bryant,2,P00423,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06565,1944-10-28,Mycock,1,P01055,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06566,1944-11-04,Mycock,1,P01055,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06566,1944-11-04,Woodcock,1,P01036,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,"Recorded by surname only (1944). Not Wilf Woodcock (P00257), who left United in 1920."
+M06567,1944-11-11,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06567,1944-11-11,Mycock,1,P01055,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06568,1944-11-18,Johnny Morris,2,P00471,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06568,1944-11-18,Mycock,1,P01055,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06570,1944-12-02,Billy Bryant,2,P00423,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06570,1944-12-02,Chadwick,1,P01045,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06570,1944-12-02,Mycock,1,P01055,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06571,1944-12-09,Bowden,1,P01038,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06571,1944-12-09,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06572,1944-12-16,Sid Ireland,1,,uncertain,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,P00992,"The season page links this 16 Dec 1944 scorer to Sidney Ireland (b. 1886), a First World War guest who would have been 58; left unlinked. See the Sid Ireland wartime record."
+M06573,1944-12-23,Johnny Morris,1,P00471,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06574,1944-12-26,Johnny Morris,2,P00471,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06574,1944-12-26,Bill Bainbridge,1,P00464,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06574,1944-12-26,Chadwick,1,P01045,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06575,1944-12-30,Mycock,2,P01055,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06575,1944-12-30,Chadwick,1,P01045,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06575,1944-12-30,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06576,1945-01-06,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06577,1945-01-13,Henry Cockburn,1,P00461,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06577,1945-01-13,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06578,1945-02-03,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06580,1945-02-17,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06580,1945-02-17,Bert Whalley,1,P00434,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06581,1945-02-24,Bill Bainbridge,1,P00464,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06582,1945-03-03,Chadwick,1,P01045,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06582,1945-03-03,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06582,1945-03-03,Bert Whalley,1,P00434,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06584,1945-03-17,Chadwick,1,P01045,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06584,1945-03-17,John Roach,1,P00463,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06585,1945-03-24,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06585,1945-03-24,Chadwick,1,P01045,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06586,1945-03-31,Jack Smith,3,P00453,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06586,1945-03-31,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06588,1945-04-07,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06588,1945-04-07,Billy Wrigglesworth,2,P00445,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06588,1945-04-07,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06588,1945-04-07,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06589,1945-04-14,Billy Bryant,2,P00423,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06589,1945-04-14,McCulloch,1,P01052,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06590,1945-04-21,Alf Bellis,1,P01008,matched_wartime_record,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,"Wikipedia: Port Vale player who guested for United in the Second World War, mainly 1942-43 and 1943-44."
+M06590,1945-04-21,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06591,1945-04-28,Billy Wrigglesworth,3,P00445,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06592,1945-05-05,Alf Bellis,1,P01008,matched_wartime_record,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,"Wikipedia: Port Vale player who guested for United in the Second World War, mainly 1942-43 and 1943-44."
+M06593,1945-05-12,McDowell,1,P01053,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,Recorded by surname only.
+M06595,1945-05-26,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06595,1945-05-26,Billy Wrigglesworth,1,P00445,matched_by_name,https://en.wikipedia.org/wiki/1944–45_Manchester_United_F.C._season,,
+M06596,1945-08-25,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06597,1945-09-01,Koffman,1,P01050,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,Recorded by surname only.
+M06597,1945-09-01,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06599,1945-09-12,Davie,1,P01016,matched_wartime_record_probable,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,"In Wikipedia's 'Manchester United F.C. wartime guest players' category; the article text does not name the season, so the 1945-46 scorer 'Davie' is a probable match."
+M06600,1945-09-15,Billy Bryant,1,P00423,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06601,1945-09-20,Bill Hullett,1,P01011,matched_wartime_record,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,Wikipedia infobox: Manchester United 1939 with no Football League appearances.
+M06601,1945-09-20,Reid,1,P01056,matched_wartime_record_name_only,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,"Recorded by surname only. Not Thomas Reid (P00365, United to 1933)."
+M06602,1945-09-22,Henry Cockburn,1,P00461,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06602,1945-09-22,Bill Hullett,1,P01011,matched_wartime_record,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,Wikipedia infobox: Manchester United 1939 with no Football League appearances.
+M06603,1945-09-29,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06606,1945-10-20,Billy Wrigglesworth,1,P00445,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06607,1945-10-27,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06607,1945-10-27,Fred Worrall,1,P01013,matched_wartime_record,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,"Wikipedia: Portsmouth player who made seven appearances for United in the 1945-46 War League, scoring twice. Not Harry Worrall (P00473)."
+M06608,1945-11-03,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06608,1945-11-03,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06608,1945-11-03,Jack Warner,1,P00455,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06608,1945-11-03,Fred Worrall,1,P01013,matched_wartime_record,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,"Wikipedia: Portsmouth player who made seven appearances for United in the 1945-46 War League, scoring twice. Not Harry Worrall (P00473)."
+M06609,1945-11-10,Bill Bainbridge,1,P00464,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06609,1945-11-10,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06610,1945-11-17,Jimmy Hanlon,2,P00456,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06610,1945-11-17,Ted Buckle,1,P00474,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06611,1945-11-24,Ted Buckle,2,P00474,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06611,1945-11-24,Billy Wrigglesworth,2,P00445,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06611,1945-11-24,Jimmy Hanlon,1,P00456,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06611,1945-11-24,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06612,1945-12-01,Bill Hullett,3,P01011,matched_wartime_record,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,Wikipedia infobox: Manchester United 1939 with no Football League appearances.
+M06613,1945-12-08,Jimmy Hanlon,1,P00456,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06613,1945-12-08,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06614,1945-12-15,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06615,1945-12-22,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06615,1945-12-22,Billy Wrigglesworth,1,P00445,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06617,1945-12-26,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06617,1945-12-26,Bill Hullett,1,P01011,matched_wartime_record,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,Wikipedia infobox: Manchester United 1939 with no Football League appearances.
+M06618,1945-12-29,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06618,1945-12-29,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06619,1946-01-12,Jack Rowley,3,P00449,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06619,1946-01-12,Bill Bainbridge,1,P00464,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06619,1946-01-12,Jack Smith,1,P00453,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06621,1946-02-02,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06621,1946-02-02,Bill Bainbridge,1,P00464,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06621,1946-02-02,Billy Wrigglesworth,1,P00445,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06622,1946-02-09,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06623,1946-02-16,Jimmy Hanlon,2,P00456,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06623,1946-02-16,Jack Rowley,2,P00449,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06623,1946-02-16,Billy Wrigglesworth,1,P00445,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06624,1946-02-23,Jimmy Hanlon,1,P00456,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06625,1946-03-02,Jimmy Hanlon,1,P00456,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06626,1946-03-09,Jack Rowley,3,P00449,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06626,1946-03-09,Jimmy Hanlon,2,P00456,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06626,1946-03-09,Jimmy Delaney,1,P00466,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06627,1946-03-16,Jack Smith,2,P00453,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06627,1946-03-16,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06628,1946-03-23,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06629,1946-03-27,Stan Pearson,3,P00450,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06629,1946-03-27,Johnny Carey,1,P00448,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06629,1946-03-27,Billy Wrigglesworth,1,P00445,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06630,1946-03-30,John Aston Sr.,1,P00469,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06630,1946-03-30,Jimmy Delaney,1,P00466,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06630,1946-03-30,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06630,1946-03-30,Billy Wrigglesworth,1,P00445,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06631,1946-04-06,John Aston Sr.,1,P00469,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06632,1946-04-13,Jimmy Hanlon,1,P00456,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06632,1946-04-13,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06632,1946-04-13,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06633,1946-04-19,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06634,1946-04-20,Stan Pearson,2,P00450,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06634,1946-04-20,Jimmy Delaney,1,P00466,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06634,1946-04-20,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06635,1946-04-22,Jimmy Delaney,1,P00466,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06635,1946-04-22,Charlie Mitten,1,P00468,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06635,1946-04-22,Jack Rowley,1,P00449,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06635,1946-04-22,Billy Wrigglesworth,1,P00445,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06637,1946-05-04,Ted Buckle,1,P00474,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,
+M06637,1946-05-04,Stan Pearson,1,P00450,matched_by_name,https://en.wikipedia.org/wiki/1945–46_Manchester_United_F.C._season,,

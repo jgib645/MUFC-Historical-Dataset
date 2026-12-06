@@ -1,0 +1,29 @@
+competition_code,raw_competition_name,normalized_competition_name,competition_category,competition_category_status,competition_scope,participant_type,edition_title,edition_title_status,governing_body,governing_body_status,valid_from,valid_to
+TEST_MATCH,Test Match,Football League Test Matches,other,observed,domestic,club,,,The Football League,observed,1892-93,1897-98
+FIRST_DIV,League Division One,Football League First Division,league,observed,domestic,club,,,The Football League,observed,1892-93,1991-92
+SECOND_DIV,League Division Two,Football League Second Division,league,observed,domestic,club,,,The Football League,observed,1892-93,1991-92
+PREMIER_LEAGUE,Premiership,Premier League,league,observed,domestic,club,,,The Premier League,observed,1992-93,
+FA_CUP,FA Cup,FA Cup,cup,observed,domestic,club,,,The Football Association,observed,1886-87,
+LEAGUE_CUP,League Cup,Football League Cup,cup,observed,domestic,club,,,The Football League,observed,1960-61,
+CHARITY_SHIELD,Charity Shield,FA Charity Shield / Community Shield,preseason_trophy,observed,domestic,club,,,The Football Association,observed,1907-08,
+EUROPEAN_CUP,European Cup,European Cup / UEFA Champions League,cup,observed,european,club,,,UEFA,observed,1956-57,
+UEFA_CUP,Europa League|UEFA Cup,UEFA Cup / UEFA Europa League,cup,observed,european,club,,,UEFA,observed,1971-72,
+FAIRS_CUP,Fairs Cup|Inter-Cities Fairs Cup,Inter-Cities Fairs Cup,cup,observed,european,club,,,Fairs Cup Organising Committee,observed,1955-56,1970-71
+CUP_WINNERS_CUP,Cup Winners Cup,European Cup Winners' Cup,cup,observed,european,club,,,UEFA,observed,1963-64,1998-99
+UEFA_SUPER_CUP,Super Cup,UEFA Super Cup,preseason_trophy,observed,european,club,,,UEFA,observed,1991-92,
+INTERCONTINENTAL_CUP,Inter-cont Cup|Intercontinental Cup,Intercontinental Cup,cup,observed,international,club,,,UEFA and CONMEBOL,observed,1968-69,1999-00
+CLUB_WORLD_CUP,Club World Cup|World Clubs Cup,FIFA Club World Cup,cup,observed,international,club,,,FIFA,observed,1999-00,
+WATNEY_CUP,Watney Cup,Watney Cup (Watney Mann Invitation Cup),preseason_trophy,observed,domestic,club,,,,,1970-71,1973-74
+ANGLO_ITALIAN_CUP,Anglo-Italian Cup,Anglo-Italian Cup,cup,observed,european,club,,,,,1969-70,1995-96
+FOOTBALL_LEAGUE_SUPER_CUP,Screen Sports Super Cup,Football League Super Cup (Screen Sport Super Cup),cup,observed,domestic,club,,,The Football League,observed,1985-86,1985-86
+CENTENARY_TROPHY,Football League Centenary Tournament,Football League Centenary Trophy,cup,observed,domestic,club,,,The Football League,observed,1988-89,1988-89
+LANCASHIRE_CUP,Lancashire Cup,Lancashire Senior Cup,cup,observed,domestic,club,,,Lancashire FA,observed,1879-80,
+FOOTBALL_ALLIANCE,Football Alliance,Football Alliance,league,observed,domestic,club,,,Football Alliance,observed,1889-90,1891-92
+THE_COMBINATION,The Combination,The Combination,league,observed,domestic,club,,,The Combination,observed,1888-89,1910-11
+MANCHESTER_SENIOR_CUP,Manchester Senior Cup,Manchester and District Senior Cup,cup,observed,domestic,club,,,Manchester FA,observed,1884-85,
+FRIENDLY,Friendly,Friendly match,other,observed,domestic,club,,,,not_applicable,1878-79,
+WARTIME_LANCASHIRE_PRINCIPAL,Lancashire Section Principal Tournament,Football League Lancashire Section (Principal Tournament),league,observed,domestic,club,,,The Football League,observed,1915-16,1918-19
+WARTIME_LANCASHIRE_SUBSIDIARY,Lancashire Section Subsidiary Tournament,Football League Lancashire Section (Subsidiary Tournament),league,observed,domestic,club,,,The Football League,observed,1915-16,1918-19
+WARTIME_REGIONAL_LEAGUE,War League Western Division|War League North Regional League|War League North Regional League First Championship,Football League War League (regional),league,observed,domestic,club,,,The Football League,observed,1939-40,1945-46
+WARTIME_LEAGUE_SECOND_CHAMPIONSHIP,War League North Regional League Second Championship,"Football League North, Second Championship",league,observed,domestic,club,,,The Football League,observed,1941-42,1944-45
+WAR_LEAGUE_CUP,War League Cup,Football League War Cup,cup,observed,domestic,club,,,The Football League,observed,1939-40,1940-41

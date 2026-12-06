@@ -1,0 +1,1060 @@
+canonical_player_id,display_name,player_scope,position_group,primary_position,nationality,date_of_birth,mufc_first_season,mufc_last_season,mufc_academy_graduate,player_record_status,match_appearances_in_line_ups
+P00001,Robert Beckett,official,goalkeeper,goalkeeper,England,,1886-87,1886-87,,confirmed,1
+P00002,Thomas Burke,official,midfielder,half_back,Wales,,1886-87,1886-87,,confirmed,1
+P00003,Heber Davies,official,forward,,Wales,,1886-87,1886-87,,confirmed,1
+P00004,Joseph Davies,official,midfielder,centre_half,Wales,1864-07-12,1886-87,1889-90,,confirmed,2
+P00005,Jack Doughty,official,forward,centre_forward,Wales,,1886-87,1891-92,,confirmed,3
+P00006,John Earp,official,midfielder,wing_half,England,,1886-87,1886-87,,confirmed,1
+P00007,James Gotheridge,official,forward,outside_forward,England,1863-04-24,1886-87,1886-87,,confirmed,1
+P00008,Edward Howles,official,midfielder,half_back,England,,1886-87,1886-87,,confirmed,1
+P00009,Aaron Longton,official,midfielder,half_back,England,,1886-87,1886-87,,confirmed,1
+P00010,John Mitchell,official,defender,full_back,England,,1886-87,1890-91,,confirmed,3
+P00011,John Powell,official,defender,full_back,Wales,1859-03-25,1886-87,1890-91,,confirmed,4
+P00012,Thomas Craig,official,forward,,England,,1889-90,1890-91,,confirmed,2
+P00013,Roger Doughty,official,midfielder,wing_half,Wales,,1889-90,1896-97,,confirmed,8
+P00014,Alfred Farman,official,forward,outside_forward,England,1869-04-25,1889-90,1894-95,,confirmed,61
+P00015,Charles E. Harrison,official,goalkeeper,goalkeeper,England,1861-09-25,1889-90,1889-90,,confirmed,1
+P00016,Thomas Hay,official,goalkeeper,goalkeeper,England,,1889-90,1889-90,,confirmed,1
+P00017,George Owen,official,forward,inside_forward,Wales,,1889-90,1889-90,,confirmed,1
+P00018,Jack Owen,official,midfielder,wing_half,Wales,,1889-90,1891-92,,confirmed,6
+P00019,Edgar Wilson,official,forward,inside_forward,England,,1889-90,1889-90,,confirmed,1
+P00020,George Evans,official,forward,centre_forward,England,1864-06-27,1890-91,1890-91,,confirmed,1
+P00021,Robert Milarvie,official,forward,outside_forward,Scotland,,1890-91,1890-91,,confirmed,1
+P00022,Bob Ramsey,official,midfielder,centre_half,Scotland,,1890-91,1890-91,,confirmed,1
+P00023,William Sharpe,official,forward,inside_forward,England,,1890-91,1891-92,,confirmed,2
+P00024,John Slater,official,goalkeeper,goalkeeper,England,,1890-91,1891-92,,confirmed,4
+P00025,Willie Stewart,official,midfielder,half_back,Scotland,1872-02-11,1890-91,1894-95,,confirmed,85
+P00026,Herbert Dale,official,midfielder,half_back,England,,1890-91,1890-91,,confirmed,1
+P00027,John Donnelly,official,forward,,England,,1890-91,1890-91,,confirmed,1
+P00028,Charles Felton,official,midfielder,half_back,England,,1890-91,1890-91,,confirmed,1
+P00029,William Gyves,official,goalkeeper,goalkeeper,England,,1890-91,1890-91,,confirmed,1
+P00030,Thomas O'Shaughnessy,official,forward,,Wales,1872-01-31,1890-91,1890-91,,confirmed,1
+P00031,William Rattigan,official,midfielder,wing_half,England,,1890-91,1890-91,,confirmed,1
+P00032,William Turner,official,forward,centre_forward,England,,1890-91,1890-91,,confirmed,1
+P00033,John Clements,official,defender,full_back,England,1867-11-03,1891-92,1893-94,,confirmed,42
+P00034,Alfred Edge,official,forward,,England,1864-11-05,1891-92,1891-92,,confirmed,3
+P00035,Arthur Henrys,official,midfielder,half_back,England,,1891-92,1892-93,,confirmed,8
+P00036,Robert McFarlane,official,defender,full_back,Scotland,,1891-92,1891-92,,confirmed,3
+P00037,John Sneddon,official,forward,inside_forward,Scotland,,1891-92,1891-92,,confirmed,3
+P00038,Joseph Denman,official,defender,full_back,England,,1891-92,1891-92,,confirmed,1
+P00039,James (1892-1893) Brown,official,defender,full_back,Scotland,,1892-93,1892-93,,confirmed,7
+P00040,Adam Carson,official,forward,inside_forward,Scotland,,1892-93,1892-93,,confirmed,13
+P00041,James Coupar,official,forward,,Scotland,1869-03-03,1892-93,1901-02,,confirmed,34
+P00042,Robert Donaldson,official,forward,,Scotland,1871-08-27,1892-93,1897-98,,confirmed,154
+P00043,Fredrick Erentz,official,defender,full_back,Scotland,1870-06-10,1892-93,1901-02,,confirmed,309
+P00044,William Mathieson,official,forward,outside_forward,Scotland,,1892-93,1893-94,,confirmed,10
+P00045,George Perrins,official,midfielder,wing_half,England,1873-02-24,1892-93,1895-96,,confirmed,102
+P00046,Jimmy Warner,official,goalkeeper,goalkeeper,England,1865-04-15,1892-93,1892-93,,confirmed,23
+P00047,Andrew (1892-1894) Mitchell,official,defender,full_back,Scotland,,1892-93,1893-94,,confirmed,61
+P00048,Billy Hood,official,midfielder,half_back,Scotland,1873-04-11,1892-93,1893-94,,confirmed,38
+P00049,James Hendry,official,forward,outside_forward,Scotland,,1892-93,1892-93,,confirmed,2
+P00050,Joseph Kinloch,official,forward,outside_forward,England,,1892-93,1892-93,,confirmed,1
+P00051,James Colville,official,forward,outside_forward,Scotland,,1892-93,1892-93,,confirmed,10
+P00052,Thomas Fitzsimmons,official,forward,inside_forward,Scotland,1870-10-21,1892-93,1893-94,,confirmed,30
+P00053,John Davies,official,goalkeeper,goalkeeper,England,,1892-93,1892-93,,confirmed,9
+P00054,William Brady,official,forward,inside_forward,Scotland,,1892-93,1892-93,,confirmed,1
+P00055,Joe Cassidy,official,forward,,Scotland,1872-07-17,1892-93,1899-00,,confirmed,174
+P00056,William Davidson,official,midfielder,wing_half,Scotland,,1893-94,1894-95,,confirmed,44
+P00057,Joseph Fall,official,goalkeeper,goalkeeper,England,1872-01-28,1893-94,1893-94,,confirmed,27
+P00058,James McNaught,official,midfielder,centre_half,Scotland,1870-06-08,1893-94,1897-98,,confirmed,163
+P00059,Jack Peden,official,forward,,Ireland,1863-07-12,1893-94,1893-94,,confirmed,32
+P00060,William Thomson,official,forward,inside_forward,Scotland,1868-05-04,1893-94,1893-94,,confirmed,3
+P00061,S Prince,official,forward,outside_forward,England,,1893-94,1893-94,,confirmed,2
+P00062,John Graham,official,forward,centre_forward,Scotland,,1893-94,1893-94,,confirmed,4
+P00063,William Campbell,official,forward,inside_forward,Scotland,1865-10-25,1893-94,1893-94,,confirmed,5
+P00064,Charles Rothwell,official,forward,,England,,1893-94,1896-97,,confirmed,3
+P00065,John Clarkin,official,forward,,Scotland,1872-04-03,1893-94,1895-96,,confirmed,74
+P00066,Samuel Parker,official,forward,,Scotland,,1893-94,1893-94,,confirmed,11
+P00067,"William ""Hugh"" Douglas",official,goalkeeper,goalkeeper,Scotland,,1893-94,1895-96,,confirmed,57
+P00068,John Dow,official,defender,full_back,Scotland,1872-06-17,1893-94,1895-96,,confirmed,50
+P00069,Herbert Stone,official,midfielder,centre_half,England,1873-04-01,1893-94,1894-95,,confirmed,7
+P00070,John McCartney,official,defender,full_back,Scotland,,1894-95,1894-95,,confirmed,20
+P00071,James Peters,official,forward,outside_forward,England,,1894-95,1895-96,,confirmed,50
+P00072,Dick Smith,official,midfielder,half_back,England,,1894-95,1900-01,,confirmed,104
+P00073,George Millar,official,forward,centre_forward,Scotland,,1894-95,1894-95,,confirmed,7
+P00074,David McFetridge,official,defender,full_back,Scotland,1870-02-19,1894-95,1894-95,,confirmed,1
+P00075,James Caine,official,goalkeeper,goalkeeper,England,,1894-95,1894-95,,confirmed,1
+P00076,William Longair,official,midfielder,centre_half,Scotland,1870-07-19,1894-95,1894-95,,confirmed,1
+P00077,John Aitken,official,forward,outside_forward,Scotland,1870-11-11,1895-96,1895-96,,confirmed,2
+P00078,Walter Cartwright,official,midfielder,wing_half,England,,1895-96,1903-04,,confirmed,257
+P00079,David Fitzsimmons,official,midfielder,wing_half,Scotland,1875-02-14,1895-96,1899-00,,confirmed,32
+P00080,William Kennedy,official,forward,inside_forward,Scotland,,1895-96,1896-97,,confirmed,33
+P00081,James Collinson,official,defender,full_back,England,,1895-96,1900-01,,confirmed,72
+P00082,Joseph Ridgway,official,goalkeeper,goalkeeper,England,1873-04-25,1895-96,1897-98,,confirmed,17
+P00083,Robert Stephenson,official,forward,,Ireland,1875-09-10,1895-96,1896-97,,confirmed,2
+P00084,James Vance,official,forward,,Scotland,1876-02-24,1895-96,1896-97,,confirmed,11
+P00085,John Whitney,official,defender,full_back,England,,1895-96,1900-01,,confirmed,3
+P00086,Walter Whittaker,official,goalkeeper,goalkeeper,England,1878-09-20,1895-96,1895-96,,confirmed,3
+P00087,Harry Stafford,official,defender,full_back,England,1869-11-29,1895-96,1902-03,,confirmed,200
+P00088,Rimmer Brown,official,forward,centre_forward,England,,1896-97,1896-97,,confirmed,7
+P00089,Willie Bryant,official,forward,outside_forward,England,,1896-97,1899-00,,confirmed,126
+P00090,Levi Draycott,official,midfielder,wing_half,England,1869-02-15,1896-97,1898-99,,confirmed,94
+P00091,Ceaser Jenkyns,official,midfielder,centre_half,Wales,1866-08-24,1896-97,1897-98,,confirmed,47
+P00092,Joseph Wetherell,official,goalkeeper,goalkeeper,England,,1896-97,1896-97,,confirmed,2
+P00093,Frank Barrett,official,goalkeeper,goalkeeper,Scotland,1872-08-02,1896-97,1899-00,,confirmed,136
+P00094,Matthew Gillespie,official,forward,inside_forward,Scotland,1869-12-24,1896-97,1899-00,,confirmed,88
+P00095,Henry Boyd,official,forward,centre_forward,Scotland,1868-05-06,1896-97,1898-99,,confirmed,60
+P00096,William Morgan,official,midfielder,half_back,England,,1896-97,1902-03,,confirmed,152
+P00097,William Dunn,official,forward,,England,1877-07-01,1897-98,1897-98,,confirmed,13
+P00098,Frank Wedge,official,forward,inside_forward,England,1876-07-28,1897-98,1897-98,,confirmed,2
+P00099,James Carman,official,forward,inside_forward,England,,1897-98,1897-98,,confirmed,4
+P00100,Harry Erentz,official,defender,full_back,Scotland,1874-09-17,1897-98,1897-98,,confirmed,9
+P00101,Owen Jones,official,forward,,Wales,,1898-99,1898-99,,confirmed,3
+P00102,James Cairns,official,forward,outside_forward,Scotland,,1898-99,1898-99,,confirmed,1
+P00103,Bob Turner,official,defender,,England,,1898-99,1898-99,,confirmed,2
+P00104,William (1898-1899) Owen,official,forward,outside_forward,Wales,,1898-99,1898-99,,confirmed,1
+P00105,William Brooks,official,forward,centre_forward,England,,1898-99,1898-99,,confirmed,3
+P00106,John Turner,official,midfielder,centre_half,England,,1898-99,1902-03,,confirmed,4
+P00107,John Cunningham,official,forward,,Scotland,,1898-99,1898-99,,confirmed,17
+P00108,James Connachan,official,forward,,Scotland,1876-08-11,1898-99,1898-99,,confirmed,4
+P00109,Frank Pepper,official,midfielder,centre_half,England,,1898-99,1898-99,,confirmed,8
+P00110,Robert Walker,official,midfielder,centre_half,Scotland,,1898-99,1898-99,,confirmed,2
+P00111,John Gourlay,official,midfielder,centre_half,Scotland,1876-04-13,1898-99,1898-99,,confirmed,1
+P00112,Bogie Roberts,official,forward,outside_forward,England,,1898-99,1899-00,,confirmed,10
+P00113,James Hopkins,official,forward,inside_forward,England,,1898-99,1898-99,,confirmed,1
+P00114,Neddy Lee,official,forward,centre_forward,England,,1898-99,1899-00,,confirmed,11
+P00115,William Griffiths,official,midfielder,centre_half,England,1876-04-16,1898-99,1904-05,,confirmed,175
+P00116,George Radcliffe,official,forward,outside_forward,England,,1898-99,1898-99,,confirmed,1
+P00117,Alfred Ambler,official,forward,,England,1879-07-01,1899-00,1899-00,,confirmed,9
+P00118,William Jackson,official,forward,inside_forward,Wales,1876-01-27,1899-00,1900-01,,confirmed,64
+P00119,James (1899-1900) Bain,official,forward,centre_forward,Scotland,,1899-00,1899-00,,confirmed,2
+P00120,Joseph Clark,official,forward,inside_forward,Scotland,,1899-00,1899-00,,confirmed,8
+P00121,Thomas Sawyer,official,forward,outside_forward,England,1870-11-12,1899-00,1900-01,,confirmed,6
+P00122,Peter Blackmore,official,forward,centre_forward,England,,1899-00,1899-00,,confirmed,2
+P00123,Robert Parkinson,official,forward,centre_forward,England,1873-04-27,1899-00,1899-00,,confirmed,15
+P00124,Joseph Heathcote,official,forward,,England,1879-02-23,1899-00,1901-02,,confirmed,8
+P00125,Gilbert Godsmark,official,forward,inside_forward,England,,1899-00,1899-00,,confirmed,9
+P00126,George Foley,official,forward,,England,,1899-00,1899-00,,confirmed,7
+P00127,Thomas Leigh,official,forward,centre_forward,England,1875-02-02,1899-00,1900-01,,confirmed,46
+P00128,Jack Grundy,official,forward,outside_forward,England,,1899-00,1900-01,,confirmed,11
+P00129,John Edward Holt,official,forward,outside_forward,England,,1899-00,1899-00,,confirmed,1
+P00130,James Garvey,official,goalkeeper,goalkeeper,England,,1900-01,1900-01,,confirmed,6
+P00131,Reg Lawson,official,forward,inside_forward,England,,1900-01,1900-01,,confirmed,3
+P00132,Alfred Schofield,official,forward,outside_forward,England,1876-07-16,1900-01,1906-07,,confirmed,179
+P00133,Jimmy Whitehouse,official,goalkeeper,goalkeeper,England,1873-04-09,1900-01,1902-03,,confirmed,64
+P00134,James Fisher,official,forward,outside_forward,Scotland,1876-12-23,1900-01,1901-02,,confirmed,46
+P00135,Wilson Greenwood,official,forward,outside_forward,England,,1900-01,1900-01,,confirmed,3
+P00136,Hugh Morgan,official,forward,inside_forward,Scotland,1876-08-01,1900-01,1900-01,,confirmed,23
+P00137,William Booth,official,forward,outside_forward,England,,1900-01,1900-01,,confirmed,2
+P00138,Vince Hayes,official,forward,inside_forward,England,1879-03-24,1900-01,1910-11,,confirmed,128
+P00139,"Samuel ""Sam"" Johnson",official,forward,inside_forward,England,,1900-01,1900-01,,confirmed,1
+P00140,Hubert Lappin,official,forward,inside_forward,England,1869-01-16,1900-01,1902-03,,confirmed,27
+P00141,Jack Banks,official,midfielder,wing_half,England,1875-06-14,1901-02,1902-03,,confirmed,44
+P00142,Stephen Preston,official,forward,centre_forward,England,,1901-02,1902-03,true,confirmed,34
+P00143,Bill Williams,official,forward,inside_forward,England,1874-01-01,1901-02,1901-02,,confirmed,4
+P00144,William Smith,official,forward,inside_forward,England,,1901-02,1901-02,,confirmed,17
+P00145,Sandy Higgins,official,midfielder,half_back,England,,1901-02,1901-02,,confirmed,10
+P00146,Billy Richards,official,forward,centre_forward,England,1874-10-06,1901-02,1901-02,,confirmed,9
+P00147,James Saunders,official,goalkeeper,goalkeeper,England,,1901-02,1902-03,,confirmed,13
+P00148,James Higson,official,forward,inside_forward,England,,1901-02,1901-02,,confirmed,5
+P00149,George O'Brien,official,forward,outside_forward,England,,1901-02,1901-02,true,confirmed,1
+P00150,Daniel Hurst,official,forward,,England,1876-10-02,1902-03,1902-03,,confirmed,21
+P00151,Jack Peddie,official,forward,,Scotland,1876-03-03,1902-03,1906-07,,confirmed,121
+P00152,Dick Pegg,official,forward,,England,,1902-03,1903-04,,confirmed,51
+P00153,Thomas Read,official,defender,full_back,England,,1902-03,1903-04,,confirmed,42
+P00154,Charles Richards,official,forward,,England,1875-08-09,1902-03,1902-03,,confirmed,11
+P00155,Frederick Williams,official,forward,,England,,1902-03,1902-03,,confirmed,10
+P00156,William Bunce,official,defender,full_back,England,,1902-03,1902-03,,confirmed,2
+P00157,Arthur Beadsworth,official,forward,,England,,1902-03,1902-03,,confirmed,12
+P00158,Herbert Birchenough,official,goalkeeper,goalkeeper,England,1874-09-21,1902-03,1902-03,,confirmed,30
+P00159,Herbert Rothwell,official,defender,full_back,England,1877-02-28,1902-03,1902-03,,confirmed,28
+P00160,William Ball,official,midfielder,half_back,England,1876-04-11,1902-03,1902-03,,confirmed,4
+P00161,Alex Downie,official,midfielder,half_back,Scotland,1876-10-08,1902-03,1909-10,,confirmed,191
+P00162,Lawrence Smith,official,forward,,England,,1902-03,1902-03,,confirmed,10
+P00163,Thomas Morrison,official,forward,,Ireland,1874-12-16,1902-03,1903-04,,confirmed,36
+P00164,Alex Bell,official,midfielder,half_back,Scotland,1882-10-20,1902-03,1912-13,,confirmed,309
+P00165,Ernest Street,official,forward,,England,,1902-03,1902-03,,confirmed,3
+P00166,Thomas Arkesden,official,forward,,England,,1902-03,1905-06,,confirmed,79
+P00167,John Christie,official,defender,full_back,Scotland,1881-02-08,1902-03,1902-03,,confirmed,1
+P00168,Arthur Marshall,official,defender,full_back,England,,1902-03,1902-03,,confirmed,6
+P00169,John Fitchett,official,defender,full_back,England,,1902-03,1904-05,,confirmed,18
+P00170,Harry Cleaver,official,forward,,England,,1902-03,1902-03,,confirmed,1
+P00171,Robert Bonthron,official,defender,full_back,Scotland,1880-07-14,1903-04,1906-07,,confirmed,134
+P00172,Ralph Gaudie,official,forward,,England,,1903-04,1903-04,,confirmed,8
+P00173,"William ""John"" McCartney",official,forward,,Scotland,,1903-04,1903-04,,confirmed,13
+P00174,John Sutcliffe,official,goalkeeper,goalkeeper,England,1868-04-14,1903-04,1903-04,,confirmed,28
+P00175,Alex Robertson,official,midfielder,half_back,Scotland,,1903-04,1905-06,,confirmed,35
+P00176,Sandy Robertson,official,forward,,Scotland,,1903-04,1904-05,,confirmed,34
+P00177,Thomas Robertson,official,forward,,Scotland,1876-10-17,1903-04,1903-04,,confirmed,3
+P00178,Thomas Blackstock,official,defender,full_back,Scotland,,1903-04,1906-07,,confirmed,38
+P00179,William Grassam,official,forward,,Scotland,1878-11-20,1903-04,1904-05,,confirmed,37
+P00180,Harry Moger,official,goalkeeper,goalkeeper,England,1879-09-03,1903-04,1911-12,,confirmed,266
+P00181,Dick Duckworth,official,midfielder,half_back,England,1882-09-14,1903-04,1913-14,,confirmed,254
+P00182,"Henry ""Harry"" Wilkinson",official,forward,,England,,1903-04,1903-04,true,confirmed,9
+P00183,Hugh Kerr,official,forward,,Scotland,1881-01-23,1903-04,1903-04,,confirmed,2
+P00184,Proctor Hall,official,forward,,England,1882-12-26,1903-04,1903-04,,confirmed,8
+P00185,Joseph Schofield,official,forward,,England,,1903-04,1903-04,,confirmed,2
+P00186,George Lyons,official,forward,,England,1884-03-31,1903-04,1905-06,,confirmed,5
+P00187,Charlie Roberts,official,midfielder,half_back,England,1883-04-06,1903-04,1912-13,,confirmed,302
+P00188,William Hartwell,official,forward,,England,,1903-04,1904-05,,confirmed,4
+P00189,Jack Allan,official,forward,,England,1883-01-16,1904-05,1906-07,,confirmed,36
+P00190,Charles Mackie,official,forward,,Scotland,1880-05-09,1904-05,1904-05,,confirmed,7
+P00191,Henry Williams,official,forward,,England,,1904-05,1907-08,,confirmed,37
+P00192,Clem Beddow,official,forward,,England,,1904-05,1906-07,,confirmed,34
+P00193,Richard Wombwell,official,forward,,England,,1904-05,1906-07,,confirmed,51
+P00194,Robert Valentine,official,goalkeeper,goalkeeper,England,1877-12-21,1904-05,1905-06,,confirmed,10
+P00195,Richard Holden,official,defender,full_back,England,1885-06-12,1904-05,1912-13,,confirmed,117
+P00196,Jack Picken,official,forward,,Scotland,1880-06-07,1905-06,1910-11,,confirmed,122
+P00197,Charles Sagar,official,forward,,England,1878-03-28,1905-06,1906-07,,confirmed,33
+P00198,Archibald Montgomery,official,goalkeeper,goalkeeper,Scotland,1873-01-27,1905-06,1905-06,,confirmed,3
+P00199,James Dyer,official,forward,,England,1883-08-24,1905-06,1905-06,,confirmed,1
+P00200,Bernard Donaghy,official,forward,,Ireland,1882-12-23,1905-06,1905-06,,confirmed,3
+P00201,George Wall,official,forward,,England,1885-02-20,1905-06,1914-15,,confirmed,319
+P00202,Horace Blew,official,defender,full_back,Wales,,1905-06,1905-06,,confirmed,1
+P00203,William Yates,official,forward,,England,,1906-07,1906-07,,confirmed,3
+P00204,Franklin Buckley,official,midfielder,half_back,England,1882-11-09,1906-07,1906-07,,confirmed,3
+P00205,Arthur Young,official,midfielder,,Scotland,,1906-07,1906-07,,confirmed,2
+P00206,William Berry,official,forward,,England,1879-04-22,1906-07,1908-09,,confirmed,14
+P00207,Alexander Menzies,official,forward,,Scotland,1882-11-25,1906-07,1907-08,,confirmed,25
+P00208,James Bannister,official,forward,,England,1880-09-20,1906-07,1909-10,,confirmed,63
+P00209,Herbert Burgess,official,defender,full_back,England,1883-02-25,1906-07,1909-10,,confirmed,54
+P00210,Billy Meredith,official,forward,,Wales,1874-07-30,1906-07,1920-21,,confirmed,335
+P00211,Sandy Turnbull,official,forward,,Scotland,1884-07-30,1906-07,1914-15,,confirmed,247
+P00212,Joseph Williams,official,forward,,England,,1906-07,1906-07,,confirmed,3
+P00213,Ernest Thomson,official,midfielder,half_back,England,,1907-08,1908-09,,confirmed,4
+P00214,Jimmy Turnbull,official,forward,,Scotland,1884-05-23,1907-08,1909-10,,confirmed,78
+P00215,George Stacey,official,defender,full_back,England,1881-12-09,1907-08,1914-15,,confirmed,270
+P00216,John McGillivray,official,midfielder,half_back,England,1886-03-07,1907-08,1908-09,true,confirmed,4
+P00217,Kerr Whiteside,official,midfielder,half_back,Scotland,1884-09-17,1907-08,1907-08,,confirmed,1
+P00218,Thomas Wilson,official,forward,,England,1877-10-20,1907-08,1907-08,,confirmed,1
+P00219,Herbert Broomfield,official,goalkeeper,goalkeeper,England,1878-12-11,1907-08,1907-08,,confirmed,9
+P00220,Edward Dalton,official,defender,full_back,England,,1907-08,1907-08,true,confirmed,1
+P00221,Harold Halse,official,forward,,England,1886-01-01,1907-08,1911-12,,confirmed,125
+P00222,Aaron Hulme,official,defender,full_back,England,,1907-08,1908-09,,confirmed,4
+P00223,David Christie,official,forward,,Scotland,,1908-09,1908-09,,confirmed,2
+P00224,Harold Hardman,official,forward,,England,1882-04-04,1908-09,1908-09,,confirmed,4
+P00225,Oscar Linkson,official,defender,full_back,England,1888-03-16,1908-09,1912-13,,confirmed,59
+P00226,Thomas Wilcox,official,goalkeeper,goalkeeper,England,,1908-09,1908-09,,confirmed,2
+P00227,Joseph Curry,official,midfielder,half_back,England,,1908-09,1910-11,,confirmed,14
+P00228,George Livingstone,official,forward,,Scotland,1876-05-05,1908-09,1913-14,,confirmed,46
+P00229,Ernest Payne,official,forward,,England,1884-12-23,1908-09,1908-09,,confirmed,2
+P00230,Anthony Donnelly,official,defender,full_back,England,,1908-09,1912-13,,confirmed,37
+P00231,Joseph Ford,official,forward,,England,1886-05-07,1908-09,1909-10,,confirmed,5
+P00232,Jack Quin,official,forward,,Scotland,1890-07-02,1908-09,1909-10,,confirmed,2
+P00233,Sam Blott,official,forward,,England,1886-01-01,1909-10,1912-13,,confirmed,19
+P00234,Elijah Round,official,goalkeeper,goalkeeper,England,,1909-10,1909-10,,confirmed,2
+P00235,Thomas Homer,official,forward,,England,,1909-10,1911-12,,confirmed,25
+P00236,Edward Connor,official,forward,,England,1884-04-19,1909-10,1910-11,,confirmed,15
+P00237,Arthur Whalley,official,midfielder,half_back,England,1886-02-17,1909-10,1919-20,,confirmed,106
+P00238,Arthur Hooper,official,forward,,England,1888-12-05,1909-10,1913-14,,confirmed,7
+P00239,John Sheldon,official,forward,,England,1888-02-11,1910-11,1912-13,,confirmed,26
+P00240,Enoch West,official,forward,,England,1886-03-31,1910-11,1914-15,,confirmed,181
+P00241,Hugh Edmonds,official,goalkeeper,goalkeeper,Scotland,,1910-11,1911-12,,confirmed,51
+P00242,Leslie Hofton,official,defender,full_back,England,1888-03-03,1910-11,1920-21,,confirmed,19
+P00243,James Hodge,official,defender,,Scotland,1891-07-05,1910-11,1919-20,,confirmed,86
+P00244,George Anderson,official,forward,,England,1891-05-25,1911-12,1914-15,,confirmed,86
+P00245,Michael Hamill,official,forward,,Ireland,1885-01-19,1911-12,1913-14,,confirmed,60
+P00246,Patrick McCarthy,official,forward,,Wales,,1911-12,1911-12,,confirmed,1
+P00247,Alfred Capper,official,forward,,England,1892-05-08,1911-12,1911-12,,confirmed,1
+P00248,Thomas Nuttall,official,forward,,England,,1911-12,1912-13,,confirmed,16
+P00249,Ezra Royals,official,goalkeeper,goalkeeper,England,,1911-12,1913-14,,confirmed,7
+P00250,Frank Knowles,official,midfielder,half_back,England,1891-03-19,1911-12,1914-15,,confirmed,47
+P00251,Robert Beale,official,goalkeeper,goalkeeper,England,1884-01-08,1912-13,1914-15,,confirmed,112
+P00252,John Mew,official,goalkeeper,goalkeeper,England,1889-03-30,1912-13,1925-26,,confirmed,199
+P00253,Thomas Gipps,official,midfielder,half_back,England,,1912-13,1914-15,,confirmed,23
+P00254,William Hunter,official,forward,,England,1887-07-28,1912-13,1912-13,,confirmed,3
+P00255,Arthur Cashmore,official,forward,,England,1893-10-30,1913-14,1913-14,,confirmed,3
+P00256,Thomas Chorlton,official,defender,full_back,England,1882-04-04,1913-14,1913-14,,confirmed,4
+P00257,Wilfred Woodcock,official,forward,,England,1892-02-15,1913-14,1919-20,,confirmed,61
+P00258,Joseph Haywood,official,midfielder,half_back,England,,1913-14,1914-15,,confirmed,26
+P00259,James Thomson,official,forward,,Scotland,,1913-14,1913-14,,confirmed,6
+P00260,Arthur Potts,official,forward,,England,1888-05-26,1913-14,1919-20,,confirmed,29
+P00261,John Hodge,official,defender,,Scotland,,1913-14,1914-15,,confirmed,30
+P00262,Robert Roberts,official,defender,full_back,England,1890-01-02,1913-14,1913-14,,confirmed,2
+P00263,Edward Hudson,official,defender,full_back,England,,1913-14,1914-15,,confirmed,11
+P00264,Joseph Norton,official,forward,,England,1891-01-01,1913-14,1914-15,true,confirmed,37
+P00265,George Travers,official,forward,,England,1888-11-04,1913-14,1914-15,,confirmed,21
+P00266,George Hunter,official,midfielder,half_back,England,1885-06-02,1913-14,1914-15,,confirmed,23
+P00267,Jocelyn Rowe,official,defender,full_back,England,1886-01-04,1913-14,1913-14,,confirmed,1
+P00268,Patrick O'Connell,official,midfielder,half_back,Ireland,1887-03-08,1914-15,1914-15,,confirmed,35
+P00269,Sam Cookson,official,midfielder,half_back,Wales,1891-01-17,1914-15,1914-15,,confirmed,13
+P00270,Walter Spratt,official,defender,full_back,England,1889-04-14,1914-15,1919-20,,confirmed,13
+P00271,Arthur Allman,official,defender,full_back,England,1890-12-24,1914-15,1914-15,,confirmed,12
+P00272,Albert Prince,official,forward,,England,1887-11-12,1914-15,1914-15,,confirmed,1
+P00273,James Montgomery,official,midfielder,half_back,England,1890-10-12,1914-15,1920-21,,confirmed,27
+P00274,Clarence Hilditch,official,midfielder,half_back,England,1894-06-02,1919-20,1931-32,,confirmed,322
+P00275,Fred Hopkin,official,forward,,England,1895-09-23,1919-20,1920-21,,confirmed,74
+P00276,Charlie Moore,official,defender,full_back,England,1898-06-03,1919-20,1929-30,,confirmed,328
+P00277,Jack Silcock,official,defender,full_back,England,1898-01-15,1919-20,1933-34,true,confirmed,449
+P00278,Joe Spence,official,forward,,England,1898-12-15,1919-20,1932-33,,confirmed,510
+P00279,Thomas Meehan,official,midfielder,half_back,England,1896-08-01,1919-20,1920-21,,confirmed,53
+P00280,William Toms,official,forward,,Ireland,1895-05-19,1919-20,1920-21,true,confirmed,14
+P00281,John Grimwood,official,midfielder,half_back,England,1898-10-25,1919-20,1926-27,,confirmed,205
+P00282,Frank Hodges,official,forward,,England,1891-01-26,1919-20,1920-21,,confirmed,20
+P00283,Thomas Forster,official,midfielder,half_back,England,,1919-20,1921-22,,confirmed,36
+P00284,George Bissett,official,forward,,Scotland,1896-01-25,1919-20,1921-22,,confirmed,42
+P00285,James Robinson,official,forward,,Ireland,1899-01-08,1919-20,1921-22,,confirmed,21
+P00286,Cyril Barlow,official,defender,full_back,England,1889-01-22,1919-20,1921-22,true,confirmed,30
+P00287,Frank Harris,official,midfielder,half_back,England,1899-12-17,1919-20,1921-22,true,confirmed,49
+P00288,John Prentice,official,forward,,Scotland,1898-10-19,1919-20,1919-20,true,confirmed,1
+P00289,John Williamson,official,midfielder,half_back,England,,1919-20,1919-20,true,confirmed,2
+P00290,George Sapsford,official,forward,,England,1896-03-10,1919-20,1921-22,true,confirmed,53
+P00291,William Goodwin,official,forward,,England,,1920-21,1921-22,,confirmed,7
+P00292,Joseph Myerscough,official,forward,,England,1893-08-08,1920-21,1922-23,,confirmed,34
+P00293,George Schofield,official,forward,,England,1893-08-06,1920-21,1920-21,,confirmed,1
+P00294,Henry Leonard,official,forward,,England,1886-06-13,1920-21,1920-21,,confirmed,10
+P00295,Thomas Miller,official,forward,,Scotland,1890-06-30,1920-21,1920-21,,confirmed,27
+P00296,Edward Partridge,official,forward,,England,1891-02-13,1920-21,1928-29,,confirmed,160
+P00297,William Harrison,official,forward,,England,1886-12-27,1920-21,1921-22,,confirmed,46
+P00298,Alf Steward,official,goalkeeper,goalkeeper,England,1898-12-18,1920-21,1931-32,true,confirmed,326
+P00299,George Albinson,official,midfielder,half_back,England,1897-02-14,1920-21,1920-21,true,confirmed,1
+P00300,Charles Radford,official,defender,full_back,England,1900-03-19,1920-21,1923-24,,confirmed,96
+P00301,Samuel Bennion,official,midfielder,half_back,Wales,1896-09-01,1921-22,1931-32,,confirmed,301
+P00302,Frank Brett,official,defender,full_back,England,1899-03-10,1921-22,1921-22,,confirmed,10
+P00303,Richard Gibson,official,forward,,England,,1921-22,1921-22,,confirmed,12
+P00304,Arthur Lochhead,official,forward,,Scotland,1897-12-08,1921-22,1925-26,,confirmed,153
+P00305,John Scott,official,midfielder,half_back,Scotland,,1921-22,1921-22,,confirmed,24
+P00306,Percy Schofield,official,forward,,England,,1921-22,1921-22,,confirmed,1
+P00307,William Henderson,official,forward,,Scotland,,1921-22,1924-25,,confirmed,36
+P00308,Neil McBain,official,midfielder,half_back,Scotland,1895-11-15,1921-22,1922-23,,confirmed,43
+P00309,John Howarth,official,defender,full_back,England,,1921-22,1921-22,,confirmed,4
+P00310,Walter Taylor,official,forward,,England,1902-01-23,1921-22,1921-22,,confirmed,1
+P00311,George Haslam,official,midfielder,half_back,England,1898-03-23,1921-22,1927-28,,confirmed,27
+P00312,Harry Thomas,official,forward,,Wales,1901-02-28,1921-22,1929-30,,confirmed,135
+P00313,James Pugh,official,defender,full_back,England,,1921-22,1922-23,,confirmed,2
+P00314,John Wood,official,forward,,Scotland,1894-09-17,1922-23,1922-23,,confirmed,16
+P00315,Harry (1922-1923) Williams,official,forward,,England,1898-07-29,1922-23,1922-23,,confirmed,5
+P00316,Frank Barson,official,midfielder,half_back,England,1891-04-10,1922-23,1927-28,,confirmed,152
+P00317,David Lyner,official,forward,,Northern Ireland,1893-01-09,1922-23,1922-23,,confirmed,3
+P00318,William Sarvis,official,forward,,Wales,,1922-23,1922-23,,confirmed,1
+P00319,David Bain,official,forward,,Scotland,1900-08-05,1922-23,1923-24,,confirmed,23
+P00320,Ernest Goldthorpe,official,forward,,England,1898-06-08,1922-23,1924-25,,confirmed,30
+P00321,Herbert Cartman,official,forward,,England,1900-02-28,1922-23,1922-23,,confirmed,3
+P00322,Jack Barber,official,midfielder,half_back,England,1901-01-08,1922-23,1923-24,,confirmed,4
+P00323,Wilfred Lievesley,official,forward,,England,1902-10-06,1922-23,1922-23,,confirmed,3
+P00324,Kenneth MacDonald,official,forward,,Scotland,1898-04-24,1922-23,1923-24,,confirmed,9
+P00325,Frank Mann,official,midfielder,half_back,England,1891-03-17,1922-23,1929-30,,confirmed,197
+P00326,Albert Broome,official,forward,,England,1900-05-30,1922-23,1922-23,,confirmed,1
+P00327,David Ellis,official,forward,,Scotland,1900-03-02,1923-24,1923-24,,confirmed,11
+P00328,Frank McPherson,official,forward,,England,1901-05-14,1923-24,1927-28,,confirmed,175
+P00329,Fredrick Kennedy,official,forward,,England,1902-10-23,1923-24,1924-25,,confirmed,18
+P00330,William Dennis,official,defender,full_back,England,1896-09-21,1923-24,1923-24,,confirmed,3
+P00331,Sidney Tyler,official,defender,full_back,England,1904-12-07,1923-24,1923-24,,confirmed,1
+P00332,Thomas Smith,official,forward,,England,1900-10-18,1923-24,1926-27,,confirmed,90
+P00333,James Miller,official,forward,,Scotland,,1923-24,1923-24,,confirmed,4
+P00334,Sidney Evans,official,forward,,England,,1923-24,1923-24,,confirmed,6
+P00335,Thomas (1924-1937) Jones,official,defender,full_back,Wales,1899-12-06,1924-25,1936-37,,confirmed,200
+P00336,James Hanson,official,forward,,England,1904-11-06,1924-25,1929-30,,confirmed,147
+P00337,Christopher Taylor,official,forward,,England,1899-10-18,1924-25,1929-30,,confirmed,30
+P00338,James (1922-1928) Bain,official,midfielder,half_back,Scotland,1899-02-06,1924-25,1927-28,,confirmed,4
+P00339,Albert Pape,official,forward,,England,1897-06-13,1924-25,1925-26,,confirmed,18
+P00340,Clatworthy Rennox,official,forward,,Scotland,1897-02-25,1924-25,1926-27,,confirmed,68
+P00341,Richard Iddon,official,forward,,England,1901-06-22,1925-26,1926-27,,confirmed,2
+P00342,Charles Hannaford,official,forward,,England,1896-01-08,1925-26,1926-27,,confirmed,12
+P00343,James McCrae,official,midfielder,half_back,Scotland,1894-09-02,1925-26,1925-26,,confirmed,13
+P00344,"John ""Jack"" (1925-1927) Hall",official,forward,,England,,1925-26,1925-26,,confirmed,3
+P00345,Eric Sweeney,official,forward,,England,1903-10-03,1925-26,1929-30,true,confirmed,32
+P00346,Joe Astley,official,defender,full_back,England,,1925-26,1926-27,,confirmed,2
+P00347,William Inglis,official,midfielder,half_back,Scotland,1894-03-02,1925-26,1928-29,,confirmed,14
+P00348,Lancelot Richardson,official,goalkeeper,goalkeeper,England,1899-04-01,1925-26,1928-29,,confirmed,42
+P00349,William Chapman,official,forward,,England,1902-09-21,1926-27,1927-28,,confirmed,26
+P00350,Ronald Haworth,official,forward,,England,1901-03-10,1926-27,1926-27,,confirmed,2
+P00351,"John ""Jack"" Wilson",official,midfielder,half_back,England,1897-03-08,1926-27,1931-32,,confirmed,140
+P00352,Thomas Harris,official,forward,,England,1905-09-18,1926-27,1926-27,,confirmed,4
+P00353,Albert Smith,official,forward,,Scotland,,1926-27,1926-27,,confirmed,5
+P00354,Charlie Ramsden,official,forward,,England,1902-12-12,1927-28,1930-31,,confirmed,16
+P00355,"David ""Rees"" Williams",official,forward,,Wales,,1927-28,1928-29,,confirmed,35
+P00356,William Johnston,official,forward,,Scotland,1901-01-16,1927-28,1931-32,,confirmed,77
+P00357,Hugh McLenahan,official,midfielder,half_back,England,1909-03-23,1927-28,1936-37,,confirmed,116
+P00358,George Nicol,official,forward,,Scotland,1903-12-14,1927-28,1928-29,,confirmed,7
+P00359,William Rawlings,official,forward,,England,1896-01-03,1927-28,1929-30,,confirmed,36
+P00360,Daniel Ferguson,official,forward,,Wales,1903-01-25,1927-28,1927-28,,confirmed,4
+P00361,William Dale,official,defender,full_back,England,1905-02-17,1928-29,1931-32,true,confirmed,68
+P00362,Charles Spencer,official,midfielder,half_back,England,1899-12-04,1928-29,1929-30,,confirmed,48
+P00363,Harry Rowley,official,forward,,England,1904-01-23,1928-29,1936-37,,confirmed,180
+P00364,Arthur Thomson,official,forward,,England,,1928-29,1930-31,,confirmed,5
+P00365,Thomas Reid,official,forward,,Scotland,1905-08-15,1928-29,1932-33,,confirmed,101
+P00366,Thomas Boyle,official,forward,,England,1901-02-27,1928-29,1929-30,,confirmed,17
+P00367,John Thomas Ball,official,forward,,England,1907-09-13,1929-30,1934-35,,confirmed,50
+P00368,George McLachlan,official,forward,,Scotland,1902-09-21,1929-30,1932-33,,confirmed,116
+P00369,Arthur Chesters,official,goalkeeper,goalkeeper,England,1910-02-14,1929-30,1931-32,true,confirmed,9
+P00370,Arthur Warburton,official,forward,,England,1909-09-10,1929-30,1933-34,true,confirmed,39
+P00371,Frank Williams,official,midfielder,half_back,England,,1930-31,1930-31,true,confirmed,3
+P00372,Jack Mellor,official,defender,full_back,England,,1930-31,1936-37,,confirmed,122
+P00373,James Bullock,official,forward,,England,1902-03-25,1930-31,1930-31,,confirmed,10
+P00374,Stanley Gallimore,official,forward,,England,1910-04-14,1930-31,1933-34,true,confirmed,76
+P00375,Thomas Parker,official,midfielder,half_back,England,1906-11-22,1930-31,1931-32,true,confirmed,17
+P00376,George Lydon,official,midfielder,half_back,England,1902-06-24,1930-31,1931-32,,confirmed,3
+P00377,Samuel Hopkinson,official,forward,,England,1902-02-09,1930-31,1933-34,,confirmed,53
+P00378,John Ferguson,official,forward,,England,1902-05-18,1931-32,1931-32,,confirmed,8
+P00379,Herbert Mann,official,forward,,England,1907-12-30,1931-32,1931-32,,confirmed,13
+P00380,Harold Dean,official,forward,,England,,1931-32,1931-32,,confirmed,2
+P00381,Matthew Robinson,official,forward,,England,1907-04-21,1931-32,1931-32,,confirmed,10
+P00382,William Ridding,official,forward,,England,1911-04-04,1931-32,1933-34,,confirmed,44
+P00383,Thomas Manley,official,forward,,England,1912-10-07,1931-32,1938-39,true,confirmed,195
+P00384,Percy Newton,official,midfielder,half_back,England,,1933-34,1933-34,,confirmed,2
+P00385,John Whittle,official,forward,,England,1910-06-29,1931-32,1931-32,true,confirmed,1
+P00386,Ernest Vincent,official,midfielder,half_back,England,1907-10-28,1931-32,1933-34,,confirmed,65
+P00387,Leslie Lievesley,official,midfielder,half_back,England,1911-06-23,1931-32,1931-32,,confirmed,2
+P00388,Louis Page,official,forward,,England,1899-03-27,1931-32,1932-33,,confirmed,12
+P00389,George Fitton,official,forward,,England,1902-05-30,1931-32,1932-33,,confirmed,12
+P00390,John Moody,official,goalkeeper,goalkeeper,England,1903-11-01,1931-32,1932-33,,confirmed,51
+P00391,Arthur Black,official,forward,,Scotland,1907-02-18,1931-32,1933-34,,confirmed,8
+P00392,William McDonald,official,forward,,Scotland,1905-07-09,1931-32,1933-34,,confirmed,27
+P00393,James (1932-1934) Brown,official,forward,,USA,1908-12-31,1932-33,1933-34,,confirmed,41
+P00394,William Chalmers,official,forward,,Scotland,1907-03-05,1932-33,1933-34,,confirmed,35
+P00395,Thomas Frame,official,midfielder,half_back,Scotland,1902-09-05,1932-33,1933-34,,confirmed,52
+P00396,William Todd Stewart,official,forward,,Scotland,1910-04-29,1932-33,1933-34,,confirmed,49
+P00397,Neil Dewar,official,forward,,Scotland,1908-11-11,1932-33,1933-34,,confirmed,36
+P00398,Ernest Hine,official,forward,,England,1901-04-09,1932-33,1934-35,,confirmed,53
+P00399,Andrew (1932-1933) Mitchell,official,forward,,England,1907-04-20,1932-33,1932-33,,confirmed,1
+P00400,Henry Topping,official,defender,full_back,England,1908-10-27,1932-33,1934-35,,confirmed,12
+P00401,Herbert Heywood,official,forward,,England,,1932-33,1933-34,true,confirmed,4
+P00402,Robert Green,official,forward,,England,1912-01-19,1933-34,1933-34,,confirmed,9
+P00403,Charles Hillam,official,goalkeeper,goalkeeper,England,1908-10-06,1933-34,1933-34,,confirmed,8
+P00404,Charles McGillivray,official,forward,,Scotland,1912-12-05,1933-34,1933-34,,confirmed,9
+P00405,George Vose,official,midfielder,half_back,England,1911-10-04,1933-34,1938-39,,confirmed,209
+P00406,Walter McMillen,official,midfielder,half_back,Northern Ireland,1913-11-24,1933-34,1934-35,,confirmed,29
+P00407,"John ""Jack"" (1932-1936) Hall",official,goalkeeper,goalkeeper,England,1912-10-23,1933-34,1935-36,,confirmed,73
+P00408,David Byrne,official,forward,,Republic of Ireland,1906-04-28,1933-34,1933-34,,confirmed,4
+P00409,George Nevin,official,defender,full_back,England,1907-12-16,1933-34,1933-34,,confirmed,5
+P00410,Jack Cape,official,forward,,England,1911-11-16,1933-34,1936-37,,confirmed,60
+P00411,Thomas Manns,official,midfielder,half_back,England,,1933-34,1933-34,,confirmed,2
+P00412,Alfred Ainsworth,official,forward,,England,1913-07-31,1933-34,1933-34,true,confirmed,2
+P00413,Billy Behan,official,goalkeeper,goalkeeper,Republic of Ireland,1911-08-03,1933-34,1933-34,,confirmed,1
+P00414,Jack Griffiths,official,defender,full_back,England,1908-09-15,1933-34,1938-39,,confirmed,173
+P00415,Jack Hacking,official,goalkeeper,goalkeeper,England,1897-12-22,1933-34,1934-35,,confirmed,34
+P00416,William McKay,official,midfielder,half_back,Scotland,1906-07-22,1933-34,1938-39,,confirmed,182
+P00417,William Robertson,official,midfielder,half_back,Scotland,1907-04-20,1933-34,1935-36,,confirmed,50
+P00418,Thomas (1934-1935) Jones,official,forward,,Wales,1909-12-06,1934-35,1934-35,,confirmed,22
+P00419,George Mutch,official,forward,,Scotland,1912-09-21,1934-35,1937-38,,confirmed,120
+P00420,Leonard Langford,official,goalkeeper,goalkeeper,England,1899-05-30,1934-35,1935-36,,confirmed,15
+P00421,William (1934-1937) Owen,official,forward,,England,1906-09-17,1934-35,1935-36,,confirmed,17
+P00422,Thomas Bamford,official,forward,,Wales,1905-09-02,1934-35,1937-38,,confirmed,109
+P00423,William Bryant,official,forward,,England,1913-11-26,1934-35,1938-39,,confirmed,157
+P00424,William Porter,official,defender,full_back,England,,1934-35,1937-38,,confirmed,65
+P00425,William Boyd,official,forward,,Scotland,1905-11-27,1934-35,1934-35,,confirmed,6
+P00426,Jack Breedon,official,goalkeeper,goalkeeper,England,1907-12-29,1935-36,1938-39,,confirmed,35
+P00427,James (1935-1939) Brown,official,midfielder,half_back,Scotland,1906-06-24,1935-36,1938-39,,confirmed,110
+P00428,Reginald Chester,official,forward,,England,1904-11-21,1935-36,1935-36,,confirmed,13
+P00429,Ronald Ferrier,official,forward,,England,1914-04-26,1935-36,1937-38,,confirmed,19
+P00430,Hubert Redwood,official,defender,full_back,England,1913-06-13,1935-36,1938-39,true,confirmed,93
+P00431,David Robbie,official,forward,,Scotland,1899-10-06,1935-36,1935-36,,confirmed,1
+P00432,Jackie Wassall,official,forward,,England,1917-02-11,1935-36,1938-39,true,confirmed,47
+P00433,Benjamin Morton,official,forward,,England,1910-08-28,1935-36,1935-36,,confirmed,1
+P00434,Bert Whalley,official,midfielder,half_back,England,1913-08-06,1935-36,1946-47,,confirmed,38
+P00435,Charles Gardner,official,forward,,England,1913-12-22,1935-36,1936-37,,confirmed,18
+P00436,Thomas Lang,official,forward,,Scotland,1905-04-03,1935-36,1936-37,,confirmed,13
+P00437,Roy John,official,goalkeeper,goalkeeper,Wales,1911-01-29,1936-37,1936-37,,confirmed,15
+P00438,James McClelland,official,forward,,Scotland,1903-05-11,1936-37,1936-37,,confirmed,5
+P00439,William Roughton,official,defender,full_back,England,1909-12-11,1936-37,1938-39,,confirmed,92
+P00440,Ernie Thompson,official,forward,,England,1909-06-21,1936-37,1937-38,,confirmed,3
+P00441,Thomas Breen,official,goalkeeper,goalkeeper,Northern Ireland,1912-04-27,1936-37,1938-39,,confirmed,71
+P00442,Walter Winterbottom,official,midfielder,half_back,England,1913-03-31,1936-37,1937-38,,confirmed,27
+P00443,Reginald Halton,official,forward,,England,1916-07-11,1936-37,1936-37,,confirmed,4
+P00444,Harry Baird,official,forward,,Northern Ireland,1913-08-17,1936-37,1937-38,,confirmed,53
+P00445,William Wrigglesworth,official,forward,,England,1912-11-12,1936-37,1946-47,,confirmed,34
+P00446,George Gladwin,official,midfielder,half_back,England,1907-03-28,1936-37,1938-39,,confirmed,28
+P00447,Robert Murray,official,forward,,Scotland,1915-03-27,1937-38,1937-38,,confirmed,4
+P00448,Johnny Carey,official,defender,full_back,Republic of Ireland,1919-02-23,1937-38,1952-53,true,confirmed,344
+P00449,Jack Rowley,official,forward,,England,1920-10-07,1937-38,1954-55,,confirmed,424
+P00450,Stan Pearson,official,forward,,England,1919-01-11,1937-38,1953-54,true,confirmed,343
+P00451,David (1937-1938) Jones,official,midfielder,half_back,Wales,1914-06-10,1937-38,1937-38,,confirmed,1
+P00452,Robert Savage,official,midfielder,half_back,England,1911-11-30,1937-38,1937-38,,confirmed,5
+P00453,Jack Smith,official,forward,,England,1915-02-17,1937-38,1945-46,,confirmed,41
+P00454,Charles Craven,official,forward,,England,1909-12-02,1938-39,1938-39,,confirmed,11
+P00455,Jack Warner,official,midfielder,half_back,Wales,1911-09-21,1938-39,1949-50,,confirmed,116
+P00456,Jimmy Hanlon,official,forward,,England,1917-10-12,1938-39,1948-49,true,confirmed,69
+P00457,Norman Tapken,official,goalkeeper,goalkeeper,England,1913-02-21,1938-39,1938-39,,confirmed,16
+P00458,Leonard Bradbury,official,forward,,England,,1938-39,1938-39,true,confirmed,2
+P00459,Thomas Dougan,official,forward,,Scotland,1915-11-22,1938-39,1938-39,,confirmed,4
+P00460,Allenby Chilton,official,midfielder,half_back,England,1918-09-06,1945-46,1954-55,,confirmed,391
+P00461,Henry Cockburn,official,midfielder,half_back,England,1921-09-14,1945-46,1954-55,true,confirmed,275
+P00462,Jack Crompton,official,goalkeeper,goalkeeper,England,1921-12-18,1945-46,1955-56,true,confirmed,212
+P00463,John Roach,official,defender,full_back,England,,1945-46,1945-46,true,confirmed,2
+P00464,William Bainbridge,official,forward,,England,1922-03-09,1945-46,1945-46,,confirmed,1
+P00465,Joseph W. Walton,official,midfielder,half_back,England,1925-06-05,1945-46,1947-48,true,confirmed,23
+P00466,Jimmy Delaney,official,forward,,Scotland,1914-09-03,1946-47,1950-51,,confirmed,184
+P00467,William McGlen,official,midfielder,half_back,England,1921-04-27,1946-47,1951-52,true,confirmed,122
+P00468,Charlie Mitten,official,forward,,England,1921-01-17,1946-47,1949-50,true,confirmed,162
+P00469,John Aston Snr,official,defender,full_back,England,1921-09-03,1946-47,1953-54,true,confirmed,284
+P00470,Ronald Burke,official,forward,,England,1921-08-13,1946-47,1948-49,true,confirmed,35
+P00471,Johnny Morris,official,forward,,England,1923-09-27,1946-47,1948-49,true,confirmed,93
+P00472,Clifford Collinson,official,goalkeeper,goalkeeper,England,1920-03-03,1946-47,1946-47,true,confirmed,7
+P00473,Harold Worrall,official,defender,full_back,England,1918-11-19,1946-47,1947-48,,confirmed,6
+P00474,Ted Buckle,official,forward,,England,1924-10-28,1946-47,1949-50,true,confirmed,24
+P00475,William Fielding,official,goalkeeper,goalkeeper,England,1915-06-17,1946-47,1946-47,,confirmed,7
+P00476,Joseph Dale,official,forward,,England,1921-07-03,1947-48,1947-48,,confirmed,2
+P00477,James Pegg,official,goalkeeper,goalkeeper,England,1926-01-04,1947-48,1947-48,true,confirmed,2
+P00478,John Anderson,official,midfielder,half_back,England,1921-10-11,1947-48,1948-49,true,confirmed,40
+P00479,Samuel Lynn,official,midfielder,half_back,England,1920-12-25,1947-48,1949-50,true,confirmed,13
+P00480,Robert Brown,official,goalkeeper,goalkeeper,England,1920-09-06,1947-48,1948-49,true,confirmed,4
+P00481,Thomas Lowrie,official,midfielder,half_back,Scotland,1928-01-14,1947-48,1950-51,,confirmed,14
+P00482,John Ball,official,defender,full_back,England,1925-03-13,1947-48,1949-50,,confirmed,23
+P00483,Laurence Cassidy,official,forward,,England,1923-03-10,1947-48,1951-52,true,confirmed,4
+P00484,John Downie,official,forward,,Scotland,1925-07-19,1948-49,1952-53,,confirmed,116
+P00485,Brian Birch,official,forward,,England,1931-11-18,1949-50,1951-52,true,confirmed,15
+P00486,Thomas Bogan,official,forward,,Scotland,1920-05-18,1949-50,1950-51,,confirmed,33
+P00487,Sonny Feehan,official,goalkeeper,goalkeeper,Republic of Ireland,1926-09-17,1949-50,1949-50,,confirmed,14
+P00488,Ray Wood,official,goalkeeper,goalkeeper,England,1931-06-11,1949-50,1958-59,,confirmed,208
+P00489,Joseph Lancaster,official,goalkeeper,goalkeeper,England,1926-04-28,1949-50,1949-50,true,confirmed,4
+P00490,Frank Clempson,official,forward,,England,1930-05-27,1949-50,1952-53,true,confirmed,15
+P00491,Thomas McNulty,official,defender,full_back,England,1929-12-30,1949-50,1953-54,true,confirmed,60
+P00492,Jeffery Whitefoot,official,midfielder,half_back,England,1933-12-31,1949-50,1955-56,true,confirmed,95
+P00493,Reg Allen,official,goalkeeper,goalkeeper,England,1919-05-03,1950-51,1952-53,,confirmed,80
+P00494,Edward McIlvenny,official,midfielder,half_back,USA,1924-10-21,1950-51,1950-51,,confirmed,2
+P00495,Thomas Gibson,official,midfielder,half_back,England,1929-05-12,1950-51,1954-55,true,confirmed,115
+P00496,Harry McShane,official,forward,,Scotland,1920-04-08,1950-51,1953-54,,confirmed,57
+P00497,Mark Jones,official,midfielder,half_back,England,1933-06-15,1950-51,1957-58,true,confirmed,121
+P00498,William Redman,official,defender,full_back,England,1928-01-29,1950-51,1953-54,true,confirmed,38
+P00499,Clifford Birkett,official,forward,,England,1933-09-17,1950-51,1950-51,true,confirmed,13
+P00500,"James ""Ernie"" Bond",official,forward,,England,1929-05-04,1951-52,1952-53,,confirmed,21
+P00501,Johnny Berry,official,forward,,England,1926-06-01,1951-52,1957-58,,confirmed,276
+P00502,John Walton,official,forward,,England,1928-03-21,1951-52,1951-52,,confirmed,2
+P00503,Jackie Blanchflower,official,midfielder,half_back,Northern Ireland,1933-03-07,1951-52,1957-58,true,confirmed,117
+P00504,Roger Byrne,official,defender,full_back,England,1929-09-08,1951-52,1957-58,true,confirmed,280
+P00505,"John ""Jackie"" Scott",official,forward,,England,1933-12-22,1952-53,1955-56,true,confirmed,3
+P00506,Edward Lewis,official,forward,,England,1935-01-03,1952-53,1955-56,true,confirmed,24
+P00507,John Doherty,official,forward,,England,1935-03-12,1952-53,1957-58,true,confirmed,26
+P00508,David Pegg,official,forward,,England,1935-09-20,1952-53,1957-58,true,confirmed,150
+P00509,William Foulkes,official,defender,,England,1932-01-05,1952-53,1969-70,true,confirmed,688
+P00510,Tommy Taylor,official,forward,,England,1932-01-29,1952-53,1957-58,,confirmed,191
+P00511,Duncan Edwards,official,midfielder,half_back,England,1936-10-01,1952-53,1957-58,true,confirmed,177
+P00512,Les Olive,official,goalkeeper,goalkeeper,England,1928-04-27,1952-53,1952-53,true,confirmed,2
+P00513,Dennis Viollet,official,forward,,England,1933-09-20,1952-53,1961-62,true,confirmed,293
+P00514,Colin Webster,official,forward,,Wales,1932-07-17,1953-54,1958-59,,confirmed,79
+P00515,Noel McFarlane,official,forward,,Republic of Ireland,1934-12-20,1953-54,1953-54,true,confirmed,1
+P00516,Ian Greaves,official,defender,full_back,England,1932-05-26,1954-55,1959-60,,confirmed,75
+P00517,Patrick Kennedy,official,defender,full_back,Republic of Ireland,1934-10-09,1954-55,1954-55,true,confirmed,1
+P00518,Frederick Goodwin,official,midfielder,half_back,England,1933-06-28,1954-55,1959-60,true,confirmed,107
+P00519,Albert Scanlon,official,forward,,England,1935-10-10,1954-55,1960-61,true,confirmed,127
+P00520,Geoff Bent,official,defender,full_back,England,1932-09-27,1954-55,1956-57,true,confirmed,12
+P00521,William Whelan,official,forward,,Republic of Ireland,1935-04-01,1954-55,1957-58,true,confirmed,98
+P00522,Walter Whitehurst,official,midfielder,half_back,England,1934-06-07,1955-56,1955-56,true,confirmed,1
+P00523,Wilf McGuinness,official,midfielder,half_back,England,1937-10-25,1955-56,1959-60,true,confirmed,85
+P00524,Eddie Colman,official,midfielder,half_back,England,1936-11-01,1955-56,1957-58,true,confirmed,108
+P00525,Ronnie Cope,official,midfielder,half_back,England,1934-10-05,1956-57,1960-61,true,confirmed,106
+P00526,Bobby Charlton,official,forward,,England,1937-10-11,1956-57,1972-73,true,confirmed,758
+P00527,David Gaskell,official,goalkeeper,goalkeeper,England,1940-10-05,1956-57,1966-67,true,confirmed,120
+P00528,Anthony Hawksworth,official,goalkeeper,goalkeeper,England,1938-01-15,1956-57,1956-57,true,confirmed,1
+P00529,Gordon Clayton,official,goalkeeper,goalkeeper,England,1936-11-03,1956-57,1956-57,true,confirmed,2
+P00530,Alex Dawson,official,forward,,Scotland,1940-02-21,1956-57,1961-62,true,confirmed,93
+P00531,Ernest Jones,official,defender,full_back,England,1937-11-30,1957-58,1957-58,true,confirmed,1
+P00532,Harry Gregg,official,goalkeeper,goalkeeper,Northern Ireland,1932-10-27,1957-58,1966-67,,confirmed,247
+P00533,Kenny Morgans,official,forward,,Wales,1939-03-16,1957-58,1960-61,true,confirmed,23
+P00534,Shay Brennan,official,defender,full_back,Republic of Ireland,1937-05-06,1957-58,1969-70,true,confirmed,359
+P00535,Stan Crowther,official,midfielder,half_back,England,1935-09-03,1957-58,1958-59,,confirmed,20
+P00536,Mark Pearson,official,forward,,England,1939-10-28,1957-58,1962-63,true,confirmed,80
+P00537,Ernie Taylor,official,forward,,England,1925-09-02,1957-58,1958-59,,confirmed,30
+P00538,Robert Harrop,official,midfielder,half_back,England,1936-08-25,1957-58,1958-59,true,confirmed,11
+P00539,Thomas Heron,official,forward,,Scotland,1936-03-31,1957-58,1960-61,,confirmed,3
+P00540,Albert Quixall,official,forward,,England,1933-08-09,1958-59,1963-64,,confirmed,184
+P00541,Warren Bradley,official,forward,,England,1933-06-20,1958-59,1961-62,true,confirmed,67
+P00542,Joseph Carolan,official,defender,full_back,Republic of Ireland,1937-09-08,1958-59,1960-61,true,confirmed,71
+P00543,Reg Hunter,official,forward,,Wales,1938-10-25,1958-59,1958-59,true,confirmed,1
+P00544,Johnny Giles,official,forward,,Republic of Ireland,1940-11-06,1959-60,1963-64,true,confirmed,115
+P00545,Maurice Setters,official,midfielder,half_back,England,1936-12-16,1959-60,1964-65,,confirmed,194
+P00546,Norbert Lawton,official,midfielder,half_back,England,1940-03-25,1959-60,1962-63,true,confirmed,44
+P00547,Frank Haydock,official,midfielder,half_back,England,1940-11-29,1960-61,1962-63,true,confirmed,6
+P00548,Jimmy Nicholson,official,midfielder,half_back,Northern Ireland,1943-02-27,1960-61,1962-63,true,confirmed,68
+P00549,Ian Moir,official,forward,,Scotland,1943-06-30,1960-61,1964-65,true,confirmed,45
+P00550,Nobby Stiles,official,midfielder,half_back,England,1942-05-18,1960-61,1970-71,true,confirmed,395
+P00551,Tony Dunne,official,defender,full_back,Republic of Ireland,1941-07-24,1960-61,1972-73,,confirmed,535
+P00552,Harold Bratt,official,midfielder,half_back,England,1939-10-08,1960-61,1960-61,true,confirmed,1
+P00553,Noel Cantwell,official,defender,full_back,Republic of Ireland,1932-02-28,1960-61,1966-67,,confirmed,146
+P00554,Ronnie Briggs,official,goalkeeper,goalkeeper,Northern Ireland,1943-03-29,1960-61,1961-62,true,confirmed,11
+P00555,Michael Pinner,official,goalkeeper,goalkeeper,England,1934-02-16,1960-61,1960-61,,confirmed,4
+P00556,David Herd,official,forward,,Scotland,1934-04-15,1961-62,1967-68,,confirmed,265
+P00557,Samuel McMillan,official,forward,,Northern Ireland,1941-09-29,1961-62,1962-63,true,confirmed,15
+P00558,Phillip Chisnall,official,forward,,England,1942-10-27,1961-62,1963-64,true,confirmed,47
+P00559,Denis Law,official,forward,,Scotland,1940-02-24,1962-63,1972-73,,confirmed,404
+P00560,Pat Crerand,official,midfielder,half_back,Scotland,1939-02-19,1962-63,1970-71,,confirmed,397
+P00561,Dennis Walker,official,forward,,England,1944-10-26,1962-63,1962-63,true,confirmed,1
+P00562,David Sadler,official,,,England,1946-02-05,1963-64,1973-74,true,confirmed,335
+P00563,George Best,official,forward,,Northern Ireland,1946-05-22,1963-64,1973-74,true,confirmed,470
+P00564,Graham Moore,official,forward,,Wales,1941-03-07,1963-64,1963-64,,confirmed,19
+P00565,William Anderson,official,forward,,England,1947-01-24,1963-64,1966-67,true,confirmed,13
+P00566,Wilfred Tranter,official,midfielder,half_back,England,1945-03-05,1963-64,1963-64,true,confirmed,1
+P00567,John Connelly,official,forward,,England,1938-07-18,1964-65,1966-67,,confirmed,113
+P00568,Patrick Dunne,official,goalkeeper,goalkeeper,Republic of Ireland,1943-02-09,1964-65,1966-67,,confirmed,67
+P00569,Albert Kinsey,official,forward,,England,1945-09-19,1964-65,1964-65,true,confirmed,1
+P00570,John Fitzpatrick,official,defender,,Scotland,1946-08-18,1964-65,1972-73,true,confirmed,147
+P00571,John Aston Jnr,official,forward,,England,1947-06-28,1964-65,1971-72,true,confirmed,187
+P00572,Bobby Noble,official,defender,full_back,England,1945-12-18,1965-66,1966-67,true,confirmed,33
+P00573,Jimmy Ryan,official,forward,,Scotland,1945-05-12,1965-66,1969-70,true,confirmed,27
+P00574,Alex Stepney,official,goalkeeper,goalkeeper,England,1942-09-18,1966-67,1977-78,,confirmed,539
+P00575,Brian Kidd,official,forward,,England,1949-05-29,1967-68,1973-74,true,confirmed,266
+P00576,Francis Burns,official,defender,,Scotland,1948-10-17,1967-68,1971-72,true,confirmed,156
+P00577,Frank Kopel,official,defender,full_back,Scotland,1949-03-28,1967-68,1968-69,true,confirmed,12
+P00578,Alan Gowling,official,forward,,England,1949-03-16,1967-68,1971-72,true,confirmed,87
+P00579,Jimmy Rimmer,official,goalkeeper,goalkeeper,England,1948-02-10,1967-68,1972-73,true,confirmed,46
+P00580,Willie Morgan,official,forward,,Scotland,1944-10-02,1968-69,1974-75,,confirmed,296
+P00581,Carlo Sartori,official,midfielder,,Italy,1948-02-10,1968-69,1971-72,true,confirmed,56
+P00582,Steve James,official,midfielder,half_back,England,1949-11-29,1968-69,1974-75,true,confirmed,161
+P00583,Don Givens,official,forward,,Republic of Ireland,1949-08-09,1969-70,1969-70,true,confirmed,9
+P00584,Paul Edwards,official,defender,,England,1947-10-07,1969-70,1972-73,true,confirmed,68
+P00585,Ian Ure,official,defender,,Scotland,1939-12-07,1969-70,1970-71,,confirmed,65
+P00586,Tony Young,official,forward,,England,1952-12-24,1970-71,1975-76,true,confirmed,97
+P00587,Willie Watson,official,defender,full_back,Scotland,1949-12-04,1970-71,1972-73,true,confirmed,14
+P00588,Ian Donald,official,defender,full_back,Scotland,1951-11-28,1970-71,1972-73,true,confirmed,6
+P00589,Tommy O'Neil,official,defender,full_back,England,1952-10-25,1970-71,1972-73,true,confirmed,68
+P00590,Sammy McIlroy,official,midfielder,,Northern Ireland,1954-08-02,1971-72,1981-82,true,confirmed,419
+P00591,Martin Buchan,official,defender,,Scotland,1949-03-06,1971-72,1982-83,,confirmed,456
+P00592,Ian Storey-Moore,official,forward,,England,1945-01-17,1971-72,1973-74,,confirmed,43
+P00593,Patrick Connaughton,official,goalkeeper,goalkeeper,England,1949-09-23,1971-72,1971-72,true,confirmed,3
+P00594,Wyn Davies,official,forward,,Wales,1942-03-20,1972-73,1972-73,,confirmed,17
+P00595,Ted MacDougall,official,forward,,Scotland,1947-01-08,1972-73,1972-73,,confirmed,18
+P00596,Alex Forsyth,official,defender,full_back,Scotland,1952-02-05,1972-73,1977-78,,confirmed,119
+P00597,George Graham,official,midfielder,,Scotland,1944-11-30,1972-73,1974-75,,confirmed,46
+P00598,Jim Holton,official,defender,,Scotland,1951-04-11,1972-73,1974-75,,confirmed,69
+P00599,Lou Macari,official,forward,,Scotland,1949-06-07,1972-73,1983-84,,confirmed,401
+P00600,Mick Martin,official,midfielder,,Republic of Ireland,1951-07-09,1972-73,1974-75,,confirmed,43
+P00601,Trevor Anderson,official,forward,,Northern Ireland,1951-03-03,1972-73,1973-74,,confirmed,19
+P00602,Peter Fletcher,official,forward,,England,1953-12-02,1972-73,1973-74,true,confirmed,7
+P00603,Arnie Sidebottom,official,midfielder,half_back,England,1954-04-01,1972-73,1974-75,true,confirmed,20
+P00604,Gerry Daly,official,midfielder,,Republic of Ireland,1954-04-30,1973-74,1976-77,,confirmed,142
+P00605,Brian Greenhoff,official,defender,,England,1953-04-28,1973-74,1978-79,true,confirmed,271
+P00606,George Buchan,official,forward,,Scotland,1950-05-02,1973-74,1973-74,,confirmed,4
+P00607,Clive Griffiths,official,defender,,Wales,1955-01-22,1973-74,1973-74,true,confirmed,7
+P00608,Stewart Houston,official,defender,full_back,Scotland,1949-08-20,1973-74,1979-80,,confirmed,250
+P00609,Paul Bielby,official,forward,,England,1956-11-24,1973-74,1973-74,true,confirmed,4
+P00610,Jim McCalliog,official,midfielder,,Scotland,1946-09-23,1973-74,1974-75,,confirmed,38
+P00611,Stuart Pearson,official,forward,,England,1949-06-21,1974-75,1978-79,,confirmed,180
+P00612,Arthur Albiston,official,defender,full_back,Scotland,1957-07-14,1974-75,1987-88,true,confirmed,485
+P00613,David McCreery,official,midfielder,,Northern Ireland,1957-09-16,1974-75,1978-79,true,confirmed,110
+P00614,Tudor Davies,official,forward,,Wales,1942-05-25,1974-75,1974-75,,confirmed,10
+P00615,Thomas Baldwin,official,midfielder,,England,1945-06-10,1974-75,1974-75,,confirmed,2
+P00616,Paddy Roche,official,goalkeeper,goalkeeper,Republic of Ireland,1951-01-04,1974-75,1981-82,,confirmed,53
+P00617,Steve Coppell,official,forward,,England,1955-07-09,1974-75,1982-83,,confirmed,396
+P00618,Jimmy Nicholl,official,defender,full_back,Northern Ireland,1956-12-28,1974-75,1981-82,true,confirmed,248
+P00619,Thomas Jackson,official,midfielder,,Northern Ireland,1946-11-03,1975-76,1976-77,,confirmed,23
+P00620,Anthony Grimshaw,official,defender,,England,1957-12-08,1975-76,1975-76,true,confirmed,2
+P00621,Gordon Hill,official,forward,,England,1954-04-01,1975-76,1977-78,,confirmed,134
+P00622,James Kelly,official,midfielder,,England,1957-05-02,1975-76,1975-76,true,confirmed,1
+P00623,Peter Coyne,official,forward,,England,1958-11-13,1975-76,1975-76,true,confirmed,2
+P00624,Alan Foggon,official,forward,,England,1950-02-23,1976-77,1976-77,,confirmed,3
+P00625,Steven Paterson,official,defender,,Scotland,1958-04-08,1976-77,1979-80,true,confirmed,10
+P00626,Colin Waldron,official,defender,,England,1948-06-22,1976-77,1976-77,,confirmed,4
+P00627,Chris McGrath,official,midfielder,,Northern Ireland,1954-11-29,1976-77,1980-81,,confirmed,34
+P00628,Jonathan Clark,official,midfielder,,Wales,1958-11-12,1976-77,1976-77,true,confirmed,1
+P00629,Jimmy Greenhoff,official,forward,,England,1946-06-19,1976-77,1980-81,,confirmed,123
+P00630,Ashley Grimes,official,midfielder,,Republic of Ireland,1957-08-02,1977-78,1982-83,,confirmed,107
+P00631,Martyn Rogers,official,defender,,England,1960-01-26,1977-78,1977-78,true,confirmed,1
+P00632,Andy Ritchie,official,forward,,England,1960-11-28,1977-78,1980-81,true,confirmed,42
+P00633,Joe Jordan,official,forward,,Scotland,1951-12-15,1977-78,1980-81,,confirmed,126
+P00634,Gordon McQueen,official,defender,,Scotland,1952-06-26,1977-78,1984-85,,confirmed,229
+P00635,Gary Bailey,official,goalkeeper,goalkeeper,England,1958-08-09,1978-79,1986-87,true,confirmed,375
+P00636,Thomas Sloan,official,midfielder,,Northern Ireland,1959-07-10,1978-79,1980-81,,confirmed,12
+P00637,Mickey Thomas,official,forward,,Wales,1954-07-07,1978-79,1980-81,,confirmed,110
+P00638,Thomas Connell,official,defender,full_back,Northern Ireland,1957-11-25,1978-79,1978-79,,confirmed,2
+P00639,Kevin Moran,official,defender,,Republic of Ireland,1956-04-29,1978-79,1987-88,,confirmed,289
+P00640,Ray Wilkins,official,midfielder,,England,1956-09-14,1979-80,1983-84,,confirmed,194
+P00641,Nikola Jovanovic,official,defender,,Yugoslavia,1952-09-18,1979-80,1980-81,,confirmed,26
+P00642,Mick Duxbury,official,defender,full_back,England,1959-09-01,1980-81,1989-90,true,confirmed,378
+P00643,Scott McGarvey,official,forward,,Scotland,1963-04-22,1980-81,1982-83,true,confirmed,25
+P00644,Garry Birtles,official,forward,,England,1956-07-27,1980-81,1981-82,,confirmed,64
+P00645,Anthony Whelan,official,defender,,Republic of Ireland,1959-11-23,1980-81,1980-81,,confirmed,1
+P00646,John Gidman,official,defender,full_back,England,1954-01-10,1981-82,1985-86,,confirmed,120
+P00647,Frank Stapleton,official,forward,,Republic of Ireland,1956-07-10,1981-82,1986-87,,confirmed,288
+P00648,Remi Moses,official,midfielder,,England,1960-11-14,1981-82,1987-88,,confirmed,199
+P00649,Bryan Robson,official,midfielder,,England,1957-01-11,1981-82,1993-94,,confirmed,461
+P00650,Norman Whiteside,official,forward,,Northern Ireland,1965-05-07,1981-82,1988-89,true,confirmed,274
+P00651,Alan Davies,official,forward,,Wales,1961-12-05,1981-82,1983-84,true,confirmed,10
+P00652,Arnold Muhren,official,midfielder,,Holland,1951-06-02,1982-83,1984-85,,confirmed,98
+P00653,Peter Beardsley,official,forward,,England,1961-01-18,1982-83,1982-83,,confirmed,1
+P00654,Paul McGrath,official,defender,,Republic of Ireland,1959-12-04,1982-83,1988-89,,confirmed,199
+P00655,Jeff Wealands,official,goalkeeper,goalkeeper,England,1951-08-26,1982-83,1983-84,,confirmed,8
+P00656,Laurie Cunningham,official,forward,,England,1956-03-08,1982-83,1982-83,,confirmed,5
+P00657,Arthur Graham,official,forward,,Scotland,1952-10-26,1983-84,1984-85,,confirmed,52
+P00658,Mark Hughes,official,forward,,Wales,1963-11-01,1983-84,1994-95,true,confirmed,467
+P00659,Mark Dempsey,official,midfielder,,England,1964-01-14,1983-84,1985-86,true,confirmed,2
+P00660,Garth Crooks,official,forward,,England,1958-03-10,1983-84,1983-84,,confirmed,7
+P00661,Graeme Hogg,official,defender,,Scotland,1964-06-17,1983-84,1987-88,true,confirmed,110
+P00662,Clayton Blackmore,official,midfielder,,Wales,1964-09-23,1983-84,1992-93,true,confirmed,245
+P00663,Alan Brazil,official,forward,,Scotland,1959-06-15,1984-85,1985-86,,confirmed,41
+P00664,Jesper Olsen,official,forward,,Denmark,1961-03-20,1984-85,1988-89,,confirmed,176
+P00665,Gordon Strachan,official,midfielder,,Scotland,1957-02-09,1984-85,1988-89,,confirmed,201
+P00666,Billy Garton,official,defender,,England,1965-03-15,1984-85,1988-89,true,confirmed,51
+P00667,Stephen Pears,official,goalkeeper,goalkeeper,England,1962-01-22,1984-85,1984-85,true,confirmed,5
+P00668,Peter Barnes,official,forward,,England,1957-06-10,1985-86,1986-87,,confirmed,25
+P00669,Colin Gibson,official,defender,full_back,England,1960-04-06,1985-86,1989-90,,confirmed,95
+P00670,Chris Turner,official,goalkeeper,goalkeeper,England,1958-09-15,1985-86,1987-88,,confirmed,79
+P00671,Nicky Wood,official,forward,,England,1966-01-06,1985-86,1986-87,true,confirmed,4
+P00672,Mark Higgins,official,defender,,England,1958-09-29,1985-86,1985-86,,confirmed,8
+P00673,Terry Gibson,official,forward,,England,1962-12-23,1985-86,1986-87,,confirmed,27
+P00674,Johnny Sivebaek,official,defender,,Denmark,1961-10-25,1985-86,1986-87,,confirmed,34
+P00675,Peter Davenport,official,forward,,England,1961-03-24,1985-86,1988-89,,confirmed,106
+P00676,Gary Walsh,official,goalkeeper,goalkeeper,England,1968-03-21,1986-87,1994-95,true,confirmed,63
+P00677,Liam O'Brien,official,midfielder,,Republic of Ireland,1964-09-05,1986-87,1988-89,,confirmed,36
+P00678,Tony Gill,official,defender,,England,1968-03-06,1986-87,1988-89,true,confirmed,14
+P00679,Viv Anderson,official,defender,full_back,England,1956-07-29,1987-88,1990-91,,confirmed,69
+P00680,Brian McClair,official,forward,,Scotland,1963-12-08,1987-88,1997-98,,confirmed,471
+P00681,Deiniol Graham,official,forward,,Wales,1969-10-04,1987-88,1989-90,true,confirmed,4
+P00682,Steve Bruce,official,defender,,England,1960-12-31,1987-88,1995-96,,confirmed,414
+P00683,Lee A. Martin,official,defender,,England,1968-02-05,1987-88,1993-94,true,confirmed,109
+P00684,Jim Leighton,official,goalkeeper,goalkeeper,Scotland,1958-07-24,1988-89,1990-91,,confirmed,94
+P00685,Russell Beardsmore,official,midfielder,,England,1968-09-28,1988-89,1991-92,true,confirmed,73
+P00686,Lee Sharpe,official,forward,,England,1971-05-27,1988-89,1995-96,,confirmed,263
+P00687,Mark Robins,official,forward,,England,1969-12-22,1988-89,1991-92,true,confirmed,70
+P00688,Mal Donaghy,official,defender,,Northern Ireland,1957-09-13,1988-89,1991-92,,confirmed,119
+P00689,Ralph Milne,official,forward,,Scotland,1961-05-13,1988-89,1989-90,,confirmed,30
+P00690,David Wilson,official,midfielder,,England,1969-03-20,1988-89,1988-89,true,confirmed,6
+P00691,Guiliano Maiorana,official,forward,,England,1969-04-18,1988-89,1989-90,,confirmed,8
+P00692,Derek Brazil,official,defender,,Republic of Ireland,1968-12-14,1988-89,1989-90,true,confirmed,2
+P00693,Mike Phelan,official,defender,,England,1962-09-24,1989-90,1993-94,,confirmed,146
+P00694,Neil Webb,official,midfielder,,England,1963-07-30,1989-90,1992-93,,confirmed,110
+P00695,Gary Pallister,official,defender,,England,1965-06-30,1989-90,1997-98,,confirmed,437
+P00696,Paul Ince,official,midfielder,,England,1967-10-21,1989-90,1994-95,,confirmed,281
+P00697,Danny Wallace,official,midfielder,,England,1964-01-21,1989-90,1992-93,,confirmed,71
+P00698,Les Sealey,official,goalkeeper,goalkeeper,England,1957-09-29,1989-90,1993-94,,confirmed,56
+P00699,Mark Bosnich,official,goalkeeper,goalkeeper,Australia,1972-01-13,1989-90,1999-00,true,confirmed,38
+P00700,Denis Irwin,official,defender,,Republic of Ireland,1965-10-31,1990-91,2001-02,,confirmed,529
+P00701,Darren Ferguson,official,midfielder,,Scotland,1972-02-09,1990-91,1993-94,true,confirmed,30
+P00702,Ryan Giggs,official,forward,,Wales,1973-11-29,1990-91,2013-14,true,confirmed,963
+P00703,Neal Whitworth,official,defender,,England,1972-04-12,1990-91,1990-91,,confirmed,1
+P00704,Paul Wratten,official,midfielder,,England,1970-11-29,1990-91,1990-91,true,confirmed,2
+P00705,Andrei Kanchelskis,official,forward,,Russia,1969-01-23,1990-91,1994-95,,confirmed,161
+P00706,Paul Parker,official,defender,full_back,England,1964-04-04,1991-92,1995-96,,confirmed,146
+P00707,Peter Schmeichel,official,goalkeeper,goalkeeper,Denmark,1963-11-18,1991-92,1998-99,,confirmed,398
+P00708,Ian Wilkinson,official,goalkeeper,goalkeeper,England,1973-07-02,1991-92,1991-92,true,confirmed,1
+P00709,Dion Dublin,official,forward,,England,1969-04-22,1992-93,1993-94,,confirmed,17
+P00710,Gary Neville,official,defender,,England,1975-02-18,1992-93,2010-11,true,confirmed,602
+P00711,David Beckham,official,midfielder,,England,1975-05-02,1992-93,2002-03,true,confirmed,394
+P00712,Nicky Butt,official,midfielder,,England,1975-01-21,1992-93,2003-04,true,confirmed,387
+P00713,Eric Cantona,official,forward,,France,1966-05-24,1992-93,1996-97,,confirmed,185
+P00714,Keith Gillespie,official,forward,,Northern Ireland,1975-02-18,1992-93,1994-95,true,confirmed,14
+P00715,Roy Keane,official,midfielder,,Republic of Ireland,1971-08-10,1993-94,2005-06,,confirmed,480
+P00716,Ben Thornley,official,forward,,England,1975-04-21,1993-94,1997-98,true,confirmed,14
+P00717,Colin McKee,official,forward,,Scotland,1973-08-22,1993-94,1993-94,true,confirmed,1
+P00718,David May,official,defender,,England,1970-06-24,1994-95,2002-03,,confirmed,118
+P00719,Simon Davies,official,midfielder,,Wales,1974-04-23,1994-95,1996-97,true,confirmed,20
+P00720,John O'Kane,official,defender,,England,1975-11-15,1994-95,1996-97,true,confirmed,7
+P00721,Paul Scholes,official,midfielder,,England,1974-11-16,1994-95,2012-13,true,confirmed,718
+P00722,Chris Casper,official,defender,,England,1975-04-28,1994-95,1996-97,true,confirmed,7
+P00723,Greame Tomlinson,official,forward,,England,1975-12-10,1994-95,1994-95,,confirmed,2
+P00724,Kevin Pilkington,official,goalkeeper,goalkeeper,England,1974-03-08,1994-95,1997-98,true,confirmed,8
+P00725,Andrew Cole,official,forward,,England,1971-10-15,1994-95,2001-02,,confirmed,275
+P00726,Phillip Neville,official,defender,,England,1977-01-21,1994-95,2004-05,true,confirmed,386
+P00727,Terry Cooke,official,midfielder,,England,1976-08-05,1995-96,1996-97,true,confirmed,8
+P00728,Pat McGibbon,official,defender,,Northern Ireland,1973-09-06,1995-96,1995-96,,confirmed,1
+P00729,William Prunier,official,defender,,France,1967-08-14,1995-96,1995-96,,confirmed,2
+P00730,Jordi Cruyff,official,forward,,Holland,1974-02-09,1996-97,1999-00,,confirmed,58
+P00731,Ronny Johnsen,official,defender,,Norway,1969-06-10,1996-97,2001-02,,confirmed,150
+P00732,Karel Poborský,official,forward,,Czech Republic,1972-03-30,1996-97,1997-98,,confirmed,48
+P00733,Ole-Gunnar Solskjær,official,forward,,Norway,1973-02-26,1996-97,2006-07,,confirmed,366
+P00734,Raimond van der Gouw,official,goalkeeper,goalkeeper,Holland,1963-03-24,1996-97,2001-02,,confirmed,60
+P00735,Michael Appleton,official,midfielder,,England,1975-12-04,1996-97,1996-97,true,confirmed,2
+P00736,Michael Clegg,official,defender,,England,1977-07-03,1996-97,2001-02,true,confirmed,24
+P00737,Teddy Sheringham,official,forward,,England,1966-04-02,1997-98,2000-01,,confirmed,153
+P00738,Henning Berg,official,defender,,Norway,1971-09-01,1997-98,2000-01,,confirmed,103
+P00739,John Curtis,official,defender,full_back,England,1978-09-03,1997-98,1999-00,true,confirmed,19
+P00740,Philip Mulryne,official,midfielder,,Northern Ireland,1978-01-01,1997-98,1998-99,true,confirmed,5
+P00741,Erik Nevland,official,forward,,Norway,1977-11-10,1997-98,1998-99,,confirmed,6
+P00742,Ronnie Wallwork,official,midfielder,,England,1977-09-10,1997-98,2001-02,true,confirmed,28
+P00743,Michael Twiss,official,forward,,England,1977-12-18,1997-98,1999-00,true,confirmed,2
+P00744,Wesley Brown,official,defender,,England,1979-10-13,1997-98,2010-11,true,confirmed,362
+P00745,Danny Higginbotham,official,defender,,England,1978-12-29,1997-98,1999-00,true,confirmed,7
+P00746,Jaap Stam,official,defender,,Holland,1972-07-17,1998-99,2001-02,,confirmed,127
+P00747,Dwight Yorke,official,forward,,Trinidad & Tobago,1971-11-03,1998-99,2001-02,,confirmed,152
+P00748,Jesper Blomqvist,official,forward,,Sweden,1974-02-05,1998-99,1998-99,,confirmed,38
+P00749,Mark Wilson,official,midfielder,,England,1979-02-09,1998-99,1999-00,true,confirmed,10
+P00750,Jonathan Greening,official,forward,,England,1979-01-02,1998-99,2000-01,,confirmed,27
+P00751,Alex Notman,official,forward,,Scotland,1979-12-10,1998-99,1998-99,true,confirmed,1
+P00752,Nick Culkin,official,goalkeeper,goalkeeper,England,1978-07-06,1999-00,1999-00,true,confirmed,1
+P00753,Quinton Fortune,official,forward,,South Africa,1977-05-21,1999-00,2004-05,,confirmed,126
+P00754,Mikaël Silvestre,official,defender,,France,1977-08-09,1999-00,2007-08,,confirmed,361
+P00755,Massimo Taibi,official,goalkeeper,goalkeeper,Italy,1970-02-18,1999-00,1999-00,,confirmed,4
+P00756,Luke Chadwick,official,forward,,England,1980-11-18,1999-00,2002-03,true,confirmed,39
+P00757,David Healy,official,forward,,Northern Ireland,1979-08-05,1999-00,2000-01,true,confirmed,3
+P00758,John O'Shea,official,defender,,Republic of Ireland,1981-04-30,1999-00,2010-11,true,confirmed,393
+P00759,Richard Wellens,official,midfielder,,England,1980-03-26,1999-00,1999-00,true,confirmed,1
+P00760,Fabien Barthez,official,goalkeeper,goalkeeper,France,1971-06-28,2000-01,2002-03,,confirmed,139
+P00761,Paul Rachubka,official,goalkeeper,goalkeeper,England,1981-05-21,1999-00,2000-01,true,confirmed,3
+P00762,Michael Stewart,official,midfielder,,Scotland,1981-02-26,2000-01,2002-03,true,confirmed,14
+P00763,Danny Webber,official,forward,,England,1981-12-28,2000-01,2002-03,true,confirmed,3
+P00764,Andy Goram,official,goalkeeper,goalkeeper,Scotland,1964-04-13,2000-01,2000-01,,confirmed,2
+P00765,Bojan Djordjic,official,midfielder,,Sweden,1982-02-06,2000-01,2001-02,,confirmed,2
+P00766,Ruud van Nistelrooy,official,forward,,Holland,1976-07-01,2001-02,2005-06,,confirmed,219
+P00767,Juan Sebastián Verón,official,midfielder,,Argentina,1975-03-09,2001-02,2002-03,,confirmed,82
+P00768,Roy Carroll,official,goalkeeper,goalkeeper,Northern Ireland,1977-09-30,2001-02,2004-05,,confirmed,72
+P00769,Laurent Blanc,official,defender,,France,1965-11-19,2001-02,2002-03,,confirmed,75
+P00770,Jimmy Davis,official,forward,,England,1982-02-06,2001-02,2001-02,true,confirmed,1
+P00771,Daniel Nardiello,official,forward,,Wales,1982-10-22,2001-02,2003-04,true,confirmed,4
+P00772,Lee Roche,official,defender,,England,1980-10-28,2001-02,2002-03,true,confirmed,3
+P00773,Diego Forlán,official,forward,,Uruguay,1979-05-19,2001-02,2004-05,,confirmed,98
+P00774,Rio Ferdinand,official,defender,,England,1978-11-07,2002-03,2013-14,,confirmed,455
+P00775,Danny Pugh,official,midfielder,,England,1982-10-19,2002-03,2003-04,true,confirmed,7
+P00776,Ricardo López Felipe,official,goalkeeper,goalkeeper,Spain,1971-12-30,2002-03,2002-03,,confirmed,5
+P00777,Kieran Richardson,official,forward,,England,1984-10-21,2002-03,2006-07,true,confirmed,81
+P00778,Mads Timm,official,forward,,Denmark,1984-10-31,2002-03,2002-03,true,confirmed,1
+P00779,Darren Fletcher,official,midfielder,,Scotland,1984-02-01,2002-03,2014-15,true,confirmed,342
+P00780,Mark Lynch,official,defender,,England,1981-09-02,2002-03,2002-03,true,confirmed,1
+P00781,Eric Djemba Djemba,official,midfielder,,Cameroon,1981-05-04,2003-04,2004-05,,confirmed,39
+P00782,Tim Howard,official,goalkeeper,goalkeeper,USA,1979-03-06,2003-04,2005-06,,confirmed,77
+P00783,Cristiano Ronaldo,official,forward,,Portugal,1985-02-05,2003-04,2022-23,,confirmed,346
+P00784,David Bellion,official,forward,,France,1982-11-27,2003-04,2004-05,,confirmed,40
+P00785,Jose Pereira Kleberson,official,midfielder,,Brazil,1979-06-19,2003-04,2004-05,,confirmed,30
+P00786,Chris Eagles,official,midfielder,,England,1985-11-19,2003-04,2007-08,true,confirmed,17
+P00787,Eddie Johnson,official,forward,,England,1984-09-20,2003-04,2003-04,true,confirmed,1
+P00788,Phil Bardsley,official,defender,,Scotland,1985-06-28,2003-04,2007-08,true,confirmed,18
+P00789,Paul Tierney,official,midfielder,,Republic of Ireland,1982-09-15,2003-04,2003-04,true,confirmed,1
+P00790,Louis Saha,official,forward,,France,1978-08-08,2003-04,2007-08,,confirmed,124
+P00791,Liam Miller,official,midfielder,,Republic of Ireland,1981-02-13,2004-05,2005-06,,confirmed,22
+P00792,Alan Smith,official,forward,,England,1980-10-28,2004-05,2006-07,,confirmed,93
+P00793,Jonathon Spector,official,defender,,USA,1986-03-01,2004-05,2004-05,,confirmed,8
+P00794,Gabriel Heinze,official,defender,,Argentina,1978-04-19,2004-05,2006-07,,confirmed,83
+P00795,Wayne Rooney,official,forward,,England,1985-10-24,2004-05,2016-17,,confirmed,559
+P00796,Sylvan Ebanks-Blake,official,forward,,England,1986-03-29,2004-05,2005-06,true,confirmed,2
+P00797,Gerard Piqué,official,defender,,Spain,1987-02-02,2004-05,2007-08,true,confirmed,23
+P00798,Giuseppe Rossi,official,forward,,Italy,1987-02-01,2004-05,2005-06,true,confirmed,14
+P00799,David (2004-2007) Jones,official,midfielder,,England,1984-11-04,2004-05,2006-07,true,confirmed,4
+P00800,Edwin van der Sar,official,goalkeeper,goalkeeper,Holland,1970-10-29,2005-06,2010-11,,confirmed,266
+P00801,Ji-Sung Park,official,forward,,South Korea,1981-02-25,2005-06,2011-12,,confirmed,205
+P00802,Adam Eckersley,official,defender,,England,1985-09-07,2005-06,2005-06,true,confirmed,1
+P00803,Darron Gibson,official,midfielder,,Republic of Ireland,1987-10-25,2005-06,2011-12,true,confirmed,60
+P00804,Ritchie Jones,official,midfielder,,England,1986-09-26,2005-06,2006-07,true,confirmed,5
+P00805,Lee Robert Martin,official,midfielder,,England,1987-02-09,2005-06,2008-09,true,confirmed,3
+P00806,Patrice Evra,official,defender,,France,1981-05-15,2005-06,2013-14,,confirmed,379
+P00807,Nemanja Vidic,official,defender,,Serbia,1981-10-21,2005-06,2013-14,,confirmed,300
+P00808,Michael Carrick,official,midfielder,,England,1981-07-28,2006-07,2017-18,,confirmed,464
+P00809,Tomasz Kuszczak,official,goalkeeper,goalkeeper,Poland,1980-03-20,2006-07,2010-11,,confirmed,61
+P00810,Michael Barnes,official,forward,,England,1988-06-24,2006-07,2006-07,true,confirmed,1
+P00811,David Gray,official,defender,,Scotland,1988-05-04,2006-07,2006-07,true,confirmed,1
+P00812,Kieran Lee,official,midfielder,,England,1988-06-22,2006-07,2006-07,true,confirmed,3
+P00813,Phil Marsh,official,forward,,England,1986-11-15,2006-07,2006-07,true,confirmed,1
+P00814,Ryan Shawcross,official,defender,,England,1987-10-04,2006-07,2006-07,true,confirmed,2
+P00815,Henrik Larsson,official,forward,,Sweden,1971-09-20,2006-07,2006-07,,confirmed,13
+P00816,Dong Fangzhou,official,forward,,China,1985-01-23,2006-07,2007-08,,confirmed,3
+P00817,Luis Nani,official,forward,,Portugal,1986-11-17,2007-08,2014-15,,confirmed,230
+P00818,Carlos Tevez,official,forward,,Argentina,1984-02-05,2007-08,2008-09,,confirmed,99
+P00819,Fraizer Campbell,official,forward,,England,1987-09-13,2007-08,2008-09,true,confirmed,4
+P00820,Owen Hargreaves,official,midfielder,,England,1981-01-20,2007-08,2010-11,,confirmed,39
+P00821,Oliveira Anderson,official,midfielder,,Brazil,1988-04-13,2007-08,2014-15,,confirmed,181
+P00822,Jonny Evans,official,defender,,Northern Ireland,1988-01-03,2007-08,2024-25,true,confirmed,241
+P00823,Danny Simpson,official,defender,,England,1987-01-04,2007-08,2007-08,true,confirmed,8
+P00824,Ben Foster,official,goalkeeper,goalkeeper,England,1983-04-03,2007-08,2009-10,,confirmed,23
+P00825,Rafael da Silva,official,defender,,Brazil,1990-07-09,2008-09,2014-15,,confirmed,170
+P00826,Rodrigo Possebon,official,midfielder,,Brazil,1989-02-13,2008-09,2008-09,,confirmed,8
+P00827,Dimitar Berbatov,official,forward,,Bulgaria,1981-01-30,2008-09,2011-12,,confirmed,149
+P00828,Ben Amos,official,goalkeeper,goalkeeper,England,1990-04-10,2008-09,2011-12,true,confirmed,7
+P00829,"Mateus Alberto Contreiras Goncalves ""Manucho"" Manucho",official,forward,,Angola,1983-03-07,2008-09,2008-09,,confirmed,3
+P00830,Danny Welbeck,official,forward,,England,1990-11-26,2008-09,2014-15,true,confirmed,142
+P00831,Mame Biram Diouf,official,forward,,Senegal,1987-12-16,2009-10,2011-12,,confirmed,9
+P00832,James Chester,official,defender,,England,1989-01-23,2008-09,2008-09,true,confirmed,1
+P00833,Fabio da Silva,official,defender,,Brazil,1990-07-09,2008-09,2013-14,,confirmed,56
+P00834,Richard Eckersley,official,defender,,England,1989-03-12,2008-09,2008-09,true,confirmed,4
+P00835,Zoran Tošic,official,forward,,Serbia,1987-04-28,2008-09,2009-10,,confirmed,5
+P00836,Federico Macheda,official,forward,,Italy,1991-08-22,2008-09,2012-13,true,confirmed,36
+P00837,Ritchie de Laet,official,defender,,Belgium,1988-11-28,2008-09,2009-10,,confirmed,6
+P00838,Michael Owen,official,forward,,England,1979-12-14,2009-10,2011-12,,confirmed,52
+P00839,Antonio Valencia,official,midfielder,,Ecuador,1985-08-04,2009-10,2018-19,,confirmed,339
+P00840,Joshua King,official,forward,,Norway,1992-01-15,2009-10,2012-13,true,confirmed,2
+P00841,Gabriel Obertan,official,forward,,France,1989-02-26,2009-10,2010-11,,confirmed,28
+P00842,Javier Hernández,official,forward,,Mexico,1988-06-01,2010-11,2015-16,,confirmed,157
+P00843,Chris Smalling,official,defender,,England,1989-11-22,2010-11,2018-19,,confirmed,323
+P00844,Tiago Bebé,official,forward,,Portugal,1990-07-12,2010-11,2010-11,,confirmed,7
+P00845,Ravel Morrison,official,midfielder,,England,1993-02-02,2010-11,2011-12,true,confirmed,3
+P00846,Anders Lindegaard,official,goalkeeper,goalkeeper,Denmark,1984-04-13,2010-11,2013-14,,confirmed,29
+P00847,Tom Cleverley,official,midfielder,,England,1989-08-12,2011-12,2014-15,true,confirmed,79
+P00848,David de Gea,official,goalkeeper,goalkeeper,Spain,1990-11-07,2011-12,2022-23,,confirmed,545
+P00849,Phil Jones,official,defender,,England,1992-02-21,2011-12,2021-22,,confirmed,229
+P00850,Ashley Young,official,forward,,England,1985-07-09,2011-12,2019-20,,confirmed,261
+P00851,Larnell Cole,official,midfielder,,England,1993-03-09,2011-12,2011-12,true,confirmed,1
+P00852,Ezekiel Fryers,official,defender,,England,1992-09-09,2011-12,2011-12,true,confirmed,6
+P00853,Paul Pogba,official,midfielder,,France,1993-03-15,2011-12,2021-22,true,confirmed,233
+P00854,Michael Keane,official,defender,,England,1993-01-11,2011-12,2014-15,true,confirmed,5
+P00855,Will Keane,official,forward,,England,1993-01-11,2011-12,2015-16,true,confirmed,3
+P00856,Shinji Kagawa,official,midfielder,,Japan,1989-03-17,2012-13,2014-15,,confirmed,57
+P00857,Robin van Persie,official,forward,,Holland,1983-08-06,2012-13,2014-15,,confirmed,105
+P00858,Alexander Buttner,official,defender,,Holland,1989-02-11,2012-13,2013-14,,confirmed,28
+P00859,Nick Powell,official,midfielder,,England,1994-03-23,2012-13,2015-16,,confirmed,9
+P00860,Robbie Brady,official,forward,,Republic of Ireland,1992-01-14,2012-13,2012-13,true,confirmed,1
+P00861,Ryan Tunnicliffe,official,midfielder,,England,1992-12-30,2012-13,2012-13,true,confirmed,2
+P00862,Marnick Vermijl,official,defender,,Belgium,1992-01-13,2012-13,2014-15,true,confirmed,2
+P00863,Scott Wootton,official,defender,,England,1991-09-12,2012-13,2012-13,true,confirmed,4
+P00864,Adnan Januzaj,official,forward,,Belgium,1995-02-05,2013-14,2015-16,true,confirmed,63
+P00865,Wilfred Zaha,official,forward,,Ivory Coast,1992-11-10,2013-14,2013-14,,confirmed,4
+P00866,Marouane Fellaini,official,midfielder,,Belgium,1987-11-22,2013-14,2018-19,,confirmed,177
+P00867,Juan Mata,official,forward,,Spain,1988-04-28,2013-14,2021-22,,confirmed,285
+P00868,Tom Lawrence,official,forward,,Wales,1994-01-13,2013-14,2013-14,true,confirmed,1
+P00869,James Wilson,official,forward,,England,1995-12-01,2013-14,2015-16,true,confirmed,20
+P00870,Tyler Blackett,official,defender,,England,1994-04-02,2014-15,2014-15,true,confirmed,12
+P00871,Ander Herrera,official,midfielder,,Spain,1989-08-14,2014-15,2018-19,,confirmed,189
+P00872,Jesse Lingard,official,midfielder,,England,1992-12-15,2014-15,2021-22,true,confirmed,232
+P00873,Reece James,official,defender,,England,1993-11-07,2014-15,2014-15,true,confirmed,1
+P00874,Saidy Janko,official,defender,,Switzerland,1995-10-22,2014-15,2014-15,true,confirmed,1
+P00875,Andreas Pereira,official,midfielder,,Brazil,1996-01-01,2014-15,2019-20,true,confirmed,75
+P00876,Ángel Di María,official,forward,,Argentina,1988-02-14,2014-15,2014-15,,confirmed,32
+P00877,Daley Blind,official,midfielder,,Holland,1990-03-09,2014-15,2017-18,,confirmed,141
+P00878,Radamel Falcao,official,forward,,Colombia,1986-02-10,2014-15,2014-15,,confirmed,29
+P00879,Marcos Rojo,official,defender,,Argentina,1990-03-20,2014-15,2019-20,,confirmed,122
+P00880,Paddy McNair,official,defender,,Northern Ireland,1995-04-27,2014-15,2015-16,true,confirmed,27
+P00881,Luke Shaw,official,defender,,England,1995-07-12,2014-15,2026-27,,confirmed,332
+P00882,Tom Thorpe,official,defender,,England,1993-01-13,2014-15,2014-15,true,confirmed,1
+P00883,Victor Valdés,official,goalkeeper,goalkeeper,Spain,1982-01-14,2014-15,2014-15,,confirmed,2
+P00884,Matteo Darmian,official,defender,,Italy,1989-12-02,2015-16,2018-19,,confirmed,92
+P00885,Memphis Depay,official,forward,,Holland,1994-02-13,2015-16,2016-17,,confirmed,53
+P00886,Sergio Romero,official,goalkeeper,goalkeeper,Argentina,1987-02-22,2015-16,2019-20,,confirmed,61
+P00887,Morgan Schneiderlin,official,midfielder,,France,1989-11-08,2015-16,2016-17,,confirmed,47
+P00888,Bastian Schweinsteiger,official,midfielder,,Germany,1984-08-01,2015-16,2016-17,,confirmed,35
+P00889,Anthony Martial,official,forward,,France,1995-12-05,2015-16,2023-24,,confirmed,317
+P00890,Cameron Borthwick-Jackson,official,defender,,England,1997-02-02,2015-16,2015-16,true,confirmed,14
+P00891,Guillermo Varela,official,defender,,Uruguay,1993-03-24,2015-16,2015-16,,confirmed,11
+P00892,Donald Love,official,defender,,Scotland,1994-02-24,2015-16,2015-16,true,confirmed,2
+P00893,Joe Riley,official,defender,,England,1996-12-06,2015-16,2015-16,true,confirmed,2
+P00894,Reagan Poole,official,defender,,Wales,1998-06-18,2015-16,2015-16,,confirmed,1
+P00895,Marcus Rashford,official,forward,,England,1997-10-31,2015-16,2026-27,true,confirmed,434
+P00896,Timothy Fosu-Mensah,official,defender,,Holland,1998-01-02,2015-16,2020-21,true,confirmed,30
+P00897,James Weir,official,midfielder,,England,1995-08-04,2015-16,2015-16,true,confirmed,1
+P00898,Eric Bailly,official,defender,,Ivory Coast,1992-04-12,2016-17,2021-22,,confirmed,113
+P00899,Zlatan Ibrahimovic,official,forward,,Sweden,1981-10-03,2016-17,2017-18,,confirmed,53
+P00900,Henrikh Mkhitaryan,official,forward,,Armenia,1989-01-21,2016-17,2017-18,,confirmed,63
+P00901,Joel Pereira,official,goalkeeper,goalkeeper,Portugal,1996-06-28,2016-17,2017-18,true,confirmed,3
+P00902,Axel Tuanzebe,official,defender,,England,1997-11-14,2016-17,2020-21,true,confirmed,37
+P00903,Scott McTominay,official,midfielder,,Scotland,1996-12-08,2016-17,2024-25,true,confirmed,255
+P00904,Angel Gomes,official,forward,,England,2000-08-31,2016-17,2019-20,true,confirmed,10
+P00905,Josh Harrop,official,midfielder,,England,1995-12-15,2016-17,2016-17,true,confirmed,1
+P00906,Demitri Mitchell,official,defender,,England,1997-01-11,2016-17,2016-17,true,confirmed,1
+P00907,Victor Lindelöf,official,defender,,Sweden,1994-07-17,2017-18,2024-25,,confirmed,284
+P00908,Romelu Lukaku,official,forward,,Belgium,1993-05-13,2017-18,2018-19,,confirmed,96
+P00909,Nemanja Matic,official,midfielder,,Serbia,1988-08-01,2017-18,2021-22,,confirmed,189
+P00910,Alexis Sánchez,official,forward,,Chile,1988-12-19,2017-18,2018-19,,confirmed,45
+P00911,"Fredico ""Fred"" Rodrigues",official,midfielder,,Brazil,1993-03-05,2018-19,2022-23,,confirmed,213
+P00912,Diogo Dalot,official,defender,,Portugal,1999-03-18,2018-19,2026-27,,confirmed,264
+P00913,Lee Grant,official,goalkeeper,goalkeeper,England,1983-01-27,2018-19,2019-20,,confirmed,2
+P00914,Tahith Chong,official,forward,,Holland,1999-12-04,2018-19,2019-20,true,confirmed,16
+P00915,James Garner,official,midfielder,,England,2001-03-13,2018-19,2019-20,true,confirmed,7
+P00916,Mason Greenwood,official,forward,,England,2001-10-01,2018-19,2021-22,true,confirmed,129
+P00917,Daniel James,official,forward,,Wales,1997-11-10,2019-20,2021-22,,confirmed,74
+P00918,Harry Maguire,official,defender,,England,1993-03-05,2019-20,2026-27,,confirmed,287
+P00919,Aaron Wan-Bissaka,official,defender,,England,1997-11-26,2019-20,2023-24,,confirmed,190
+P00920,Brandon Williams,official,defender,,England,2000-09-03,2019-20,2022-23,true,confirmed,51
+P00921,Di'Shon Bernard,official,defender,,Jamaica,2000-10-14,2019-20,2019-20,true,confirmed,1
+P00922,Dmani Bughail-Mellor,official,midfielder,,England,2000-09-20,2019-20,2019-20,true,confirmed,1
+P00923,Ethan Galbraith,official,midfielder,,Northern Ireland,2001-05-11,2019-20,2019-20,true,confirmed,1
+P00924,Ethan Laird,official,defender,,England,2001-08-05,2019-20,2019-20,true,confirmed,2
+P00925,Dylan Levitt,official,midfielder,,Wales,2000-11-17,2019-20,2019-20,true,confirmed,1
+P00926,Largie Ramazani,official,forward,,Belgium,2001-02-27,2019-20,2019-20,true,confirmed,1
+P00927,Bruno Fernandes,official,midfielder,,Portugal,1994-09-08,2019-20,2026-27,,confirmed,345
+P00928,Odion Ighalo,official,forward,,Nigeria,1989-06-16,2019-20,2020-21,,confirmed,23
+P00929,Teden Mengi,official,defender,,England,2002-04-30,2019-20,2021-22,true,confirmed,2
+P00930,Donny van de Beek,official,midfielder,,Holland,1997-04-18,2020-21,2023-24,,confirmed,62
+P00931,Dean Henderson,official,goalkeeper,goalkeeper,England,1997-03-12,2020-21,2021-22,true,confirmed,29
+P00932,Alex Telles,official,defender,,Brazil,1992-12-15,2020-21,2021-22,,confirmed,50
+P00933,Edinson Cavani,official,forward,,Uruguay,1987-02-14,2020-21,2021-22,,confirmed,59
+P00934,Amad Diallo,official,forward,,Ivory Coast,2002-07-11,2020-21,2026-27,,confirmed,108
+P00935,Shola Shoretire,official,forward,,England,2004-02-02,2020-21,2021-22,true,confirmed,5
+P00936,Anthony Elanga,official,forward,,Sweden,2002-04-27,2020-21,2022-23,true,confirmed,55
+P00937,William Fish,official,defender,,England,2003-02-17,2020-21,2020-21,true,confirmed,1
+P00938,Hannibal Mejbri,official,midfielder,,Tunisia,2003-01-21,2020-21,2023-24,,confirmed,13
+P00939,Jadon Sancho,official,forward,,England,2000-03-25,2021-22,2024-25,,confirmed,83
+P00940,Raphaël Varane,official,defender,,France,1993-04-25,2021-22,2023-24,,confirmed,95
+P00941,Tom Heaton,official,goalkeeper,goalkeeper,England,1986-04-15,2021-22,2022-23,true,confirmed,3
+P00942,Zidane Iqbal,official,midfielder,,Iraq,2003-04-27,2021-22,2021-22,true,confirmed,1
+P00943,Charlie Savage,official,midfielder,,Wales,2003-05-02,2021-22,2021-22,true,confirmed,1
+P00944,Alejandro Garnacho,official,forward,,Argentina,2004-07-01,2021-22,2024-25,true,confirmed,144
+P00945,Christian Eriksen,official,midfielder,,Denmark,1992-02-14,2022-23,2024-25,,confirmed,107
+P00946,Tyrell Malacia,official,defender,,Holland,1999-08-17,2022-23,2025-26,,confirmed,50
+P00947,Lisandro Martínez,official,defender,,Argentina,1998-01-18,2022-23,2026-27,,confirmed,125
+P00948,Carlos Casemiro,official,midfielder,,Brazil,1992-02-23,2022-23,2025-26,,confirmed,160
+P00949,Antony dos Santos,official,forward,,Brazil,2000-02-24,2022-23,2024-25,,confirmed,96
+P00950,Charlie McNeill,official,forward,,England,2003-09-09,2022-23,2022-23,true,confirmed,1
+P00951,Martin Dubravka,official,goalkeeper,goalkeeper,Slovakia,1989-01-15,2022-23,2022-23,,confirmed,2
+P00952,Kobbie Mainoo,official,midfielder,,England,2005-04-19,2022-23,2026-27,true,confirmed,117
+P00953,Facundo Pellistri,official,forward,,Uruguay,2001-12-20,2022-23,2024-25,,confirmed,25
+P00954,Wout Weghorst,official,forward,,Holland,1992-08-07,2022-23,2022-23,,confirmed,31
+P00955,Marcel Sabitzer,official,midfielder,,Austria,1994-03-17,2022-23,2022-23,,confirmed,18
+P00956,Mason Mount,official,midfielder,,England,1999-01-10,2023-24,2026-27,,confirmed,85
+P00957,André Onana,official,goalkeeper,goalkeeper,Cameroon,1996-04-02,2023-24,2025-26,,confirmed,102
+P00958,Rasmus Højlund,official,forward,,Denmark,2003-02-04,2023-24,2024-25,,confirmed,95
+P00959,Sergio Reguilon,official,defender,,Spain,1996-12-16,2023-24,2023-24,,confirmed,12
+P00960,Sofyan Amrabat,official,midfielder,,Morocco,1996-08-21,2023-24,2023-24,,confirmed,30
+P00961,Dan Gore,official,midfielder,,England,2004-09-26,2023-24,2023-24,true,confirmed,2
+P00962,Willy Kambwala,official,defender,,France,2004-08-25,2023-24,2023-24,true,confirmed,10
+P00963,Omari Forson,official,midfielder,,England,2004-07-20,2023-24,2023-24,true,confirmed,7
+P00964,Altay Bayindir,official,goalkeeper,goalkeeper,Turkey,1998-04-14,2023-24,2025-26,,confirmed,17
+P00965,Ethan Wheatley,official,forward,,England,2006-01-20,2023-24,2024-25,true,confirmed,4
+P00966,Toby Collyer,official,midfielder,,England,2004-01-03,2024-25,2024-25,true,confirmed,13
+P00967,Matthijs de Ligt,official,defender,,Holland,1999-08-12,2024-25,2026-27,,confirmed,60
+P00968,Noussair Mazraoui,official,defender,,Morocco,1997-11-14,2024-25,2026-27,,confirmed,87
+P00969,Joshua Zirkzee,official,forward,,Holland,2001-05-22,2024-25,2026-27,,confirmed,89
+P00970,Manuel Ugarte,official,midfielder,,Uruguay,2001-04-11,2024-25,2025-26,,confirmed,69
+P00971,Leny Yoro,official,defender,,France,2005-11-13,2024-25,2026-27,,confirmed,81
+P00972,Patrick Dorgu,official,defender,wing_back,Denmark,2004-10-26,2024-25,2026-27,,confirmed,59
+P00973,Chidozie Obi-Martin,official,forward,,Denmark,2007-11-29,2024-25,2024-25,,confirmed,8
+P00974,Ayden Heaven,official,defender,,England,2006-09-22,2024-25,2026-27,,confirmed,33
+P00975,Harry Amass,official,defender,,England,2007-03-16,2024-25,2026-27,true,confirmed,9
+P00976,Tyler Fredricson,official,defender,,England,2005-02-23,2024-25,2025-26,true,confirmed,4
+P00977,Matheus Cunha,official,forward,,Brazil,1999-05-27,2025-26,2026-27,,confirmed,53
+P00978,Bryan Mbeumo,official,forward,,Cameroon,1999-08-07,2025-26,2026-27,,confirmed,53
+P00979,Benjamin Šeško,official,forward,,Slovenia,2003-05-31,2025-26,2026-27,,confirmed,38
+P00980,Senne Lammens,official,goalkeeper,goalkeeper,Belgium,2002-07-07,2025-26,2026-27,,confirmed,51
+P00981,Jack Fletcher,official,midfielder,,England,2007-03-19,2025-26,2025-26,true,confirmed,3
+P00982,Shea Lacey,official,forward,,England,2007-04-14,2025-26,2026-27,true,confirmed,13
+P00983,Bendito Mantato,official,forward,,England,2008-01-25,2025-26,2025-26,true,confirmed,1
+P00984,Tyler Fletcher,official,midfielder,,Scotland,2007-03-19,2025-26,2025-26,true,confirmed,2
+P00985,Andrey Santos,official,midfielder,,Brazil,2004-05-03,2026-27,2026-27,,confirmed,13
+P00986,Youri Tielemans,official,midfielder,,Belgium,1997-05-07,2026-27,2026-27,,confirmed,18
+P00987,Karl Darlow,official,goalkeeper,goalkeeper,Wales,1990-10-08,2026-27,2026-27,,confirmed,1
+P00988,Carlos Baleba,official,midfielder,,Cameroon,2004-01-03,2026-27,2026-27,,confirmed,7
+P00989,Billy Halligan,wartime_only,forward,centre_forward,,1886-02-18,,,,candidate,0
+P00990,Bobby Hughes,wartime_only,forward,outside_forward,,1892-09-05,,,,candidate,0
+P00991,Albert Barnett,wartime_only,defender,,,1892-01-07,,,,candidate,0
+P00992,Sid Ireland,wartime_only,defender,full_back,,1886,,,,candidate,0
+P00993,Travis,wartime_only,,,,,,,,candidate,0
+P00994,A. Davies,wartime_only,,,,,,,,candidate,0
+P00995,D. Davies,wartime_only,,,,,,,,candidate,0
+P00996,Armstrong,wartime_only,,,,,,,,candidate,0
+P00997,Bourne,wartime_only,,,,,,,,candidate,0
+P00998,Bracegirdle,wartime_only,,,,,,,,candidate,0
+P00999,Buckley,wartime_only,,,,,,,,candidate,0
+P01000,Campey,wartime_only,,,,,,,,candidate,0
+P01001,Crossley,wartime_only,,,,,,,,candidate,0
+P01002,Ellis,wartime_only,,,,,,,,candidate,0
+P01003,Massey,wartime_only,,,,,,,,candidate,0
+P01004,McMenemy,wartime_only,,,,,,,,candidate,0
+P01005,Ogden,wartime_only,,,,,,,,candidate,0
+P01006,Stafford,wartime_only,,,,,,,,candidate,0
+P01007,Winterburn,wartime_only,,,,,,,,candidate,0
+P01008,Alf Bellis,wartime_only,forward,outside_forward,,1920-10-08,,,,candidate,0
+P01009,Harry Catterick,wartime_only,forward,centre_forward,,1919-11-26,,,,candidate,0
+P01010,Jack McDonald,wartime_only,forward,outside_forward,,1921-08-27,,,,candidate,0
+P01011,Bill Hullett,wartime_only,forward,,,1915-12-19,,,,candidate,0
+P01012,Beaumont Asquith,wartime_only,forward,inside_forward,,1910-09-16,,,,candidate,0
+P01013,Fred Worrall,wartime_only,forward,outside_forward,,1910-09-08,,,,candidate,0
+P01014,Arthur Rowley,wartime_only,forward,inside_forward,,1926-04-21,,,,candidate,0
+P01015,Jock Dodds,wartime_only,forward,centre_forward,,1915-09-07,,,,candidate,0
+P01016,Jock Davie,wartime_only,forward,centre_forward,,1913-02-19,,,,candidate,0
+P01017,Tommy Astbury,wartime_only,midfielder,wing_half,,1920-02-09,,,,candidate,0
+P01018,Arthur Bailey,wartime_only,forward,inside_forward,,1911-01-11,,,,candidate,0
+P01019,Peter Doherty,wartime_only,forward,inside_forward,,1913-06-05,,,,candidate,0
+P01020,Peter Dougall,wartime_only,forward,inside_forward,,1909-03-21,,,,candidate,0
+P01021,Eric Eastwood,wartime_only,defender,centre_half,,1916-03-24,,,,candidate,0
+P01022,David Fenner,wartime_only,forward,outside_forward,,1914,,,,candidate,0
+P01023,Jack Gallon,wartime_only,forward,inside_forward,,1914-02-12,,,,candidate,0
+P01024,George Glaister,wartime_only,forward,outside_forward,,1918-05-18,,,,candidate,0
+P01025,Gilbert Glidden,wartime_only,forward,inside_forward,,1915-12-15,,,,candidate,0
+P01026,Bill Gorman,wartime_only,defender,full_back,,1911-07-13,,,,candidate,0
+P01027,Lol Hamlett,wartime_only,defender,full_back,,1917-01-24,,,,candidate,0
+P01028,George Holdcroft,wartime_only,goalkeeper,goalkeeper,,1909-01-23,,,,candidate,0
+P01029,Sid Jones,wartime_only,defender,full_back,,1921-02-15,,,,candidate,0
+P01030,Walter Keeley,wartime_only,forward,outside_forward,,1921-04-01,,,,candidate,0
+P01031,Peter Kippax,wartime_only,forward,outside_forward,,1922-07-17,,,,candidate,0
+P01032,Norman Kirkman,wartime_only,defender,full_back,,1920-06-06,,,,candidate,0
+P01033,Jimmy McInnes,wartime_only,midfielder,wing_half,,1912-02-17,,,,candidate,0
+P01034,Billy Walsh,wartime_only,midfielder,half_back,,1921-05-31,,,,candidate,0
+P01035,W. Griffiths,wartime_only,,,,,,,,candidate,0
+P01036,Woodcock,wartime_only,,,,,,,,candidate,0
+P01037,Black,wartime_only,,,,,,,,candidate,0
+P01038,Bowden,wartime_only,,,,,,,,candidate,0
+P01039,Broadis,wartime_only,,,,,,,,candidate,0
+P01040,Brook,wartime_only,,,,,,,,candidate,0
+P01041,Buchan,wartime_only,,,,,,,,candidate,0
+P01042,Burdett,wartime_only,,,,,,,,candidate,0
+P01043,Burrows,wartime_only,,,,,,,,candidate,0
+P01044,Butt,wartime_only,,,,,,,,candidate,0
+P01045,Chadwick,wartime_only,,,,,,,,candidate,0
+P01046,Currier,wartime_only,,,,,,,,candidate,0
+P01047,Farrow,wartime_only,,,,,,,,candidate,0
+P01048,Freer,wartime_only,,,,,,,,candidate,0
+P01049,Hyde,wartime_only,,,,,,,,candidate,0
+P01050,Koffman,wartime_only,,,,,,,,candidate,0
+P01051,McCock,wartime_only,,,,,,,,candidate,0
+P01052,McCulloch,wartime_only,,,,,,,,candidate,0
+P01053,McDowell,wartime_only,,,,,,,,candidate,0
+P01054,Mears,wartime_only,,,,,,,,candidate,0
+P01055,Mycock,wartime_only,,,,,,,,candidate,0
+P01056,Reid,wartime_only,,,,,,,,candidate,0
+P01057,Roberts,wartime_only,,,,,,,,candidate,0
+P01058,Sloan,wartime_only,,,,,,,,candidate,0
+P01059,Walker,wartime_only,,,,,,,,candidate,0

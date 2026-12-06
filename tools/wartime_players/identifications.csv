@@ -1,0 +1,78 @@
+key,war,action,existing_player_id,display_name,full_name,date_of_birth,place_of_birth,date_of_death,place_of_death,position_group,primary_position,secondary_positions,wartime_role,identification_status,wikipedia_url,scorer_names,note
+halligan,WWI,new,,Billy Halligan,William Halligan,1886-02-18,"Athlone, Ireland",1950,,forward,centre_forward,,guest,identified,https://en.wikipedia.org/wiki/Billy_Halligan,Halligan,Wikipedia: guested for Manchester United during the First World War.
+hughes_wwi,WWI,new,,Bobby Hughes,Robert Hughes,1892-09-05,"Bill Quay, England",1955-09,"Kingston upon Hull, England",forward,outside_forward,,guest,probable,https://en.wikipedia.org/wiki/Bobby_Hughes_(footballer),Hughes,"In Wikipedia's 'Manchester United F.C. wartime guest players' category. His career gap (Northampton to 1915, Hull from 1917) fits the 1915-16 scorer 'Hughes', but the article does not name the season."
+barnett,WWI,new,,Albert Barnett,Albert Barnett,1892-01-07,"Altrincham, England",1941-10,"Altrincham, England",defender,,,guest,identified,https://en.wikipedia.org/wiki/Albert_Barnett,,"Wikipedia: First World War guest for Stockport County, Manchester United and Rochdale. Not among the recorded scorers."
+ireland,WWI,new,,Sid Ireland,Sidney Ireland,1886,"Coventry, England",1964,"Coventry, England",defender,full_back,,guest,identified,https://en.wikipedia.org/wiki/Sid_Ireland,,"Wikipedia: guested for Manchester United during the war (he was captured on the Western Front in 1918, so the First World War). The 1944-45 season page links a scorer 'Sid Ireland' (16 Dec 1944) to this article, but he would have been 58; that scorer row is left uncertain."
+travis,WWI,new,,Travis,,,,,,,,,,name_only,,Travis,"Recorded by surname only. Possible candidate: Aaron Travis (b. 1890, Manchester), on United's books from March 1915 (https://en.wikipedia.org/wiki/Aaron_Travis), but no source ties him to these matches."
+a_davies,WWI,new,,A. Davies,,,,,,,,,,name_only,,A. Davies,Recorded by initial and surname only.
+d_davies,WWI,new,,D. Davies,,,,,,,,,,name_only,,D. Davies,Recorded by initial and surname only; may or may not be the same person as A. Davies.
+armstrong,WWI,new,,Armstrong,,,,,,,,,,name_only,,Armstrong,Recorded by surname only.
+bourne,WWI,new,,Bourne,,,,,,,,,,name_only,,Bourne,Recorded by surname only.
+bracegirdle,WWI,new,,Bracegirdle,,,,,,,,,,name_only,,Bracegirdle,Recorded by surname only.
+buckley,WWI,new,,Buckley,,,,,,,,,,name_only,,Buckley,"Recorded by surname only. Not Franklin Buckley (P00204, United 1906-07)."
+campey,WWI,new,,Campey,,,,,,,,,,name_only,,Campey,Recorded by surname only.
+crossley,WWI,new,,Crossley,,,,,,,,,,name_only,,Crossley,Recorded by surname only.
+ellis,WWI,new,,Ellis,,,,,,,,,,name_only,,Ellis,"Recorded by surname only. David Ellis (P00327) played for United only in 1923-24; not linked."
+massey,WWI,new,,Massey,,,,,,,,,,name_only,,Massey,Recorded by surname only.
+mcmenemy,WWI,new,,McMenemy,,,,,,,,,,name_only,,McMenemy,Recorded by surname only.
+ogden,WWI,new,,Ogden,,,,,,,,,,name_only,,Ogden,Recorded by surname only.
+stafford,WWI,new,,Stafford,,,,,,,,,,name_only,,Stafford,"Recorded by surname only. Not Harry Stafford (P00087, United to 1903)."
+winterburn,WWI,new,,Winterburn,,,,,,,,,,name_only,,Winterburn,Recorded by surname only.
+hilditch,WWI,existing,P00274,,,,,,,,,,,identified,https://en.wikipedia.org/wiki/Lal_Hilditch,Lal Hilditch,The season page links this scorer to Lal Hilditch (Clarence Hilditch); he joined United during the First World War.
+wilson_wwi,WWI,uncertain,P00218,,,,,,,,,,,uncertain,,Wilson,"Surname only. The earlier automatic match was Thomas Wilson (P00218), whose last United season was 1907-08, eight years earlier; kept as a candidate, not linked."
+connor_wwi,WWI,uncertain,P00236,,,,,,,,,,,uncertain,,Connor,"Surname only. The earlier automatic match was Edward Connor (P00236), who left United in 1911; kept as a candidate, not linked."
+bellis,WWII,new,,Alf Bellis,Alfred Bellis,1920-10-08,"Liverpool, England",2013-04-28,,forward,outside_forward,,guest,identified,https://en.wikipedia.org/wiki/Alf_Bellis,Alf Bellis,"Wikipedia: Port Vale player who guested for United in the Second World War, mainly 1942-43 and 1943-44."
+catterick,WWII,new,,Harry Catterick,Harry Catterick,1919-11-26,"Darlington, England",1985-03-09,"Goodison Park, Liverpool, England",forward,centre_forward,,guest,identified,https://en.wikipedia.org/wiki/Harry_Catterick,Harry Catterick,Wikipedia: Everton player who also played for United during the war; later Everton manager.
+mcdonald,WWII,new,,Jack McDonald,John Christopher McDonald,1921-08-27,"Maltby, England",2007-06-28,"Ryde, England",forward,outside_forward,,guest,identified,https://en.wikipedia.org/wiki/Jack_McDonald_(English_footballer),Jack McDonald,Wikipedia: wartime guest for many clubs including Manchester United.
+hullett,WWII,new,,Bill Hullett,William Alexander Hullett,1915-12-19,"Liverpool, England",1982,,forward,,,club_player,identified,https://en.wikipedia.org/wiki/Bill_Hullett,Bill Hullett,Wikipedia infobox: Manchester United 1939 with no Football League appearances.
+asquith,WWII,new,,Beaumont Asquith,Beaumont Asquith,1910-09-16,"Painthorpe, Wakefield, England",1977-04-12,"Barnsley, England",forward,inside_forward,,club_player,identified,https://en.wikipedia.org/wiki/Beaumont_Asquith,Beaumont Asquith,Wikipedia infobox: Manchester United 1939-1942 with no Football League appearances.
+fred_worrall,WWII,new,,Fred Worrall,Frederick J. Worrall,1910-09-08,"Warrington, England",1979-04-13,"Warrington, England",forward,outside_forward,,guest,identified,https://en.wikipedia.org/wiki/Fred_Worrall,Fred Worrall,"Wikipedia: Portsmouth player who made seven appearances for United in the 1945-46 War League, scoring twice. Not Harry Worrall (P00473)."
+arthur_rowley,WWII,new,,Arthur Rowley,George Arthur Rowley,1926-04-21,"Wolverhampton, England",2002-12-18,"Shrewsbury, England",forward,inside_forward,,club_player,identified,https://en.wikipedia.org/wiki/Arthur_Rowley,Arthur Rowley,"Wikipedia: younger brother of Jack Rowley (P00449); signed for United as an amateur in 1941 and left in 1944 without an official appearance."
+dodds,WWII,new,,Jock Dodds,Ephraim Dodds,1915-09-07,"Grangemouth, Scotland",2007-02-23,"Blackpool, England",forward,centre_forward,,guest,identified,https://en.wikipedia.org/wiki/Jock_Dodds,Dodds,"Wikipedia: Blackpool player who played guest matches for United in the Second World War. The 1940-41 scorer 'Dodds' is taken to be him (the only Dodds in the guest category)."
+davie,WWII,new,,Jock Davie,John Davie,1913-02-19,"Dunfermline, Scotland",1994-06,"Shrewsbury, England",forward,centre_forward,,guest,probable,https://en.wikipedia.org/wiki/Jock_Davie,Davie,"In Wikipedia's 'Manchester United F.C. wartime guest players' category; the article text does not name the season, so the 1945-46 scorer 'Davie' is a probable match."
+astbury,WWII,new,,Tommy Astbury,Thomas Arthur Astbury,1920-02-09,"Buckley, Flintshire, Wales",1993-10-19,"Queensferry, Flintshire, Wales",midfielder,wing_half,,guest,identified,https://en.wikipedia.org/wiki/Tommy_Astbury,,Wikipedia: guested for United and played in the northern final of the 1944-45 Football League War Cup. Not among the recorded scorers.
+bailey,WWII,new,,Arthur Bailey,Arthur Bailey,1911-01-11,"Beswick, Manchester, England",2006,,forward,inside_forward,,guest,identified,https://en.wikipedia.org/wiki/Arthur_Bailey_(footballer),,Wikipedia: guest for United in the Second World War. Not among the recorded scorers.
+doherty,WWII,new,,Peter Doherty,Peter Dermot Doherty,1913-06-05,"Magherafelt, County Londonderry, Ireland",1990-04-06,"Poulton-le-Fylde, England",forward,inside_forward,,guest,identified,https://en.wikipedia.org/wiki/Peter_Doherty_(footballer),,Wikipedia: guested for United among many clubs in the Second World War. Not among the recorded scorers.
+dougall,WWII,new,,Peter Dougall,Peter Dougall,1909-03-21,"Denny, Scotland",1974-06-12,"Denny, Scotland",forward,inside_forward,,guest,identified,https://en.wikipedia.org/wiki/Peter_Dougall,,Wikipedia: guested for United early in the Second World War. Not among the recorded scorers.
+eastwood,WWII,new,,Eric Eastwood,Eric Eastwood,1916-03-24,"Heywood, England",1991-10,"Bolton, England",defender,centre_half,,guest,identified,https://en.wikipedia.org/wiki/Eric_Eastwood_(footballer),,Wikipedia: guested for Bolton and United during the war. Not among the recorded scorers.
+fenner,WWII,new,,David Fenner,David Hendry Fenner,1914,Scotland,1945-02-25,"near Eethen, Netherlands",forward,outside_forward,,guest,identified,https://en.wikipedia.org/wiki/David_Fenner,,Wikipedia infobox: Manchester United (guest). Killed on active service in February 1945. Not among the recorded scorers.
+gallon,WWII,new,,Jack Gallon,John William Gallon,1914-02-12,"Burradon, Northumberland, England",1993,,forward,inside_forward,,guest,identified,https://en.wikipedia.org/wiki/Jack_Gallon,,Wikipedia: Second World War guest for United among many clubs. Not among the recorded scorers.
+glaister,WWII,new,,George Glaister,George Glaister,1918-05-18,"Bywell, England",1966,"Lancashire, England",forward,outside_forward,,guest,identified,https://en.wikipedia.org/wiki/George_Glaister,,Wikipedia: guested for United and Watford in the Second World War. Not among the recorded scorers.
+glidden,WWII,new,,Gilbert Glidden,Gilbert Swinburne Glidden,1915-12-15,"Sunderland, England",1988-10,"Staffordshire, England",forward,inside_forward,full_back,guest,identified,https://en.wikipedia.org/wiki/Gilbert_Glidden,,Wikipedia: guested for United and others in the Second World War. Not among the recorded scorers.
+gorman,WWII,new,,Bill Gorman,William Charles Gorman,1911-07-13,"County Sligo, Ireland",1978-11-30,"Bury, England",defender,full_back,,guest,identified,https://en.wikipedia.org/wiki/Bill_Gorman_(footballer),,Wikipedia infobox: Manchester United (guest) 1941. Not among the recorded scorers.
+hamlett,WWII,new,,Lol Hamlett,Thomas Lawrence Hamlett,1917-01-24,"Stoke-on-Trent, England",1986-05-22,"Milton, Stoke-on-Trent, England",defender,full_back,,guest,identified,https://en.wikipedia.org/wiki/Lol_Hamlett,,Wikipedia: wartime guest appearances for Stoke City and United. Not among the recorded scorers.
+holdcroft,WWII,new,,George Holdcroft,George Henry Holdcroft,1909-01-23,"Norton le Moors, England",1983-04-17,"Penwortham, England",goalkeeper,goalkeeper,,guest,identified,https://en.wikipedia.org/wiki/George_Holdcroft,,Wikipedia: guested for United and others during the war. Not among the recorded scorers.
+sid_jones,WWII,new,,Sid Jones,Sidney Jones,1921-02-15,"Rothwell, England",1977-09,"Colchester, England",defender,full_back,,guest,identified,https://en.wikipedia.org/wiki/Sid_Jones,,"Wikipedia: a single appearance for United in 1940-41. Not linked to the 1939-40 scorer 'Jones', whose season does not match."
+keeley,WWII,new,,Walter Keeley,Walter Keeley,1921-04-01,"Manchester, England",1995,,forward,outside_forward,,guest,identified,https://en.wikipedia.org/wiki/Walter_Keeley,,"Wikipedia: guested for Accrington Stanley and United (infobox: 1944-1946, 3 apps, 1 goal). His goal is not among the recorded scorers."
+kippax,WWII,new,,Peter Kippax,Frederick Peter Kippax,1922-07-17,"Burnley, England",1987-09-21,"Lytham St Annes, England",forward,outside_forward,,guest,identified,https://en.wikipedia.org/wiki/Peter_Kippax_(footballer),,Wikipedia: Second World War guest for United among many clubs. Not among the recorded scorers.
+kirkman,WWII,new,,Norman Kirkman,Norman Kirkman,1920-06-06,"Bolton, England",1995-11-17,"Bolton, England",defender,full_back,,guest,identified,https://en.wikipedia.org/wiki/Norman_Kirkman,,"Wikipedia: guest appearances for Brighton & Hove Albion, Fulham and United. Not among the recorded scorers."
+mcinnes,WWII,new,,Jimmy McInnes,James Sloan McInnes,1912-02-17,"Kilwinning, Scotland",1965-05-05,"Liverpool, England",midfielder,wing_half,,guest,probable,https://en.wikipedia.org/wiki/Jimmy_McInnes,,In Wikipedia's 'Manchester United F.C. wartime guest players' category; the article text does not describe the spell. Not among the recorded scorers.
+walsh,WWII,new,,Billy Walsh,Billy Walsh,1921-05-31,"Dublin, Ireland",2006-07-28,"Noosa, Queensland, Australia",midfielder,half_back,,guest,identified,"https://en.wikipedia.org/wiki/Billy_Walsh_(footballer,_born_1921)",,"Wikipedia: United youth player 1936-38, later Manchester City; guest for United 1942-43 (2 apps). Not among the recorded scorers."
+harry_worrall,WWII,existing,P00473,,,,,,,,,,,identified,https://en.wikipedia.org/wiki/Harry_Worrall,Harry Worrall,The season page links this scorer to Harry Worrall (Harold Worrall); he joined United in 1937.
+jones_wwii,WWII,uncertain,P00451,,,,,,,,,,,uncertain,,Jones,"Surname only (2 goals, 20 Jan 1940). Possible: David Jones (P00451, United 1937-38). Not Sid Jones, whose one United game was in 1940-41."
+ireland_wwii,WWII,uncertain,,,,,,,,,,,,uncertain,,Sid Ireland,"The season page links this 16 Dec 1944 scorer to Sidney Ireland (b. 1886), a First World War guest who would have been 58; left unlinked. See the Sid Ireland wartime record."
+w_griffiths,WWII,new,,W. Griffiths,,,,,,,,,,name_only,,W. Griffiths,"Recorded by initial and surname. Not Jack Griffiths (P00414) or William Griffiths (P00115, United to 1905)."
+woodcock_wwii,WWII,new,,Woodcock,,,,,,,,,,name_only,,Woodcock,"Recorded by surname only (1944). Not Wilf Woodcock (P00257), who left United in 1920."
+black_wwii,WWII,new,,Black,,,,,,,,,,name_only,,Black,"Recorded by surname only. Not Arthur Black (P00391, United to 1934)."
+bowden_wwii,WWII,new,,Bowden,,,,,,,,,,name_only,,Bowden,Recorded by surname only.
+broadis_wwii,WWII,new,,Broadis,,,,,,,,,,name_only,,Broadis,Recorded by surname only.
+brook_wwii,WWII,new,,Brook,,,,,,,,,,name_only,,Brook,Recorded by surname only.
+buchan_wwii,WWII,new,,Buchan,,,,,,,,,,name_only,,Buchan,Recorded by surname only (1940-41 and 1942-43; may be more than one person).
+burdett_wwii,WWII,new,,Burdett,,,,,,,,,,name_only,,Burdett,Recorded by surname only.
+burrows_wwii,WWII,new,,Burrows,,,,,,,,,,name_only,,Burrows,Recorded by surname only.
+butt_wwii,WWII,new,,Butt,,,,,,,,,,name_only,,Butt,Recorded by surname only.
+chadwick_wwii,WWII,new,,Chadwick,,,,,,,,,,name_only,,Chadwick,Recorded by surname only.
+currier_wwii,WWII,new,,Currier,,,,,,,,,,name_only,,Currier,Recorded by surname only.
+farrow_wwii,WWII,new,,Farrow,,,,,,,,,,name_only,,Farrow,Recorded by surname only.
+freer_wwii,WWII,new,,Freer,,,,,,,,,,name_only,,Freer,Recorded by surname only.
+hyde_wwii,WWII,new,,Hyde,,,,,,,,,,name_only,,Hyde,Recorded by surname only.
+koffman_wwii,WWII,new,,Koffman,,,,,,,,,,name_only,,Koffman,Recorded by surname only.
+mccock_wwii,WWII,new,,McCock,,,,,,,,,,name_only,,McCock,Recorded by surname only.
+mcculloch_wwii,WWII,new,,McCulloch,,,,,,,,,,name_only,,McCulloch,Recorded by surname only.
+mcdowell_wwii,WWII,new,,McDowell,,,,,,,,,,name_only,,McDowell,Recorded by surname only.
+mears_wwii,WWII,new,,Mears,,,,,,,,,,name_only,,Mears,Recorded by surname only.
+mycock_wwii,WWII,new,,Mycock,,,,,,,,,,name_only,,Mycock,Recorded by surname only.
+reid_wwii,WWII,new,,Reid,,,,,,,,,,name_only,,Reid,"Recorded by surname only. Not Thomas Reid (P00365, United to 1933)."
+roberts_wwii,WWII,new,,Roberts,,,,,,,,,,name_only,,Roberts,Recorded by surname only.
+sloan_wwii,WWII,new,,Sloan,,,,,,,,,,name_only,,Sloan,Recorded by surname only.
+walker_wwii,WWII,new,,Walker,,,,,,,,,,name_only,,Walker,Recorded by surname only.
