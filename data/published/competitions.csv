@@ -18,3 +18,12 @@ ANGLO_ITALIAN_CUP,Anglo-Italian Cup,Anglo-Italian Cup,cup,observed,european,club
 FOOTBALL_LEAGUE_SUPER_CUP,Screen Sports Super Cup,Football League Super Cup (Screen Sport Super Cup),cup,observed,domestic,club,,,The Football League,observed,1985-86,1985-86
 CENTENARY_TROPHY,Football League Centenary Tournament,Football League Centenary Trophy,cup,observed,domestic,club,,,The Football League,observed,1988-89,1988-89
 LANCASHIRE_CUP,Lancashire Cup,Lancashire Senior Cup,cup,observed,domestic,club,,,Lancashire FA,observed,1879-80,
+FOOTBALL_ALLIANCE,Football Alliance,Football Alliance,league,observed,domestic,club,,,Football Alliance,observed,1889-90,1891-92
+THE_COMBINATION,The Combination,The Combination,league,observed,domestic,club,,,The Combination,observed,1888-89,1910-11
+MANCHESTER_SENIOR_CUP,Manchester Senior Cup,Manchester and District Senior Cup,cup,observed,domestic,club,,,Manchester FA,observed,1884-85,
+FRIENDLY,Friendly,Friendly match,other,observed,domestic,club,,,,not_applicable,1878-79,
+WARTIME_LANCASHIRE_PRINCIPAL,Lancashire Section Principal Tournament,Football League Lancashire Section (Principal Tournament),league,observed,domestic,club,,,The Football League,observed,1915-16,1918-19
+WARTIME_LANCASHIRE_SUBSIDIARY,Lancashire Section Subsidiary Tournament,Football League Lancashire Section (Subsidiary Tournament),league,observed,domestic,club,,,The Football League,observed,1915-16,1918-19
+WARTIME_REGIONAL_LEAGUE,War League Western Division|War League North Regional League|War League North Regional League First Championship,Football League War League (regional),league,observed,domestic,club,,,The Football League,observed,1939-40,1945-46
+WARTIME_LEAGUE_SECOND_CHAMPIONSHIP,War League North Regional League Second Championship,"Football League North, Second Championship",league,observed,domestic,club,,,The Football League,observed,1941-42,1944-45
+WAR_LEAGUE_CUP,War League Cup,Football League War Cup,cup,observed,domestic,club,,,The Football League,observed,1939-40,1940-41

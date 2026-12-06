@@ -113,6 +113,17 @@ COMPS = {
     "Screen Sports Super Cup": ("FOOTBALL_LEAGUE_SUPER_CUP", "Football League Super Cup (Screen Sport Super Cup)", "cup", "domestic", "The Football League", "1985-86", "1985-86"),
     "Football League Centenary Tournament": ("CENTENARY_TROPHY", "Football League Centenary Trophy", "cup", "domestic", "The Football League", "1988-89", "1988-89"),
     "Lancashire Cup": ("LANCASHIRE_CUP", "Lancashire Senior Cup", "cup", "domestic", "Lancashire FA", "1879-80", None),
+    # 1880-1902 matches from Wikipedia (PR 7); Alliance and Combination are official leagues (owner ruling 2026-12-05).
+    "Football Alliance": ("FOOTBALL_ALLIANCE", "Football Alliance", "league", "domestic", "Football Alliance", "1889-90", "1891-92"),
+    "The Combination": ("THE_COMBINATION", "The Combination", "league", "domestic", "The Combination", "1888-89", "1910-11"),
+    "Manchester Senior Cup": ("MANCHESTER_SENIOR_CUP", "Manchester and District Senior Cup", "cup", "domestic", "Manchester FA", "1884-85", None),
+    "Friendly": ("FRIENDLY", "Friendly match", "other", "domestic", None, "1878-79", None),
+    # Wartime competitions (tools/wartime_matches in the match stack; kept but not official, owner ruling 2026-12-05).
+    "Lancashire Section Principal Tournament": ("WARTIME_LANCASHIRE_PRINCIPAL", "Football League Lancashire Section (Principal Tournament)", "league", "domestic", "The Football League", "1915-16", "1918-19"),
+    "Lancashire Section Subsidiary Tournament": ("WARTIME_LANCASHIRE_SUBSIDIARY", "Football League Lancashire Section (Subsidiary Tournament)", "league", "domestic", "The Football League", "1915-16", "1918-19"),
+    "War League North Regional League": ("WARTIME_REGIONAL_LEAGUE", "Football League War League (regional)", "league", "domestic", "The Football League", "1939-40", "1945-46"),
+    "War League North Regional League Second Championship": ("WARTIME_LEAGUE_SECOND_CHAMPIONSHIP", "Football League North, Second Championship", "league", "domestic", "The Football League", "1941-42", "1944-45"),
+    "War League Cup": ("WAR_LEAGUE_CUP", "Football League War Cup", "cup", "domestic", "The Football League", "1939-40", "1940-41"),
 }
 CODEMETA = {v[0]: v for v in COMPS.values()}
 # Season-table column group per competition code (to cross-check match lists)
@@ -288,7 +299,9 @@ match_app_rows = []
 
 def goals_of(e):
     """Goals from the line-up entry: number of goal minutes listed, else the icon count."""
-    times = re.findall(r"\d+(?:\+\d+)?'", e.get("goal_times") or "")
+    # "90'+2'" and "90' +1'" are one stoppage-time goal, not two.
+    gt = re.sub(r"(\d+)'?\s*\+\s*(\d+)'?", r"\1+\2'", e.get("goal_times") or "")
+    times = re.findall(r"\d+(?:\+\d+)?'", gt)
     return max(len(times), int(e.get("goal_icons") or 0))
 
 
@@ -1006,7 +1019,8 @@ for sid in all_seasons:
          "league_tier": TIER.get(code), "league_tier_status": "observed" if code else ("not_applicable" if y < 1892 else "unknown"),
          "season_note": None, "needs_review": y < 1892}
     if y < 1892:
-        r["season_note"] = "Before Football League membership; only FA Cup matches are recorded as competitive (MUFCInfo)."
+        r["season_note"] = ("Before Football League membership. FA Cup, Manchester Senior Cup and Lancashire Cup matches are official "
+                             "cup matches (owner ruling 2026-12-05); friendlies are not competitive.")  # see tools/fixes/fix_player_tables.py for league codes and added seasons
     if validate(CH.Season, r, f"season {sid}"):
         seasons_out.append(r)
         src("mufc_seasons", sid, LEAGUE_URL, None, "normalized")
