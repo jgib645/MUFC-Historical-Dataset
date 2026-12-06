@@ -4,8 +4,8 @@
 
 - **MUFCInfo match pages** have no assist field. 58 assists are mentioned in match notes ("Stan Pearson provides 4
   assists", 1937; "George Best creates two assists for Law then Charlton", 1971). These were read by hand into
-  `mufcinfo_assist_notes.csv` with the quote, and linked to players and matches by `build.py`. 46 are single-match
-  counts (1937 to 2026); 12 are running totals quoted in a note (e.g. Bruno Fernandes' 100th assist, 2026).
+  `mufcinfo_assist_notes.csv` with the quote, and linked to players and matches by `build.py`. 45 are single-match
+  counts (1937 to 2026); 13 are running totals or season/career totals quoted in a note (e.g. Bruno Fernandes' 100th assist, 2026).
 - **MUFCInfo biographies** mention assists in prose on 62 player pages, mostly round career figures; not tabulated.
 - **Wikipedia** season and player articles do not carry assist columns.
 
