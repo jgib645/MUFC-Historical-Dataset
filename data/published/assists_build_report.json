@@ -1,0 +1,76 @@
+{
+ "claims": 416,
+ "rows": 974,
+ "by_status": {
+  "unassisted_penalty": 581,
+  "assisted": 302,
+  "unassisted_direct_corner": 4,
+  "unassisted_direct_free_kick": 87
+ },
+ "by_evidence": {
+  "by_definition": 581,
+  "reported": 83,
+  "inferred_from_description": 296,
+  "deduced_from_count": 14
+ },
+ "by_link": {
+  "goal_linked_from_scorer_list": 581,
+  "goal_linked_only_goal_by_scorer": 290,
+  "goal_linked_by_near_minute": 7,
+  "match_level_count": 16,
+  "scorer_has_several_goals": 15,
+  "goal_linked_by_minute": 38,
+  "goal_linked_by_hand": 27
+ },
+ "corroborated": 20,
+ "disputed": 0,
+ "coverage_by_era": {
+  "pre-1915": {
+   "united_goals": 1888,
+   "penalties": 74,
+   "assists_recorded": 5
+  },
+  "1915-1946": {
+   "united_goals": 1325,
+   "penalties": 58,
+   "unassisted_set_piece": 2,
+   "assists_recorded": 4,
+   "assists_not_linked_to_goal": 4
+  },
+  "1946-1970": {
+   "united_goals": 2391,
+   "penalties": 96,
+   "unassisted_set_piece": 2,
+   "assists_recorded": 5,
+   "assists_not_linked_to_goal": 1
+  },
+  "1970-1992": {
+   "united_goals": 1729,
+   "penalties": 118,
+   "assists_recorded": 18,
+   "assists_not_linked_to_goal": 3,
+   "unassisted_set_piece": 5
+  },
+  "1992-2004": {
+   "united_goals": 1307,
+   "penalties": 63,
+   "assists_recorded": 33,
+   "unassisted_set_piece": 37
+  },
+  "2004-2012": {
+   "united_goals": 912,
+   "assists_recorded": 148,
+   "penalties": 55,
+   "unassisted_set_piece": 25
+  },
+  "2012-present": {
+   "united_goals": 1355,
+   "assists_recorded": 106,
+   "penalties": 116,
+   "unassisted_set_piece": 20,
+   "assists_not_linked_to_goal": 25
+  }
+ },
+ "reported_totals": 12,
+ "problems": []
+}
