@@ -26,3 +26,12 @@ Rules used:
 
 Raw pages used for the 2026-12-05 build: `/mnt/project-files/raw_cache/awards_pages_2026-12-05.tar.gz`.
 Credit: MUFCInfo (permission 2026-11-21) and Wikipedia (CC BY-SA).
+
+## premierleague.com articles (`premierleague_curated.csv`)
+
+Club award winners from 2025 onward (fan-vote Player of the Match, Player and Goal of the Month, Goal of the Season, men's and women's),
+the Premier League Player of the Matchweek, and a few Premier League awards. premierleague.com draws article bodies by script, so each
+row is transcribed from the article's title and summary; the URL and publication date come from the site map
+(`https://www.premierleague.com/sitemap.xml`). `table` is `award`, `potm` (also written to `mufc_player_of_the_match.csv`) or
+`corroborate` (adds premierleague.com as the second source of a row already built from Wikipedia). The build checks every
+player id against the recipient's name. manutd.com is not used: it answers automated requests with a Cloudflare check.

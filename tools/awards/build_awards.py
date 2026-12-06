@@ -533,6 +533,39 @@ for page, sel, cmap, month in TOURN:
                         review_reason="selection by France Football and L'Équipe, not an official FIFA award" if "contemporary" in variant else "",
                         notes="United player at the time: appeared for United in the season containing the tournament.")
 
+# ---------------------------------------------------------------- premierleague.com (club and Premier League articles)
+# Curated from article titles and summaries (the article bodies are drawn by script and are not in the page).
+# One row per article; see tools/awards/README.md.
+CURATED = os.path.join(os.path.dirname(os.path.abspath(__file__)), "premierleague_curated.csv")
+match_by_id = {m["match_id"]: m for m in matches}
+for c in csv.DictReader(open(CURATED, encoding="utf-8")):
+    pid = c["canonical_player_id"]
+    if pid:
+        assert pid in players and norm(players[pid]["display_name"])[-1] == norm(c["recipient_name"])[-1], (pid, c["recipient_name"])
+    if c["table"] == "corroborate":
+        hits = [r for r in ROWS if r["award_id"] == c["award_id"] and r["season_id"] == c["season_id"] and r["award_month"] == c["award_month"]
+                and r["canonical_player_id"] == pid]
+        assert len(hits) == 1, c
+        hits[0].update(secondary_source="premierleague", secondary_source_url=c["source_url"], verification_status="corroborated")
+        continue
+    m = match_by_id.get(c["match_id"]) if c["match_id"] else None
+    common = dict(award_id=c["award_id"], award_variant=c["award_variant"], season_id=c["season_id"],
+                  season_id_status="calculated" if c["award_month"] else "observed", award_month=c["award_month"],
+                  award_year=(c["award_month"] or (m["match_date"] if m else ""))[:4], award_date=m["match_date"] if m and c["award_id"] in ("AW010", "AW060") else "",
+                  match_id=c["match_id"], team_code=c["team_code"], canonical_player_id=pid, recipient_name=c["recipient_name"],
+                  recipient_link_method="curated_name" if pid else ("not_in_players_table" if c["team_code"] == "women" else "unmatched"),
+                  while_at_club="true", source="premierleague", source_url=c["source_url"], needs_review=c["needs_review"],
+                  review_reason=c["review_reason"], notes=c["notes"])
+    if c["award_id"] == "AW010" and not m["season_id"] == c["season_id"]:
+        common["season_id"] = m["season_id"]
+    add(**common)
+    if c["table"] == "potm":
+        POTM.append(dict(match_id=m["match_id"], match_date=m["match_date"], season_id=m["season_id"], competition_code=m["competition_code"],
+                         award_label="Player of the Match (Manchester United fan vote)", awarded_by="Manchester United (fan vote)",
+                         recipient_name=c["recipient_name"], recipient_club="Manchester United", is_mufc_player="true", canonical_player_id=pid,
+                         source="premierleague", source_url=c["source_url"], verification_status="single_source", needs_review="false", review_reason=""))
+REPORT.setdefault("notes", []).append(f"premierleague.com curated rows: {sum(1 for _ in open(CURATED)) - 1}")
+
 for r in ROWS:
     if r["award_id"] == "AW041" and r["season_id"] < "2017-18":
         r["award_variant"] = "Top assists in the Premier League (before the Playmaker award existed)"
@@ -573,11 +606,17 @@ for c in CATALOGUE:
     fs = season_of_label(first) or (season_ending(int(first[:4])) if re.match(r"\d{4}", first or "") else None)
     ls = season_of_label(last) or (season_ending(int(last[:4])) if re.match(r"\d{4}", last or "") else cur)
     for s in all_seasons:
-        if s > cur: continue
+        n = won.get((aw, s), 0)
+        if s > cur:
+            # season in progress: list only awards already won by a United player this season
+            if n: cov.append(dict(award_id=aw, season_id=s, coverage_status="partial", mufc_records=n, note="season in progress"))
+            continue
         if fs and s < fs: continue
         if s > ls: continue
+        if not fs and status == "partial" and aw != "AW010":
+            if n: cov.append(dict(award_id=aw, season_id=s, coverage_status="partial", mufc_records=n, note=c[15]))
+            continue
         if not fs and status != "not_collected" and aw != "AW010": continue
-        n = won.get((aw, s), 0)
         if aw == "AW010":
             k = "partial"
             note = f"{potm_by_season.get(s, 0)} of {matches_by_season.get(s, 0)} matches have a player of the match in mufc_player_of_the_match.csv"

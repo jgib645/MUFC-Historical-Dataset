@@ -1194,7 +1194,7 @@ One row = one award that a United player or staff member can win. The catalogue 
 | `first_awarded` | text `YYYY` or `YYYY-YY` / `YYYY-MM` | Optional | None. | Blank when unknown. | |
 | `last_awarded` | text | Optional | None. | Blank = still awarded. | |
 | `records_placings` | boolean | Required | None. | `true` when the source ranks runners-up. | |
-| `primary_source` | text | Optional | None. | `mufcinfo` or `wikipedia`. | |
+| `primary_source` | text | Optional | None. | `mufcinfo`, `wikipedia` or `premierleague`. | |
 | `source_pages` | text | Optional | None. | `;`-separated page titles. Required unless `not_collected`. | |
 | `collection_status` | enum {`collected`, `partial`, `not_collected`} | Required | None. | `partial`/`not_collected` require `coverage_note`. | |
 | `coverage_note` | text | Optional | None. | Why coverage is incomplete. | |
@@ -1219,7 +1219,7 @@ One row = one award won, one ranked placing, one team-of-the-year selection, or 
 | `canonical_player_id` | text `P#####` | Optional | None. | FK → dataset 1. Blank for women's and staff awards. | Women's players are not in `mufc_players.csv` yet. |
 | `staff_id` | text `S#####` | Optional | None. | FK → `mufc_staff.csv`. Never both ids. | |
 | `recipient_name` | text | Required | None. | As printed by the source. | |
-| `recipient_link_method` | text | Optional | None. | `wiki_link`, `name`, `mufcinfo_player_page`, `mufcinfo_lineup`, `united_lineup_surname`, `not_in_players_table`, `group_award`, `unmatched`, `ambiguous`. | |
+| `recipient_link_method` | text | Optional | None. | `wiki_link`, `name`, `mufcinfo_player_page`, `mufcinfo_lineup`, `united_lineup_surname`, `not_in_players_table`, `group_award`, `curated_name` (premierleague.com rows, player id checked against the name), `unmatched`, `ambiguous`. | |
 | `while_at_club` | enum {`true`, `false`, `unknown`} | Required | None. | Players: season within first/last United season. Staff: overlaps a tenure. | |
 | `result` | enum {`winner`, `second`, `third`, `ranked`, `team_selection`, `inductee`, `special_award`} | Required | None. | `ranked` requires `placing_rank`. | |
 | `placing_rank` | integer | Optional | None. | | |
@@ -1227,7 +1227,7 @@ One row = one award won, one ranked placing, one team-of-the-year selection, or 
 | `stat_value` | number | Optional | Value + `stat_value_status` ∈ {`observed`, `not_applicable`}. | Goals, clean sheets, assists or points behind the award, as printed. | |
 | `stat_unit` | text | Optional | None. | Required with a value. | |
 | `club_text` | text | Optional | None. | Club cell as printed (shows shared or mid-season moves). | |
-| `source` | text | Required | None. | `mufcinfo` or `wikipedia`. | |
+| `source` | text | Required | None. | `mufcinfo`, `wikipedia` or `premierleague`. | |
 | `source_url` | text | Required | None. | | |
 | `secondary_source` | text | Optional | None. | | |
 | `secondary_source_url` | text | Optional | None. | | |
@@ -1283,6 +1283,7 @@ One row = one award and one season in which the award existed (from `first_award
 - **P-11-1** (OWNER-APPROVED 2026-12-05: "Only MUFC awards or International (such as FIFA) awards should count … No 'other' club awards should be counted nor tracked.") Scope: club and international awards won while at United, plus career honours (halls of fame, lifetime/merit/tribute awards) for anyone who played for or managed United, flagged with `while_at_club`. Awards won at other clubs are not included or tracked. "At United" for national-team tournament awards = played for United in the season containing the tournament.
 - **P-11-2** (OWNER-APPROVED 2026-12-05) Calendar-year awards (Ballon d'Or to 2021, FIFA awards, halls of fame) take the season ending in that year (`calculated`).
 - **P-11-3** Ranked placings (2nd, 3rd, finalist ranks) are kept where the source ranks them.
-- **P-11-4** Player of the match for every match: no permitted source has it. Filled from Wikipedia final articles (48 of 83 finals) and MUFCInfo match notes that say "MOTM" (34 matches). Owner agreed 2026-12-05 to allow manutd.com and premierleague.com; pending until the environment's network policy lets them through.
+- **P-11-4** Player of the match for every match: no permitted source has it. Filled from Wikipedia final articles (48 of 83 finals) and MUFCInfo match notes that say "MOTM" (34 matches). Owner agreed 2026-12-05 to allow manutd.com and premierleague.com, and the network was opened 2026-12-06. manutd.com answers automated requests with a Cloudflare "Attention Required" check, so it is not used (anti-bot checks are not bypassed). premierleague.com carries Manchester United club articles from 2025 onward; their titles and summaries (the bodies are drawn by script) name the club's fan-vote Player of the Match, Player and Goal of the Month and Goal of the Season, men's and women's. These are transcribed in `tools/awards/premierleague_curated.csv`, one row per article with its URL and publication date (from the site map). Seasons before 2025 remain uncollected for these club awards.
 - **P-11-5** Women's, academy and reserve awards are included with blank `canonical_player_id` where the person is not in `mufc_players.csv`.
 - **P-11-6** FIFA World Cup, European Championship and Club World Cup awards are collected for players who played for United that season: official awards, the World Cup fans' Dream Team, and (flagged) the 1966 France Football/L'Équipe Golden Ball pick. Media all-star teams are not collected.
+- **P-11-7** Premier League Player of the Matchweek (AW060) is an official award from 2025-26 (it replaced the catalogue's earlier 'no official weekly award' entry). Winners come from the premierleague.com list for each season; a United winner is linked to the club's Nth league match of the season for matchweek N (checked against each article's publication date). New catalogue entries: AW011 club Goal of the Month, AW012 Women Player of the Month, AW013 Women Goal of the Month, AW014 Women Goal of the Season, AW015 Women Player of the Match (fan vote), AW061 Premier League Under-18 Player of the Season, AW062 WSL Goal of the Month. In `mufc_award_coverage.csv`, the current season (2026-27) is listed only for awards already won by a United player, as `partial` with note 'season in progress'; club awards with no known first edition list only the seasons that have a record.

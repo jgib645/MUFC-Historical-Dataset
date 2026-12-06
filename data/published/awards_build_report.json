@@ -94,10 +94,13 @@
   "AW085 2016-17 Cristiano Ronaldo (2)",
   "AW085 2017-18 Cristiano Ronaldo (2)"
  ],
+ "notes": [
+  "premierleague.com curated rows: 49"
+ ],
  "counts": [
-  "awards rows 733",
-  "potm rows 85",
-  "coverage rows 2831",
-  "needs_review 9"
+  "awards rows 777",
+  "potm rows 88",
+  "coverage rows 2479",
+  "needs_review 13"
  ]
 }
