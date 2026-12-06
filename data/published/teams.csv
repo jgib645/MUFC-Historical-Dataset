@@ -1,0 +1,9 @@
+team_code,team_name,team_type,age_level,valid_from,valid_to
+first_team,Manchester United (first team),first_team,,1878,
+reserves,Reserves,reserve,,1878,
+u23,Under-23s,academy,U23,,
+u21,Under-21s,academy,U21,,
+u18,Under-18s,academy,U18,,
+women,Manchester United Women,women,,2018,
+women_u21,Manchester United Women Under-21s,women,U21,,
+board,Club board and executive,first_team,,,

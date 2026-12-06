@@ -1,0 +1,20 @@
+owner_id,owner_name,owner_type,controlled_by_owner_id,staff_id,owner_note,needs_review,source_url
+OW00001,Lancashire and Yorkshire Railway,company,,,"Newton Heath LYR was the works team of the railway depot, 1878 to 1892",false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00002,Newton Heath (limited company shareholders),other_institution,,,Club became a limited company in 1892,false,https://theprint.in/sport/a-short-history-of-manchester-uniteds-ownership/1230897
+OW00003,John Henry Davies,individual,,,Rescued the club in 1902 with three other local businessmen; principal benefactor until his death in Oct 1927,false,https://en.wikipedia.org/wiki/Manchester_United
+OW00004,James W. Gibson,individual,,,Invested in and took control of the club in Dec 1931; died 1951,false,https://en.wikipedia.org/wiki/Manchester_United
+OW00005,Lillian Gibson,individual,,,Widow of James Gibson; inherited the holding in 1951 and died Jan 1971 (the Glazer-ownership article names her Violet),false,https://en.wikipedia.org/wiki/Manchester_United ; https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00006,Alan Gibson,individual,,,Son of James Gibson; sold shares to Martin Edwards,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00007,Louis Edwards,individual,,S00077,,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00008,Martin Edwards,individual,,S00078,,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00009,London Stock Exchange public shareholders,public_shareholders,,,Free float 1991 to 2005,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00010,Cubic Expression,company,,,Investment vehicle of John Magnier and J. P. McManus,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00011,John Magnier and J. P. McManus,family_group,,,Owners of Cubic Expression,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00012,Harry Dobson,individual,,,,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00013,Glazer family,family_group,,,Malcolm Glazer (died 28 May 2014) and his children,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00014,Red Football,company,OW00013,,Glazer holding company for the takeover; later Red Football Shareholder Limited,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00015,New York Stock Exchange Class A shareholders,public_shareholders,,,Free float from the Aug 2012 IPO,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00016,Baron Capital,company,,,,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00017,Jim Ratcliffe,individual,,,,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00018,Trawlers Ltd,company,OW00017,,Ratcliffe's vehicle for the Feb 2024 purchase,false,https://en.wikipedia.org/wiki/Glazer_ownership_of_Manchester_United
+OW00019,INEOS,company,OW00017,,Ratcliffe's company; took over the holding from Trawlers Ltd on 19 Dec 2024 (SEC filing),false,https://www.irishtimes.com/sport/soccer/2024/12/19/jim-ratcliffe-increases-manchester-united-stake-to-almost-29/
