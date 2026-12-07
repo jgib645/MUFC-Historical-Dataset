@@ -4,6 +4,22 @@ A historical dataset of Manchester United players and club history, from Newton 
 
 Historical data in this project is drawn with thanks from [MUFCInfo](https://www.mufcinfo.com), an independent archive of Newton Heath and Manchester United history. Crediting MUFCInfo is the condition of the site owner's permission, so please credit MUFCInfo whenever you use this dataset.
 
+## About this project
+
+My purpose in this project was to create the largest publicly available dataset on the history, players and ownership of Manchester United Football Club.
+
+While studying Applied Data Science at MIT, I wanted to answer questions such as:
+
+- *Who were the greatest players in the club's history?*
+- *Which title winning squad was the best?*
+- *Have certain ownership interests helped or hurt the club's performance on the pitch?*
+
+Fans have anecdotal evidence to support their beliefs, but I wanted to see what the data said, using machine learning, network analysis and other data science methods. No comprehensive dataset existed, so I created my own with the help of many contributors and archives, credited in the datasheet.
+
+**Share your work.** If you use this dataset, I'd love to hear how you used it and what insights you gained from your analysis. Please open an issue or discussion on this repository, and cite the dataset using the citation file. GGMU
+
+— Jeff Gibson
+
 ## Using the data
 
 Start with [`release/`](release/README.md): the dataset in themed packages (matches, players, staff, ownership and finance, club history), each as CSV and Parquet, plus one SQLite file, a match modelling table and player network edge lists. Read [`release/DATASHEET.md`](release/DATASHEET.md) for sources, coverage gaps and leakage warnings, and cite the dataset with [`CITATION.cff`](CITATION.cff).
