@@ -1,6 +1,6 @@
 # Video-review worksheets
 
-Put the filled assist worksheets here: the 2022-23 MUTV sheet, the season-by-season sheet, and any later ones. Keep the file names as they are, or use any name ending in `.xlsx`. Save over a file as you fill more of it; there is no need to wait until it's finished.
+Put the filled assist worksheets here: the 2022-23 MUTV sheet, the season-by-season sheet, and any later ones. Suggested names: `mufc_assists_video_review_2022-23.xlsx` and `mufc_assists_video_review_seasons.xlsx`; the importer reads any `.xlsx` here. Save over a file as you fill more of it; there is no need to wait until it's finished.
 
 To load them:
 
