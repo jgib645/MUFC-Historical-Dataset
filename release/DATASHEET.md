@@ -24,7 +24,7 @@ This follows the structure of *Datasheets for Datasets* (Gebru et al., 2021). Fi
 | Annual finance rows | 27 | FY2006 to FY2026 |
 | Transfers and loans | 3,245 | Fees reported for 533; GBP nominal |
 | Individual award records | 777 | 92 award types |
-| Goal assists | 974 goals | Partial, see below |
+| Goal assists | 1,023 goals | Partial, see below |
 | Source observations | 45,265 | One per sourced value, with URL |
 
 **Instances.** Each table has one row type, listed with its key in `TABLES.md`. Keys are stable and never renumbered; new rows are appended.
@@ -45,6 +45,7 @@ This follows the structure of *Datasheets for Datasets* (Gebru et al., 2021). Fi
 | Companies House | Red Football group accounts FY2006 to FY2012 | Public filings |
 | Club results releases and SEC filings | Debt and finance FY2013 onward | Public filings |
 | Premier League and other award pages | Individual awards | Facts with URLs |
+| Wyscout public event data set (Pappalardo et al. 2019, *Scientific Data*) | Assists for 47 United goals in the 2017-18 Premier League | CC BY 4.0; credit Wyscout and the paper |
 
 **Authority rules.** MUFCInfo wins where sources disagree; Wikipedia fills fields MUFCInfo lacks and the disagreement is recorded in `sources.csv`. The club's trophy room is the authority for honours years. Transfermarkt was never used (its robots.txt bars the crawler).
 
@@ -64,7 +65,7 @@ This follows the structure of *Datasheets for Datasets* (Gebru et al., 2021). Fi
 From the analyst gap audit (`docs/ANALYST_GAP_AUDIT.md`), ranked by how much they affect analysis:
 
 1. **Captains.** Only 104 matches have an observed captain; no source we can use marks the captain per match, MUFCInfo included. `derived_captain_player_id` (season captain who started) covers 4,026 official matches and is a proxy. Other match-day captains are left blank on purpose.
-2. **Assists are partial.** 974 goals have assist information, from under 1% of goals before 1970 to about 16% in 2004 to 2012. Season and career `assists` stay `not_tracked`; never sum the goal-level table into totals. Permission to use Premier League and UEFA assist data has been requested and is pending; nothing from those sources is included.
+2. **Assists are partial.** 1,023 goals have assist information, from under 1% of goals before 1970 to about 16% in 2004 to 2012. Season and career `assists` stay `not_tracked`; never sum the goal-level table into totals. The 2017-18 Premier League is the best-covered season (53 of 101 goals) because it uses the Wyscout public event data set (CC BY 4.0). Permission to use Premier League and UEFA assist data has been requested and is pending; nothing from those sources is included.
 3. **No yellow cards or goal events per match.** Yellow cards exist only as season totals from Wikipedia, mainly from 1995.
 4. **No opponent strength.** There is no opponent league position or rating; add one if you need it.
 5. **Wartime matches have no line-ups.** Scorers only. 71 wartime-only guest players have records (28 identified, 3 probable, 40 known by name only); 40 of those records rest on a surname alone, and 9 wartime scorer rows are left unlinked as uncertain (see `notes/README_WARTIME.md`).

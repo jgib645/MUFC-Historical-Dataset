@@ -1601,7 +1601,7 @@ One row = one weekly wage paid by United to a player, as published. Only figures
 
 ## Part 13 — Goal assists (datasets 40–42; owner request 2026-12-06)
 
-`mufc_goal_assists.csv` (one row per United goal whose assist, or lack of one, a source states), `mufc_assist_coverage.csv` (per season) and `mufc_assist_totals_reported.csv` (totals as a source states them). Column meanings, sourcing rules and status values are in `tools/assists/GOAL_ASSISTS.md`. Season and career `assists` in datasets 3 and later stay `not_tracked`: the goal-level table is partial and must not be summed into totals. A goal with no row has an unknown assist, never zero.
+`mufc_goal_assists.csv` (one row per United goal whose assist, or lack of one, a source states), `mufc_assist_coverage.csv` (per season) and `mufc_assist_totals_reported.csv` (totals as a source states them). Column meanings, sourcing rules and status values are in `tools/assists/GOAL_ASSISTS.md`. Season and career `assists` in datasets 3 and later stay `not_tracked`: the goal-level table is partial and must not be summed into totals. A goal with no row has an unknown assist, never zero. Since 2026-12-09 the 2017-18 Premier League rows also come from the Wyscout public event data set (CC BY 4.0, `source_types` = `wyscout_event_data`; owner-approved); `tools/assists/GOAL_ASSISTS.md` gives the credit and cross-check.
 
 ## Part 14 — Research release packages and extracts (owner approval 2026-12-06)
 
