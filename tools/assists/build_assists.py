@@ -20,7 +20,9 @@ Outputs (data/published/)
 
 Rules
   * An assist is recorded only when a source says or describes it. Nothing is guessed.
-  * evidence_status: reported (the source says "assist"/"set up"), inferred_from_description
+  * The assist definition is in GOAL_ASSISTS.md ("Assist definition").
+  * evidence_status: reported (the source says "assist"/"set up"), observed (recorded from video
+    by the named observer, source_type video_review), inferred_from_description
     (the source describes the pass or cross the goal came from), deduced_from_count (the
     source gives a count that pins the goals), by_definition (penalties have no assist).
   * Woodwork or goalkeeper rebounds, defensive deflections and own goals give no assist; the
@@ -33,7 +35,7 @@ import collections, csv, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from scorers import norm, parse_scorers  # noqa: E402
 
-EVIDENCE_RANK = {'reported': 0, 'deduced_from_count': 1, 'inferred_from_description': 2, 'by_definition': 3}
+EVIDENCE_RANK = {'reported': 0, 'observed': 0, 'deduced_from_count': 1, 'inferred_from_description': 2, 'by_definition': 3}
 ERAS = [('1878-79', '1914-15', 'pre-1915'), ('1915-16', '1945-46', '1915-1946'),
         ('1946-47', '1969-70', '1946-1970'), ('1970-71', '1991-92', '1970-1992'),
         ('1992-93', '2003-04', '1992-2004'), ('2004-05', '2011-12', '2004-2012'),
@@ -154,6 +156,9 @@ def main(matches_csv, root):
     wy = os.path.join(here, 'wyscout_claims.csv')      # Wyscout public data, 2017-18 Premier League
     if os.path.exists(wy):
         claims += read(wy)
+    video = os.path.join(here, 'video_review_claims.csv')  # owner's own video review (source_type video_review)
+    if os.path.exists(video):
+        claims += read(video)
     problems = []
 
     goals_by_match = {}

@@ -26,23 +26,67 @@ data (its licence forbids redistribution).
 | `build_assists.py` | Builds the published tables. `python tools/assists/build_assists.py <path to mufc_matches.csv>` |
 | `scorers.py` | MUFCInfo scorer-list parser, copied from the winning-goals tool. |
 
-## Rules applied when reading sources
+## Assist definition (owner-approved 2026-12-09)
 
-- An assist is the last pass, cross, corner, free kick, flick-on or knock-down by a United
-  player before the goal. A mis-hit shot that a team-mate redirects counts, with a note.
-- No assist when the ball came off the woodwork, a goalkeeper save or a defender's
-  clearance, and none for own goals. A deflected shot keeps its assist status.
-- Goals direct from a free kick or corner are recorded as unassisted. Every penalty in
-  MUFCInfo's scorer lists is recorded as unassisted by definition.
-- Nothing is guessed. Where the scorer is clear but the goal is not (several goals in the
-  match), the row stays with `goal_link_status` = `scorer_has_several_goals`. Where a
-  source gives only a count ("set up three goals"), the row is `match_level_count`.
+This is the rule for every claim, whether read from a source or recorded from video. It
+follows Opta's published Goal Assist definition (Stats Perform, "Opta Event Definitions":
+"the final touch from a teammate, which leads to the recipient of the ball scoring a goal").
+
+**An assist is** the last touch by a United team-mate before the scorer's goal, when the
+ball goes from that touch to the scorer without an opponent's save, block or clearance, and
+without hitting the woodwork. At most one assist per goal; the pass before it (a "second
+assist") is not counted.
+
+| # | Situation | Assist? |
+|---|---|---|
+| 1 | Intentional pass or cross to the scorer | Yes |
+| 2 | Pass to the scorer that an opponent deflects but still reaches him | Yes |
+| 3 | Pass meant for another player that an opponent deflects to the scorer | **No**, unless it would have reached the scorer anyway (Opta: the pass must be travelling to the scorer "irrespective of the deflection") |
+| 4 | Rebound from a blocked shot | No |
+| 5 | Rebound from a goalkeeper's save | No |
+| 6 | Shot hits the post or bar and the rebound falls to the scorer | No |
+| 7 | Intentional pass played off the woodwork to the scorer | No (flag it in the note; very rare) |
+| 8 | Cross that comes off the woodwork to the scorer | No |
+| 9 | Pass to the scorer, whose first shot is saved or blocked and who scores the rebound | **No**: the ball came off a save or block. Opta's published text gives no exception for the same player; the fantasy game (FPL) does, but FPL rules are not used here. Flag it in the note. |
+| 10 | A shot that a team-mate deflects or redirects into the goal | Yes: the shooter gets the assist, the team-mate the goal (note it) |
+| 11 | A shot that touches two or more team-mates before going in | No (flag it in the note) |
+| 12 | Indirect free kick, corner or throw-in played to the scorer | Yes |
+| 13 | Goal kick or goalkeeper's throw or kick straight to the scorer | Yes |
+| 14 | Flick-on or headed knock-down to the scorer | Yes: the flick-on is the last touch |
+| 15 | Winning a penalty or a free kick | No |
+| 16 | Goal direct from a free kick or corner | No (`unassisted_direct_free_kick` / `unassisted_direct_corner`) |
+| 17 | Penalty | No (`unassisted_penalty`), unless the taker passes to a team-mate who scores |
+| 18 | Own goal by an opponent | No assist and no row |
+
+**Other rules.** Nothing is guessed. Where the scorer is clear but the goal is not (several
+goals in the match), the row stays with `goal_link_status` = `scorer_has_several_goals`.
+Where a source gives only a count ("set up three goals"), the row is `match_level_count`.
+Rows from the Wyscout data follow Wyscout's own assist tag (tag 301), which is close to the
+Opta rule but was not reviewed against video one by one.
+
+## Recording assists from video (`video_review`)
+
+Assists the owner records by watching footage are claims like any other, in
+`tools/assists/video_review_claims.csv` (same columns as `assist_claims.csv`; the build reads
+it when it exists). They are the observer's own record of match facts, published under
+this dataset's CC BY 4.0 licence.
+
+| Column | Value for a video claim |
+|---|---|
+| `source_type` | `video_review` |
+| `evidence_status` | `observed` |
+| `source_url` | Where the footage can be found, if it has a public page (e.g. an MUTV or YouTube page). The footage itself is never stored or copied. |
+| `source_quote` | Footage reference and time, then what was seen, e.g. `MUTV highlights, 01:42: Giggs crosses from the left, Yorke heads in` |
+| `note` | `observer: <name>`, plus any flag the table above asks for |
+
+Where a video claim differs from MUFCInfo, Wikipedia or Wyscout, both claims are kept and
+the row is marked `disputed`; where they agree it is `corroborated`.
 
 ## Outputs (data/published/)
 
 | Column | Meaning |
 |---|---|
-| `mufc_goal_assists.csv` | One row per goal with assist information. `goal_list_position` is the goal's place in MUFCInfo's scorer list (not chronological). `goal_assist_status`: `assisted`, `unassisted_direct_free_kick`, `unassisted_direct_corner`, `unassisted_penalty`. `evidence_status`: `reported` (source says "assist"/"set up"), `inferred_from_description` (source describes the pass), `deduced_from_count`, `by_definition` (penalties). `conflict_status`: `corroborated` when two sources agree. `goal_link_status` says how the goal was identified. |
+| `mufc_goal_assists.csv` | One row per goal with assist information. `goal_list_position` is the goal's place in MUFCInfo's scorer list (not chronological). `goal_assist_status`: `assisted`, `unassisted_direct_free_kick`, `unassisted_direct_corner`, `unassisted_penalty`. `evidence_status`: `reported` (source says "assist"/"set up"), `observed` (recorded from video by the named observer), `inferred_from_description` (source describes the pass), `deduced_from_count`, `by_definition` (penalties). `conflict_status`: `corroborated` when two sources agree. `goal_link_status` says how the goal was identified. |
 | `mufc_assist_coverage.csv` | Per season: United goals in competitive matches and how many have assist information. |
 | `mufc_assist_totals_reported.csv` | Source-stated totals, with the date they applied to. |
 | `assists_build_report.json` | Counts, coverage by era, and any problems (none at build time). |
