@@ -97,3 +97,45 @@ def test_unknown_is_not_zero():
     for r in rows("mufc_fiscal_year_equity"):
         if not r["year_end_market_value_gbp"]:
             assert r["year_end_market_value_status"] == "unknown"
+
+
+def _fetch_module():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("stock_fetch", ROOT / "tools" / "stock" / "fetch_daily.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def test_output_folder_is_gitignored():
+    assert "data/local/" in (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
+
+
+@pytest.mark.parametrize("source", ["tiingo", "twelvedata", "csv"])
+def test_fetch_daily_builds_local_series(tmp_path, monkeypatch, source):
+    mod = _fetch_module()
+    monkeypatch.setattr(mod, "LOCAL", tmp_path)
+    if source == "tiingo":
+        monkeypatch.setattr(mod, "_get_json", lambda url: [
+            {"date": "2021-03-10T00:00:00.000Z", "close": 19.94, "adjClose": 19.5, "volume": 100},
+            {"date": "2021-03-11T00:00:00.000Z", "close": 19.50, "adjClose": 19.1, "volume": 200}])
+    elif source == "twelvedata":
+        monkeypatch.setattr(mod, "_get_json", lambda url: {"status": "ok", "values": [
+            {"datetime": "2021-03-10", "close": "19.94", "volume": "100"},
+            {"datetime": "2021-03-11", "close": "19.50", "volume": "200"}]})
+    prices = tmp_path / "p.csv"
+    prices.write_text("Date,Close,Volume\n2021-03-10,19.94,100\n2021-03-11,19.50,200\n", encoding="utf-8")
+    fx = tmp_path / "fx.csv"
+    fx.write_text("observation_date,DEXUSUK\n2021-03-10,1.3899\n2021-03-11,1.3980\n", encoding="utf-8")
+    out = tmp_path / "daily.csv"
+    argv = ["fetch_daily.py", "--source", source, "--fx", str(fx), "--out", str(out), "--api-key", "x"]
+    if source == "csv":
+        argv += ["--prices", str(prices)]
+    monkeypatch.setattr("sys.argv", argv)
+    mod.main()
+    with open(out, encoding="utf-8", newline="") as f:
+        got = list(csv.DictReader(f))
+    assert [r["date"] for r in got] == ["2021-03-10", "2021-03-11"]
+    assert got[0]["shares_outstanding"] == "162939193"
+    assert abs(float(got[0]["close_gbp"]) - 19.94 / 1.3899) < 1e-3
+    assert got[1]["match_on_day"] == "true"  # Europa League tie on 11 Mar 2021

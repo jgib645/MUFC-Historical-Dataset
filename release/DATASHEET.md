@@ -78,7 +78,7 @@ From the analyst gap audit (`docs/ANALYST_GAP_AUDIT.md`), ranked by how much the
 11. **Player attributes.** Preferred foot is empty; primary position is filled for 38% and date of birth for 84%.
 12. **Coaching staff before the Ferguson era is sparse**, which reflects how few staff clubs had.
 13. **Debt figures start in FY2006.** Share and dividend data go back to the 1991 flotation.
-14. **No daily share prices.** Commercial price feeds forbid redistribution; NYSE prices are given only on dated events (IPO, share sales, the 2024 tender). `tools/stock/fetch_daily.py` builds a daily series locally from prices the user downloads.
+14. **No daily share prices.** Price feeds forbid redistribution, and Tiingo and Twelve Data confirmed in December 2026 that a public file needs a paid licence. NYSE prices are given only on dated events from filings (IPO, share sales, the 2024 tender). `tools/stock/fetch_daily.py` builds the daily series on the user's own machine with their own free Tiingo or Twelve Data key; see `notes/README_STOCK.md`.
 
 ## Uses
 

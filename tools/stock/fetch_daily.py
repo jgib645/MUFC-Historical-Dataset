@@ -1,12 +1,16 @@
 """Build a daily MANU series on your own machine for event studies (not published).
 
-    python tools/stock/fetch_daily.py --prices manu_prices.csv [--out data/local/manu_daily.csv]
+    # with your own free API key (Tiingo or Twelve Data):
+    TIINGO_API_KEY=...      python tools/stock/fetch_daily.py --source tiingo
+    TWELVEDATA_API_KEY=...  python tools/stock/fetch_daily.py --source twelvedata
+    # or with a price file you downloaded yourself:
+    python tools/stock/fetch_daily.py --source csv --prices manu_prices.csv
 
 Why local: daily share prices come from commercial feeds whose terms forbid
-redistribution, so they cannot ship in the CC BY 4.0 release. Download MANU
-daily prices yourself from a provider whose terms you accept, as a CSV with a
-``Date`` column (YYYY-MM-DD) and a ``Close`` column (``Adj Close`` and
-``Volume`` are used when present).
+redistribution (Tiingo and Twelve Data both confirmed in Dec 2026 that a
+public file of MANU prices needs a commercial licence). Their free personal
+plans do allow you to download and analyse the data yourself, so this script
+fetches it with your own key and keeps the result on your machine.
 
 The script then:
 - downloads the US dollar per pound rate (FRED series DEXUSUK, public domain)
@@ -19,7 +23,10 @@ The script then:
   match was played that calendar day, the most recent match on or before the
   day, and the trading-day return, so you can line up returns with results.
 
-Output goes to data/local/, which git ignores. Standard library only.
+Output goes to data/local/ (git-ignored): manu_prices_raw.csv as downloaded and
+manu_daily.csv as built. Do not commit or publish either file. Standard
+library only. A CSV for --source csv needs ``Date`` (YYYY-MM-DD) and ``Close``
+columns; ``Adj Close`` and ``Volume`` are used when present.
 """
 
 from __future__ import annotations
@@ -28,12 +35,17 @@ import argparse
 import bisect
 import csv
 import io
+import json
+import os
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PUB = ROOT / "data" / "published"
 FRED_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSUK"
+LOCAL = ROOT / "data" / "local"
+IPO_DATE = "2012-08-10"
 
 
 def read_csv(path: Path) -> list[dict]:
@@ -56,11 +68,59 @@ def load_fx(path: str | None) -> dict[str, float]:
     return fx
 
 
+def _get_json(url: str):
+    req = urllib.request.Request(url, headers={"User-Agent": "mufc-dataset-fetch/1.0"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def fetch_tiingo(key: str) -> list[dict]:
+    data = _get_json("https://api.tiingo.com/tiingo/daily/MANU/prices?"
+                     + urllib.parse.urlencode({"startDate": IPO_DATE, "token": key}))
+    if not isinstance(data, list):
+        raise SystemExit(f"Tiingo did not return prices: {data}")
+    return [{"Date": d["date"][:10], "Close": d["close"], "Adj Close": d.get("adjClose", ""),
+             "Volume": d.get("volume", "")} for d in data]
+
+
+def fetch_twelvedata(key: str) -> list[dict]:
+    data = _get_json("https://api.twelvedata.com/time_series?" + urllib.parse.urlencode({
+        "symbol": "MANU", "interval": "1day", "start_date": IPO_DATE, "outputsize": 5000,
+        "order": "asc", "apikey": key}))
+    if data.get("status") != "ok":
+        raise SystemExit(f"Twelve Data did not return prices: {data.get('message', data)}")
+    return [{"Date": v["datetime"][:10], "Close": v["close"], "Adj Close": "",
+             "Volume": v.get("volume", "")} for v in data["values"]]
+
+
+def load_prices(args) -> list[dict]:
+    if args.source == "csv":
+        if not args.prices:
+            raise SystemExit("--source csv needs --prices FILE")
+        return read_csv(Path(args.prices))
+    env = {"tiingo": "TIINGO_API_KEY", "twelvedata": "TWELVEDATA_API_KEY"}[args.source]
+    key = args.api_key or os.environ.get(env)
+    if not key:
+        raise SystemExit(f"Set {env} (your own free key) or pass --api-key")
+    rows = fetch_tiingo(key) if args.source == "tiingo" else fetch_twelvedata(key)
+    LOCAL.mkdir(parents=True, exist_ok=True)
+    raw = LOCAL / "manu_prices_raw.csv"
+    with open(raw, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["Date", "Close", "Adj Close", "Volume"], lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    print(f"downloaded {len(rows)} days from {args.source} to {raw}")
+    return rows
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--prices", required=True, help="CSV with Date and Close columns (USD)")
+    ap.add_argument("--source", choices=["tiingo", "twelvedata", "csv"], default="csv",
+                    help="where prices come from (default csv)")
+    ap.add_argument("--prices", help="for --source csv: CSV with Date and Close columns (USD)")
+    ap.add_argument("--api-key", help="your own key; defaults to TIINGO_API_KEY or TWELVEDATA_API_KEY")
     ap.add_argument("--fx", help="Optional saved FRED DEXUSUK CSV instead of downloading")
-    ap.add_argument("--out", default=str(ROOT / "data" / "local" / "manu_daily.csv"))
+    ap.add_argument("--out", default=str(LOCAL / "manu_daily.csv"))
     args = ap.parse_args()
 
     fx = load_fx(args.fx)
@@ -77,12 +137,12 @@ def main() -> None:
                      if r["match_date_granularity"] == "day" and r["match_date"] >= "2012-01-01")
     match_dates = [m[0] for m in matches]
 
-    rows = sorted(read_csv(Path(args.prices)), key=lambda r: r["Date"])
+    rows = sorted(load_prices(args), key=lambda r: r["Date"])
     out, prev_close = [], None
     for r in rows:
         d = r["Date"][:10]
         close = float(r["Close"])
-        adj = float(r["Adj Close"]) if r.get("Adj Close") else None
+        adj = float(r["Adj Close"]) if r.get("Adj Close") not in (None, "") else None
         i = bisect.bisect_right(fx_dates, d) - 1
         rate = fx[fx_dates[i]] if i >= 0 else None
         j = bisect.bisect_right(share_dates, d) - 1

@@ -36,11 +36,23 @@ Built by `tools/stock/build.py` from the transcribed figures in `tools/stock/cur
 
 ## Gaps
 
-- **No daily prices.** Daily MANU prices come from commercial feeds (Yahoo, Nasdaq, Stooq and similar) whose terms forbid redistribution, so they cannot go in a CC BY 4.0 dataset. `tools/stock/fetch_daily.py` builds a daily table on your own machine from a price file you download yourself, adds FRED exchange rates, pounds values, market value and a flag for match days; its output is git-ignored.
-- **NYSE year-end prices** are therefore blank in the panel; dated event prices are filled.
+- **No daily prices.** Daily MANU prices come from commercial feeds whose terms forbid redistribution. In December 2026 Tiingo and Twelve Data were both asked for permission and both said a public file of MANU prices needs a paid commercial licence. So the dataset ships no daily prices and nothing derived from them. Prices published here come only from company filings and the other sources named on each row.
+- **NYSE year-end prices** are therefore blank in the panel; dated event prices are filled. Join `data/local/manu_daily.csv` to `mufc_fiscal_year_equity` on the period end date to fill them locally.
 - **LSE prices** for 1992-1994, 1996 and 1997 year ends are not in the annual reports read.
 - **Buybacks:** none found. The plc holds treasury shares (£21.3m at cost in FY2025 and FY2026) dating from before the IPO.
 - **Management fees** for FY2006-FY2008 are not in the group accounts read.
+
+## Building daily prices yourself
+
+Tiingo and Twelve Data both offer free personal API keys, and their terms allow you to download and analyse the data on your own machine. `tools/stock/fetch_daily.py` does that and joins the result to this dataset:
+
+```
+TIINGO_API_KEY=your_key      python tools/stock/fetch_daily.py --source tiingo
+TWELVEDATA_API_KEY=your_key  python tools/stock/fetch_daily.py --source twelvedata
+python tools/stock/fetch_daily.py --source csv --prices my_manu_prices.csv   # a file you downloaded
+```
+
+It writes `data/local/manu_daily.csv`: one row per trading day from the 10 Aug 2012 IPO with the dollar close (and adjusted close from Tiingo), volume, the day's FRED dollar-per-pound rate, close in pounds, daily return, shares outstanding and market value (both classes, in dollars and pounds), and match joins (`match_on_day`, `match_ids_on_day`, and the latest match's id, date, result, competition and whether it was official). It needs only the Python standard library. `data/local/` is git-ignored; keep it out of commits and anything you publish, because the providers' terms cover the prices.
 
 ## Sources
 
