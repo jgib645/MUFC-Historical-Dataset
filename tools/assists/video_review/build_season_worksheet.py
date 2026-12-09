@@ -10,7 +10,7 @@ from openpyxl.utils import get_column_letter
 
 REPO, DX, OUT = sys.argv[1:4]
 FIRST = sys.argv[4] if len(sys.argv) > 4 else '1945-46'
-SKIP = set(sys.argv[5].split(',')) if len(sys.argv) > 5 else {'2022-23'}
+SKIP = set(x for x in sys.argv[5].split(',') if x) if len(sys.argv) > 5 else set()
 B = 'https://www.manutd.com/en/mutv/videos/detail/'
 M = [m for m in csv.DictReader(open(f'{DX}/part7_published/mufc_matches.csv')) if m['counts_as_competitive'] == 'true']
 COMP = {'PREMIER_LEAGUE': 'Premier League', 'FIRST_DIV': 'First Division', 'SECOND_DIV': 'Second Division', 'FA_CUP': 'FA Cup',
@@ -92,6 +92,33 @@ for s in seasons:
     ws.freeze_panes = 'B5'
     idx.append([s, len(rows), '; '.join(vids) or '', f"=COUNTA('{s}'!O5:O1000)"])
     idx.cell(idx.max_row, 1).hyperlink = f"#'{s}'!A1"
+# Assist reels: free entry (one row per assist seen in a player's assist / goal-involvement reel)
+ws = wb.create_sheet('Assist reels')
+ws.append(['Assist and goal-involvement reels: one row per assist you see. The import finds the goal by date, scorer and minute.'])
+ws['A1'].font = Font(bold=True, size=12)
+REELS = [('Bruno’s first 100 United assists', 'bruno-fernandes-all-the-assists-so-far', '28:24', 'Bruno Fernandes'),
+         ("Ronaldo's stunning 2008/09 season (PL)", 'united-archive-cristiano-ronaldo-goal-involvements-200809-premier-league-season', '9:37', 'Cristiano Ronaldo'),
+         ('When Rooney dominated 2009/10 (PL)', 'united-archive-wayne-rooney-goal-involvements-from-2009-10-premier-league-season', '11:20', 'Wayne Rooney'),
+         ('Nani in 2010/11: 9 goals, 14 assists (PL)', 'united-archive-nani-every-goal-and-assist-from-2010-11-premier-league-season', '9:38', 'Nani'),
+         ('Berbatov 2010/11: 20 goals, 4 assists (PL)', 'united-archive-dimitar-berbatov-goal-involvements-201011-premier-league-season', '7:33', 'Dimitar Berbatov'),
+         ("RvP's iconic 2012/13 season (PL)", 'united-archive-robin-van-persie-goal-involvements-201213-premier-league-season', '14:04', 'Robin van Persie'),
+         ("Martial 2015/16: 11 goals, 3 assists (PL)", 'united-archive-anthony-martial-premier-league-goals-and-assists-201516-season', '5:38', 'Anthony Martial')]
+ws.append(['reel', 'link', 'length', 'player'])
+for c in ws[2]: c.font = BOLD
+for t, sl, l, p in REELS:
+    ws.append([t, B + sl, l, p]); ws.cell(ws.max_row, 2).hyperlink = B + sl
+ws.append([])
+REEL_HEAD = ['video_source', 'date', 'opponent', 'scorer', 'minute', 'assister', 'assist_kind', 'notes']
+ws.append(REEL_HEAD)
+hr = ws.max_row
+for c in ws[hr]: c.font = BOLD
+for r in range(hr + 1, hr + 301):
+    for c in range(1, len(REEL_HEAD) + 1): ws.cell(r, c).fill = YEL
+dv = DataValidation(type='list', formula1='"' + ','.join(KIND) + '"', allow_blank=True); dv.showErrorMessage = False
+ws.add_data_validation(dv); dv.add(f'G{hr+1}:G{hr+300}')
+for i, w in enumerate([40, 11, 20, 22, 8, 22, 18, 40], 1): ws.column_dimensions[get_column_letter(i)].width = w
+idx.append(['Assist reels', '', 'Bruno 100 assists + 6 season goal-involvement reels (free entry)', f"=COUNTA('Assist reels'!F{hr+1}:F{hr+300})"])
+idx.cell(idx.max_row, 1).hyperlink = "#'Assist reels'!A1"
 for i, w in enumerate([10, 8, 70, 12], 1): idx.column_dimensions[get_column_letter(i)].width = w
 
 for line in [
@@ -111,8 +138,10 @@ for line in [
     'already_known shows any assist the dataset already has. If you see something different, record what you see: both are kept and marked disputed.',
     'Leave a row blank if you have no footage. A blank row stays "unknown"; it never becomes "no assist".',
     '',
+    'Assist reels: free-entry tab for the Bruno 100-assists reel and the season goal-and-assist reels; name the reel in video_source.',
     'The Seasons tab links every season, lists the catalogued MUTV videos, and counts how many rows you have filled.',
-    'Send the file back in the project when you have filled some or all of it; filled rows load as video_review assists credited to you.',
+    'Save the file as mufc_assists_video_review.xlsx in tools/assists/video_review/ in the repository; filled rows load as video_review assists credited to you.',
+    'A 2022-23 tab copied from the first MUTV worksheet (no video_source column) also loads: its video title is used as the source.',
 ]:
     readme.append([line])
 readme['A1'].font = Font(bold=True, size=14); readme.column_dimensions['A'].width = 140

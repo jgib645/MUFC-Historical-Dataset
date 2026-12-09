@@ -1,6 +1,6 @@
 # Video-review worksheets
 
-Put the filled assist worksheets here: the 2022-23 MUTV sheet, the season-by-season sheet, and any later ones. Suggested names: `mufc_assists_video_review_2022-23.xlsx` and `mufc_assists_video_review_seasons.xlsx`; the importer reads any `.xlsx` here. Save over a file as you fill more of it; there is no need to wait until it's finished.
+Keep the filled assist workbook here as **`mufc_assists_video_review.xlsx`**: one file with a tab per season (all competitions), plus an Assist reels tab. A 2022-23 tab copied in from the first MUTV worksheet loads as well; that layout has no `video_source` column, so its video title (cell A1) is used as the source. The importer reads every `.xlsx` in this folder. Save over a file as you fill more of it; there is no need to wait until it's finished.
 
 To load them:
 
