@@ -79,6 +79,11 @@ this dataset's CC BY 4.0 licence.
 | `source_quote` | Footage reference and time, then what was seen, e.g. `MUTV highlights, 01:42: Giggs crosses from the left, Yorke heads in` |
 | `note` | `observer: <name>`, plus any flag the table above asks for |
 
+The observer fills worksheets (one row per goal, built by the scripts in `video_review/`) and keeps
+them in `tools/assists/video_review/`. `python tools/assists/video_review_import.py` turns every filled
+row into a claim in `video_review_claims.csv`, with the video name and link as the source. Goals
+marked `unclear` or `not_shown_in_video` stay unknown. No per-goal video timestamps are recorded.
+
 Where a video claim differs from MUFCInfo, Wikipedia or Wyscout, both claims are kept and
 the row is marked `disputed`; where they agree it is `corroborated`.
 
