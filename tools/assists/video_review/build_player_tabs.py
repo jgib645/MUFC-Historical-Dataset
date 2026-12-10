@@ -72,6 +72,9 @@ V = [
  ('Kagawa', 'Shinji Kagawa', 'All The Goals: Shinji Kagawa', 'all-the-goals-shinji-kagawa', '3:03', None, None),
  ('Ibrahimovic 16-17', 'Zlatan Ibrahimovic', "Zlatan's 28 goals in 2016/17", 'all-the-goals-zlatan-ibrahimovic', '11:30', 28, ('season', '2016-17', None)),
  ('van Nistelrooy 02-03 PL', 'Ruud van Nistelrooy', 'When Ruud won the Golden Boot (2002/03 PL)', 'united-archive-every-ruud-van-nistelrooy-pl-goal-from-2002-03', '10:48', None, ('season', '2002-03', 'PREMIER_LEAGUE')),
+ ('Charlton (selection)', 'Bobby Charlton', 'Goals, Goals, Goals: Bobby Charlton', 'goals-goals-goals-bobby-charlton', '11:30', None, ('selection',)),
+ ('Robson top 10', 'Bryan Robson', 'Robson’s top 10 goals are all stunners', 'watch-bryan-robson-top-10-goals-for-man-utd', '3:26', 10, ('selection',)),
+ ('Hughes top 10', 'Mark Hughes', 'Top 10 goals: Mark Hughes', 'top-10-goals-by-mark-hughes-for-manchester-united', '3:35', 10, ('selection',)),
  ('Sheringham 00-01 PL', 'Teddy Sheringham', 'When Teddy turned back the clock (2000/01 PL)', 'united-archive-teddy-sheringham-premier-league-goals-from-2000-01-season', '5:31', 15, ('season', '2000-01', 'PREMIER_LEAGUE')),
 ]
 
@@ -103,6 +106,7 @@ for tab, name, title, slug, length, stated, flt in V:
         for g in sorted(gl, key=lambda g: (g['minute'] is None, (g['minute'] or 0) + g['added'] / 100)):
             if not g['og'] and norm(g['name']) == key:
                 rows.append((m, g))
+    sel = bool(flt and flt[0] == 'selection')
     if flt and flt[0] == 'first':
         rows = rows[:flt[1]]
     url = B + slug
@@ -110,7 +114,9 @@ for tab, name, title, slug, length, stated, flt in V:
     ws.append([title]); ws['A1'].font = Font(bold=True, size=13)
     ws.append([url]); ws['A2'].hyperlink = url; ws['A2'].style = 'Hyperlink'
     ws.append([f'Length {length}. {len(rows)} goals by {name} for United in competitive matches, in date order' +
-               (f' (MUTV says {stated})' if stated else '') + '. Fill the yellow columns; grey = penalty, nothing needed.'])
+               (f' (MUTV says {stated})' if stated and not sel else '') +
+               ('. This video shows a SELECTION of these goals, not all of them: fill only the goals you see and leave the rest blank.' if sel else '') +
+               ' Fill the yellow columns; grey = penalty, nothing needed.'])
     ws.append(HEAD)
     for c in ws[4]: c.font = BOLD
     for n, (m, g) in enumerate(rows, 1):
@@ -129,7 +135,7 @@ for tab, name, title, slug, length, stated, flt in V:
     for i, w in enumerate(WID, 1): ws.column_dimensions[get_column_letter(i)].width = w
     ws.column_dimensions['S'].hidden = True; ws.column_dimensions['T'].hidden = True
     ws.freeze_panes = 'B5'
-    idx.append([tab, title, length, stated or '', len(rows), '' if not stated else ('matches' if stated == len(rows) else 'differs'), url])
+    idx.append([tab, title, length, stated or '', len(rows), 'selection' if sel else '' if not stated else ('matches' if stated == len(rows) else 'differs'), url])
     idx.cell(idx.max_row, 1).hyperlink = f"#'{tab}'!A1"
 for i, w in enumerate([22, 46, 8, 10, 10, 9, 60], 1): idx.column_dimensions[get_column_letter(i)].width = w
 wb.save(OUT)
