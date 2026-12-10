@@ -11,7 +11,10 @@ A row becomes a claim only when assist_status is filled. "unclear" and
 goal_assist_status "unassisted" (an observed goal with no assist under the definition in
 GOAL_ASSISTS.md); the first import PR adds that status to
 build_assists.py's coverage counts and rebuilds the release. Penalties and own goals are skipped unless the observer filled them.
-The same goal filled on two tabs (e.g. 2022-23 and Calendar 2023) is kept once.
+The same goal filled on two tabs (e.g. 2022-23 and Calendar 2023, or a season tab and the
+Assist reels tab) becomes one claim, never two. Where the two tabs disagree, the first is kept,
+its note says "conflict, needs review", and the pair is listed in
+video_review/video_review_conflicts.csv for the observer to settle.
 """
 import csv, glob, os, sys
 from openpyxl import load_workbook
@@ -64,7 +67,7 @@ def main(observer):
         for m in csv.DictReader(f):
             if m['counts_as_competitive'] == 'true':
                 matches.setdefault(m['match_date'], []).append(m)
-    claims, seen, problems = [], set(), []
+    claims, seen, problems, conflicts = [], {}, [], []
     for path in sorted(glob.glob(os.path.join(HERE, 'video_review', '*.xlsx'))):
         wb = load_workbook(path, data_only=True)
         for ws in wb.worksheets:
@@ -78,23 +81,30 @@ def main(observer):
                 if st == 'assisted' and not r['assister']:
                     problems.append(f"{os.path.basename(path)}/{ws.title} {r['match_id']} {r['scorer']}: assisted but no assister")
                     continue
-                key = (r['match_id'], r['goal_list_position'])
+                key = (r['match_id'], r['goal_list_position'] or r['goal_ref'])
+                here = f"{ws.title}: {r['assister'] or st}"
                 if key in seen:
+                    first = seen[key]
+                    if (first['assister'].lower(), first['status']) != (r['assister'].lower(), st):
+                        conflicts.append(dict(match_id=r['match_id'], date=r['date'], scorer=r['scorer'], minute=r['minute'],
+                                              kept=first['where'], other=here))
+                        first['claim']['note'] += f"; conflict, needs review: {here}"
                     continue
-                seen.add(key)
                 video = r.get('video_source') or title
                 if not video:
                     problems.append(f"{os.path.basename(path)}/{ws.title} {r['match_id']} {r['scorer']}: no video named; imported as 'video not named'")
                     video = 'video not named'
                 link = r.get('video_url') or (url if url.startswith('http') else '')
                 seen_txt = f"{r['assister']} to {r['scorer']}" if st == 'assisted' else f"{r['scorer']}, {st.replace('_', ' ')}"
-                claims.append(dict(
+                claim = dict(
                     match_id=r['match_id'], match_date=r['date'], opponent=r['opponent'], scorer_name=r['scorer'],
                     assister_name=r['assister'] if st == 'assisted' else '', assist_kind=r['assist_kind'],
                     evidence_status='observed', goal_assist_status=STATUS[st], goal_minute=r['minute'].split('+')[0].replace('??', ''),
                     goal_ref=r['goal_ref'], assist_count='', source_type='video_review', source_url=link,
                     source_quote=f"{video}: {seen_txt}" + (f" ({r['assist_kind']})" if r['assist_kind'] else ''),
-                    note='; '.join(x for x in (f'observer: {observer}', r['notes']) if x)))
+                    note='; '.join(x for x in (f'observer: {observer}', r['notes']) if x))
+                claims.append(claim)
+                seen[key] = dict(assister=r['assister'], status=st, where=here, claim=claim)
     reel_claims = []
     for path in sorted(glob.glob(os.path.join(HERE, 'video_review', '*.xlsx'))):
         wb = load_workbook(path, data_only=True)
@@ -111,7 +121,15 @@ def main(observer):
                 source_type='video_review', source_url=link,
                 source_quote=f"{r['video_source'] or 'assist reel'}: {r['assister']} to {r['scorer']}" + (f" ({r['assist_kind']})" if r['assist_kind'] else ''),
                 note='; '.join(x for x in (f'observer: {observer}', r['notes']) if x)))
-    claims += reel_claims
+    by_goal = {(c['match_id'], c['scorer_name'].lower(), c['goal_minute']): c for c in claims}
+    for c in reel_claims:
+        g = by_goal.get((c['match_id'], c['scorer_name'].lower(), c['goal_minute']))
+        if g is None:
+            claims.append(c)
+        elif g['assister_name'].lower() != c['assister_name'].lower():
+            conflicts.append(dict(match_id=c['match_id'], date=c['match_date'], scorer=c['scorer_name'], minute=c['goal_minute'],
+                                  kept=f"season tab: {g['assister_name'] or g['goal_assist_status']}", other=f"Assist reels: {c['assister_name']}"))
+            g['note'] += f"; conflict, needs review: Assist reels: {c['assister_name']}"
     claims.sort(key=lambda c: (c['match_date'], c['match_id'], int(c['goal_ref'] or c['goal_minute'] or 0)))
     for i, c in enumerate(claims, 1):
         c['claim_id'] = f'VR{i:05d}'
@@ -120,6 +138,14 @@ def main(observer):
         w = csv.DictWriter(f, COLS, lineterminator='\n')
         w.writeheader(); w.writerows(claims)
     print(f'{len(claims)} claims -> {out}')
+    cpath = os.path.join(HERE, 'video_review', 'video_review_conflicts.csv')
+    if conflicts:
+        with open(cpath, 'w', newline='', encoding='utf-8') as f:
+            w = csv.DictWriter(f, ['match_id', 'date', 'scorer', 'minute', 'kept', 'other'], lineterminator='\n')
+            w.writeheader(); w.writerows(conflicts)
+        print(f'{len(conflicts)} goals recorded differently on two tabs -> {cpath} (first kept, flagged in note)')
+    elif os.path.exists(cpath):
+        os.remove(cpath)
     for p in problems:
         print('PROBLEM', p)
 
