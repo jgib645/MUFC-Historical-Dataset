@@ -9,4 +9,6 @@ To load them:
 
 The first command writes `tools/assists/video_review_claims.csv`, one claim per filled goal: `source_type` = `video_review`, `evidence_status` = `observed`, with the video name and link as the source. The second rebuilds the assists tables. Rows marked `unclear` or `not_shown_in_video`, and blank rows, stay unknown. See `../GOAL_ASSISTS.md` for the assist definition.
 
+Player goal-video tabs (one per MUTV "All The Goals" compilation) come from `build_player_tabs.py`; copy them into the same workbook.
+
 The worksheets are built by `build_worksheet.py` and `build_season_worksheet.py` in this folder: `python tools/assists/video_review/build_season_worksheet.py . <data_exchange dir> <out.xlsx>`.
