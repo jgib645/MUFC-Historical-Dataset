@@ -66,6 +66,7 @@ This follows the structure of *Datasheets for Datasets* (Gebru et al., 2021). Fi
 From the analyst gap audit (`docs/ANALYST_GAP_AUDIT.md`), ranked by how much they affect analysis:
 
 1. **Captains.** Only 104 matches have an observed captain; no source we can use marks the captain per match, MUFCInfo included. `derived_captain_player_id` (season captain who started) covers 4,026 official matches and is a proxy. Other match-day captains are left blank on purpose.
+1. **Assists are partial.** 974 goals have assist information, from under 1% of goals before 1970 to about 16% in 2004 to 2012. Season and career `assists` stay `not_tracked`; never sum the goal-level table into totals. Permission to use Premier League and UEFA assist data has been requested and is pending; nothing from those sources is included.
 2. **Assists are partial.** 974 goals have assist information, from under 1% of goals before 1970 to about 16% in 2004 to 2012. Season and career `assists` stay `not_tracked`; never sum the goal-level table into totals. Permission to use Premier League and UEFA assist data has been requested and is pending; nothing from those sources is included.
 3. **No yellow cards or goal events per match.** Yellow cards exist only as season totals from Wikipedia, mainly from 1995.
 4. **No opponent strength.** There is no opponent league position or rating; add one if you need it.

@@ -49,6 +49,14 @@ Source: MUFCInfo (credit required). Build details: `tools/mufcinfo/README.md` in
 - Captaincy: in the 16 seasons where Wikipedia names a different captain, MUFCInfo's captain is kept and Wikipedia's choice is noted in `captaincy_notes`.
 - Wikipedia doesn't break out the minor cups per player (they sit inside "Other" or aren't listed), so it can't supply player stats for them.
 
+## Calculated statistics (added 2026-12-06)
+
+- Owner request: fill the gap with calculated values. `tools/calculated_stats/fill_calculated.py` fills six fields in the competition and season stats; MUFCInfo values are unchanged.
+- Goalkeepers: clean sheets and goals conceded from line-ups and scores (e.g. Schmeichel 178 clean sheets in 398 games, De Gea 189 in 545). 5 matches can't be assigned (no or two goalkeepers in the line-up, a keeper sent off, a change with goal minutes missing).
+- Winning goals per player and season from the winning-goal table (Rooney 82, Charlton 65).
+- Penalties missed and saved: 179 events read from MUFCInfo match notes (Rooney 10 missed, matching the note that calls his 93rd-minute miss in 2015 his 10th). These are minimum counts.
+- Outfield players are now `not_applicable` for clean sheets, goals conceded and penalties saved.
+
 ## Known limits
 
 - **Transfermarkt not used**: its robots.txt bans Claude's crawlers. So there are no transfer fees, market values or minutes played.
