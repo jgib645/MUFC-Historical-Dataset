@@ -1,0 +1,15 @@
+{
+  "built_from": "tools/stock/curated.py",
+  "tables": {
+    "mufc_share_listings": 3,
+    "mufc_share_capital": 51,
+    "mufc_share_prices": 33,
+    "mufc_market_value": 22,
+    "mufc_dividends": 51,
+    "mufc_share_transactions": 20,
+    "mufc_owner_payouts": 21,
+    "mufc_fiscal_year_equity": 36
+  },
+  "fx_source": "FRED DEXUSUK (Federal Reserve H.10 noon buying rate, USD per GBP)",
+  "needs_review_rows": 5
+}
