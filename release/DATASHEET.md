@@ -22,9 +22,10 @@ This follows the structure of *Datasheets for Datasets* (Gebru et al., 2021). Fi
 | Staff, tenures, match-staff links | 87, 112, 9,002 | Manager in charge for 6,167 of 6,203 official matches |
 | Ownership periods, owners, stakes | 12, 19, 29 | |
 | Annual finance rows | 27 | FY2006 to FY2026 |
+| Share and dividend tables | 8 tables | LSE listing 1991 to 2005, private years 2005 to 2012, NYSE (MANU) from 2012; fiscal-year panel FY1991 to FY2026 |
 | Transfers and loans | 3,245 | Fees reported for 533; GBP nominal |
 | Individual award records | 777 | 92 award types |
-| Goal assists | 974 goals | Partial, see below |
+| Goal assists | 1,023 goals | Partial, see below |
 | Source observations | 45,265 | One per sourced value, with URL |
 
 **Instances.** Each table has one row type, listed with its key in `TABLES.md`. Keys are stable and never renumbered; new rows are appended.
@@ -42,9 +43,11 @@ This follows the structure of *Datasheets for Datasets* (Gebru et al., 2021). Fi
 | MUFCInfo.com | Matches, line-ups, scorers, managers, player records and season statistics | Owner's written permission, 21 Nov 2026; credit required |
 | Wikipedia (`/wiki/` pages) | Early Newton Heath matches 1880 to 1902, wartime matches, transfers, awards, ownership, secondary player statistics | CC BY-SA; facts only, with page URLs |
 | mufc1878.com | 20 matches MUFCInfo lacks (minor cups, expunged 1939-40 games) | robots.txt permits |
-| Companies House | Red Football group accounts FY2006 to FY2012 | Public filings |
-| Club results releases and SEC filings | Debt and finance FY2013 onward | Public filings |
+| Companies House | Red Football group accounts FY2006 to FY2025; Manchester United PLC annual reports 1991 to 2005 (shares, prices, dividends) | Public filings |
+| Club results releases and SEC filings | Debt and finance FY2013 onward; shares by class, dividends, IPO and share sales | Public filings |
+| FRED (series DEXUSUK) | US dollar to pound rates for converting NYSE figures | Federal Reserve data, public domain |
 | Premier League and other award pages | Individual awards | Facts with URLs |
+| Wyscout public event data set (Pappalardo et al. 2019, *Scientific Data*) | Assists for 47 United goals in the 2017-18 Premier League | CC BY 4.0; credit Wyscout and the paper |
 
 **Authority rules.** MUFCInfo wins where sources disagree; Wikipedia fills fields MUFCInfo lacks and the disagreement is recorded in `sources.csv`. The club's trophy room is the authority for honours years. Transfermarkt was never used (its robots.txt bars the crawler).
 
@@ -64,18 +67,20 @@ This follows the structure of *Datasheets for Datasets* (Gebru et al., 2021). Fi
 From the analyst gap audit (`docs/ANALYST_GAP_AUDIT.md`), ranked by how much they affect analysis:
 
 1. **Captains.** Only 104 matches have an observed captain; no source we can use marks the captain per match, MUFCInfo included. `derived_captain_player_id` (season captain who started) covers 4,026 official matches and is a proxy. Other match-day captains are left blank on purpose.
-2. **Assists are partial.** 974 goals have assist information, from under 1% of goals before 1970 to about 16% in 2004 to 2012. Season and career `assists` stay `not_tracked`; never sum the goal-level table into totals. Permission to use Premier League and UEFA assist data has been requested and is pending; nothing from those sources is included.
-3. **No yellow cards or goal events per match.** Yellow cards exist only as season totals from Wikipedia, mainly from 1995.
-4. **No opponent strength.** There is no opponent league position or rating; add one if you need it.
-5. **Wartime matches have no line-ups.** Scorers only. 71 wartime-only guest players have records (28 identified, 3 probable, 40 known by name only); 40 of those records rest on a surname alone, and 9 wartime scorer rows are left unlinked as uncertain (see `notes/README_WARTIME.md`).
-6. **`decided_by` unknown** for 1,186 cup matches, so older extra-time results can't always be told from 90-minute ones.
-7. **Thin early coverage.** 164 early matches have no line-up; 1880s attendance is known for about half; 1960s substitutes are 10% recorded.
-8. **Five early matches** (1892 to 1894) where player goals and the match score disagree.
-9. **Ownership precision.** Percentages are unknown before 1964 and for the Glazer family 2012 to 2024.
-10. **91 matches** name a manager outside his recorded tenure; flagged, not corrected.
-11. **Player attributes.** Preferred foot is empty; primary position is filled for 38% and date of birth for 84%.
-12. **Coaching staff before the Ferguson era is sparse**, which reflects how few staff clubs had.
-13. **Finance starts in FY2006.**
+2. **Calculated goalkeeping, winning-goal and penalty fields.** `clean_sheets` and `goals_conceded` (goalkeepers only), `winning_goals`, and `penalties_missed` / `penalties_saved` / `penalties_taken` are calculated from line-ups, scores and MUFCInfo match notes (`tools/calculated_stats/README.md`). Penalty misses and saves are minimum counts (`at_least`).
+3. **Assists are partial.** 1,023 goals have assist information, from under 1% of goals before 1970 to about 16% in 2004 to 2012. Season and career `assists` stay `not_tracked`; never sum the goal-level table into totals. The 2017-18 Premier League is the best-covered season (53 of 101 goals) because it uses the Wyscout public event data set (CC BY 4.0). Permission to use Premier League and UEFA assist data has been requested and is pending; nothing from those sources is included. The maintainer is adding assists by personally watching match videos (`source_type` = `video_review`, `evidence_status` = `observed`); that work is ongoing, so coverage will grow in later versions.
+4. **No yellow cards or goal events per match.** Yellow cards exist only as season totals from Wikipedia, mainly from 1995.
+5. **No opponent strength.** There is no opponent league position or rating; add one if you need it.
+6. **Wartime matches have no line-ups.** Scorers only. 71 wartime-only guest players have records (28 identified, 3 probable, 40 known by name only); 40 of those records rest on a surname alone, and 9 wartime scorer rows are left unlinked as uncertain (see `notes/README_WARTIME.md`).
+7. **`decided_by` unknown** for 1,186 cup matches, so older extra-time results can't always be told from 90-minute ones.
+8. **Thin early coverage.** 164 early matches have no line-up; 1880s attendance is known for about half; 1960s substitutes are 10% recorded.
+9. **Five early matches** (1892 to 1894) where player goals and the match score disagree.
+10. **Ownership precision.** Percentages are unknown before 1964 and for the Glazer family 2012 to 2024.
+11. **91 matches** name a manager outside his recorded tenure; flagged, not corrected.
+12. **Player attributes.** Preferred foot is empty; primary position is filled for 38% and date of birth for 84%.
+13. **Coaching staff before the Ferguson era is sparse**, which reflects how few staff clubs had.
+14. **Debt figures start in FY2006.** Share and dividend data go back to the 1991 flotation.
+15. **No daily share prices.** Price feeds forbid redistribution, and Tiingo and Twelve Data confirmed in December 2026 that a public file needs a paid licence. NYSE prices are given only on dated events from filings (IPO, share sales, the 2024 tender). `tools/stock/fetch_daily.py` builds the daily series on the user's own machine with their own free Tiingo or Twelve Data key; see `notes/README_STOCK.md`.
 
 ## Uses
 
@@ -91,4 +96,4 @@ Distributed from the GitHub repository under CC BY 4.0 (data and documentation; 
 
 ## Maintenance
 
-Maintained by the repository owner. Corrections go in as pull requests to the part builders under `tools/`; `tools/release/build_release.py` regenerates the release, and `tests/` checks it. Match, player and staff ids are never renumbered, so analyses stay reproducible across versions.
+Maintained by the repository owner. The dataset is updated from time to time: more historical goal assists, recorded by the maintainer personally watching match videos (see `notes/README_ASSISTS.md`), and current-season matches and statistics. Each update is a new numbered release listed in `CHANGELOG.md`; cite the version you used. Corrections go in as pull requests to the part builders under `tools/`; `tools/release/build_release.py` regenerates the release, and `tests/` checks it. Match, player and staff ids are never renumbered, so analyses stay reproducible across versions.

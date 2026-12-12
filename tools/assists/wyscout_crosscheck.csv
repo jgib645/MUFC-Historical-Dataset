@@ -1,0 +1,67 @@
+wyscout_match_id,match_id,match_date,opponent,wyscout_scorer,wyscout_assister,wyscout_minute,mufcinfo_goal,scorer_player_id,assister_player_id,scorer_check,assister_on_pitch,text_check,text_source,text_quote,result
+2499724,M05555,2017-08-13,West Ham United,R. Lukaku,M. Rashford,33,Romelu Lukaku 33',P00908,P00895,ok,ok,,,,claim_written
+2499724,M05555,2017-08-13,West Ham United,R. Lukaku,H. Mkhitaryan,53,52',P00908,P00900,ok,ok,,,,claim_written
+2499724,M05555,2017-08-13,West Ham United,A. Martial,H. Mkhitaryan,87,Anthony Martial 87',P00889,P00900,ok,ok,,,,claim_written
+2499724,M05555,2017-08-13,West Ham United,P. Pogba,A. Martial,90,Paul Pogba 90',P00853,P00889,ok,ok,,,,claim_written
+2499736,M05556,2017-08-19,Swansea City,E. Bailly,,45,Eric Bailly 45',P00898,,ok,,mentions_goal_only,wikipedia P00898,"[ 25 ] 2017–18 season [ edit ] On 19 August 2017, Bailly scored the first league goal of his club career, and his only goal for the club in Manchester United's first in a 4–0 away win over Swansea City , following up after Paul Pogba 's header came back off the underside of the crossbar.",no_assist_tag
+2499736,M05556,2017-08-19,Swansea City,R. Lukaku,H. Mkhitaryan,80,Romelu Lukaku 80',P00908,P00900,ok,ok,,,,claim_written
+2499736,M05556,2017-08-19,Swansea City,P. Pogba,H. Mkhitaryan,82,Paul Pogba 82',P00853,P00900,ok,ok,,,,claim_written
+2499736,M05556,2017-08-19,Swansea City,A. Martial,P. Pogba,84,Anthony Martial 84',P00889,P00853,ok,ok,,,,claim_written
+2499744,M05557,2017-08-26,Leicester City,M. Rashford,H. Mkhitaryan,70,Marcus Rashford 70',P00895,P00900,ok,ok,,,,claim_written
+2499744,M05557,2017-08-26,Leicester City,M. Fellaini,J. Lingard,82,Marouane Fellaini 82',P00866,P00872,ok,ok,,,,claim_written
+2499756,M05558,2017-09-09,Stoke City,M. Rashford,,46,Marcus Rashford 45'+1,P00895,,ok,,,,,no_assist_tag
+2499756,M05558,2017-09-09,Stoke City,R. Lukaku,,57,Romelu Lukaku 57',P00908,,ok,,,,,no_assist_tag
+2499764,M05560,2017-09-17,Everton,A. Valencia,N. Matić,4,Antonio Valencia 4',P00839,P00909,ok,ok,,,,claim_written
+2499764,M05560,2017-09-17,Everton,H. Mkhitaryan,R. Lukaku,83,Henrikh Mkhitaryan 83',P00900,P00908,ok,ok,,,,claim_written
+2499764,M05560,2017-09-17,Everton,R. Lukaku,J. Lingard,89,Romelu Lukaku 89',P00908,P00872,ok,ok,,,,claim_written
+2499775,M05562,2017-09-23,Southampton,R. Lukaku,,20,Romelu Lukaku 20',P00908,,ok,,,,,no_assist_tag
+2499784,M05564,2017-09-30,Crystal Palace,Juan Mata,M. Rashford,3,Juan Mata 3',P00867,P00895,ok,ok,,,,claim_written
+2499784,M05564,2017-09-30,Crystal Palace,M. Fellaini,A. Young,35,Marouane Fellaini 35',P00866,P00850,ok,ok,,,,claim_written
+2499784,M05564,2017-09-30,Crystal Palace,M. Fellaini,M. Rashford,49,49',P00866,P00895,ok,ok,,,,claim_written
+2499784,M05564,2017-09-30,Crystal Palace,R. Lukaku,A. Martial,86,Romelu Lukaku 86',P00908,P00889,ok,ok,,,,claim_written
+2499801,M05567,2017-10-21,Huddersfield Town,M. Rashford,R. Lukaku,78,Marcus Rashford 78',P00895,P00908,ok,ok,,,,claim_written
+2499816,M05569,2017-10-28,Tottenham Hotspur,A. Martial,R. Lukaku,81,Anthony Martial 81',P00889,P00908,ok,ok,,,,claim_written
+2499836,M05572,2017-11-18,Newcastle United,A. Martial,P. Pogba,37,Anthony Martial 37',P00889,P00853,ok,ok,,,,claim_written
+2499836,M05572,2017-11-18,Newcastle United,C. Smalling,A. Young,46,Chris Smalling 45'+1,P00843,P00850,ok,ok,,,,claim_written
+2499836,M05572,2017-11-18,Newcastle United,P. Pogba,M. Rashford,54,Paul Pogba 54',P00853,P00895,ok,ok,,,,claim_written
+2499836,M05572,2017-11-18,Newcastle United,R. Lukaku,Juan Mata,71,Romelu Lukaku 70',P00908,P00867,ok,ok,,,,claim_written
+2499853,M05575,2017-11-28,Watford,A. Young,,19,Ashley Young 19',P00850,,ok,,,,,no_assist_tag
+2499853,M05575,2017-11-28,Watford,A. Young,,25,25',P00850,,ok,,,,,claim_written
+2499853,M05575,2017-11-28,Watford,A. Martial,R. Lukaku,32,Anthony Martial 32',P00889,P00908,ok,ok,,,,claim_written
+2499853,M05575,2017-11-28,Watford,J. Lingard,,86,Jesse Lingard 86',P00872,,ok,,,,,no_assist_tag
+2499860,M05576,2017-12-02,Arsenal,A. Valencia,P. Pogba,4,Antonio Valencia 4',P00839,P00853,ok,ok,,,,claim_written
+2499860,M05576,2017-12-02,Arsenal,J. Lingard,A. Martial,11,Jesse Lingard 11',P00872,P00889,ok,ok,,,,claim_written
+2499860,M05576,2017-12-02,Arsenal,J. Lingard,P. Pogba,63,63',P00872,P00853,ok,ok,,,,claim_written
+2499873,M05578,2017-12-10,Manchester City,M. Rashford,M. Rojo,47,Marcus Rashford 45'+2,P00895,P00879,ok,ok,,,,claim_written
+2499884,M05579,2017-12-13,Bournemouth,R. Lukaku,Juan Mata,25,Romelu Lukaku 25',P00908,P00867,ok,ok,,,,claim_written
+2499898,M05580,2017-12-17,West Bromwich Albion,R. Lukaku,M. Rashford,27,Romelu Lukaku 27',P00908,P00895,ok,ok,,,,claim_written
+2499898,M05580,2017-12-17,West Bromwich Albion,J. Lingard,,35,Jesse Lingard 35',P00872,,ok,,,,,no_assist_tag
+2499903,M05582,2017-12-23,Leicester City,Juan Mata,J. Lingard,40,Juan Mata 40',P00867,P00872,ok,ok,,,,claim_written
+2499903,M05582,2017-12-23,Leicester City,Juan Mata,,60,60',P00867,,ok,,,,,claim_written
+2499914,M05583,2017-12-26,Burnley,J. Lingard,A. Young,53,Jesse Lingard 53',P00872,P00850,ok,ok,,,,claim_written
+2499914,M05583,2017-12-26,Burnley,J. Lingard,,91,90'+1,P00872,,ok,,,,,no_assist_tag
+2499932,M05585,2018-01-01,Everton,A. Martial,P. Pogba,57,Anthony Martial 57',P00889,P00853,ok,ok,,,,claim_written
+2499932,M05585,2018-01-01,Everton,J. Lingard,,81,Jesse Lingard 81',P00872,,ok,,,,,no_assist_tag
+2499944,M05587,2018-01-15,Stoke City,A. Valencia,,9,Antonio Valencia 9',P00839,,ok,,,,,no_assist_tag
+2499944,M05587,2018-01-15,Stoke City,A. Martial,P. Pogba,38,Anthony Martial 38',P00889,P00853,ok,ok,,,,claim_written
+2499944,M05587,2018-01-15,Stoke City,R. Lukaku,A. Martial,72,Romelu Lukaku 72',P00908,P00889,ok,ok,,,,claim_written
+2499951,M05588,2018-01-20,Burnley,A. Martial,R. Lukaku,54,Anthony Martial 54',P00889,P00908,ok,ok,,,,claim_written
+2499976,M05591,2018-02-03,Huddersfield Town,R. Lukaku,Juan Mata,55,Romelu Lukaku 55',P00908,P00867,ok,ok,,,,claim_written
+2499976,M05591,2018-02-03,Huddersfield Town,A. Sánchez,,68,Alexis Sanchez 68',P00910,,ok,,,,,no_assist_tag
+2499996,M05595,2018-02-25,Chelsea,R. Lukaku,A. Martial,39,Romelu Lukaku 39',P00908,P00889,ok,ok,mentions_goal_only,wikipedia P00908,"[ 84 ] In a 2–1 win over his former club Chelsea on 25 February 2018, Lukaku scored the equaliser and then assisted Jesse Lingard 's game-winning goal.",claim_written
+2499996,M05595,2018-02-25,Chelsea,J. Lingard,R. Lukaku,75,Jesse Lingard 75',P00872,P00908,ok,ok,names_assister,wikipedia P00908,"[ 84 ] In a 2–1 win over his former club Chelsea on 25 February 2018, Lukaku scored the equaliser and then assisted Jesse Lingard 's game-winning goal.",claim_written
+2500001,M05596,2018-03-05,Crystal Palace,C. Smalling,A. Valencia,55,Chris Smalling 55',P00843,P00839,ok,ok,,,,claim_written
+2500001,M05596,2018-03-05,Crystal Palace,R. Lukaku,,76,Romelu Lukaku 76',P00908,,ok,,,,,no_assist_tag
+2500001,M05596,2018-03-05,Crystal Palace,N. Matić,,91,Nemanja Matic 90'+1,P00909,,ok,,,,,no_assist_tag
+2500014,M05597,2018-03-10,Liverpool,M. Rashford,R. Lukaku,14,Marcus Rashford 14',P00895,P00908,ok,ok,,,,claim_written
+2500014,M05597,2018-03-10,Liverpool,M. Rashford,,24,24',P00895,,ok,,,,,no_assist_tag
+2500034,M05600,2018-03-31,Swansea City,R. Lukaku,A. Sánchez,5,Romelu Lukaku 5',P00908,P00910,ok,ok,,,,claim_written
+2500034,M05600,2018-03-31,Swansea City,A. Sánchez,,20,Alexis Sanchez 20',P00910,,ok,,,,,no_assist_tag
+2500045,M05601,2018-04-07,Manchester City,P. Pogba,P. Pogba,53,Paul Pogba 53',P00853,P00853,ok,self_assist_tag,,,,rejected
+2500045,M05601,2018-04-07,Manchester City,P. Pogba,A. Sánchez,55,55',P00853,P00910,ok,ok,,,,claim_written
+2500045,M05601,2018-04-07,Manchester City,C. Smalling,A. Sánchez,69,Chris Smalling 69',P00843,P00910,ok,ok,,,,claim_written
+2500059,M05603,2018-04-18,Bournemouth,C. Smalling,J. Lingard,28,Chris Smalling 28',P00843,P00872,ok,ok,,,,claim_written
+2500059,M05603,2018-04-18,Bournemouth,R. Lukaku,P. Pogba,70,Romelu Lukaku 70',P00908,P00853,ok,ok,,,,claim_written
+2500073,M05605,2018-04-29,Arsenal,P. Pogba,,16,Paul Pogba 16',P00853,,ok,,,,,no_assist_tag
+2500073,M05605,2018-04-29,Arsenal,M. Fellaini,A. Young,91,Marouane Fellaini 90'+1,P00866,P00850,ok,ok,,,,claim_written
+2500093,M05608,2018-05-13,Watford,M. Rashford,Juan Mata,34,Marcus Rashford 34',P00895,P00867,ok,ok,,,,claim_written

@@ -7,3 +7,5 @@ logs/
 data/raw/
 _diagnostics/
 release/mufc_dataset.sqlite
+data/local/
+build/

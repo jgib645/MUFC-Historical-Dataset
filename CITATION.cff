@@ -4,6 +4,8 @@ message: >-
   (www.mufcinfo.com), whose archive is the primary source of the match and
   player data.
 type: dataset
+version: "1.0.0"
+date-released: "2026-12-12"
 title: "MUFC Historical Dataset: Newton Heath and Manchester United, 1878 to present"
 abstract: >-
   A linked historical dataset of Newton Heath LYR and Manchester United F.C.:
@@ -49,3 +51,19 @@ references:
     authors:
       - name: Companies House
     url: "https://find-and-update.company-information.service.gov.uk"
+  - type: article
+    title: "A public data set of spatio-temporal match events in soccer competitions"
+    authors:
+      - family-names: Pappalardo
+        given-names: Luca
+      - family-names: Cintia
+        given-names: Paolo
+      - family-names: Rossi
+        given-names: Alessio
+      - name: "et al."
+    journal: "Scientific Data"
+    volume: 6
+    start: 236
+    year: 2019
+    doi: "10.1038/s41597-019-0247-7"
+    notes: "Wyscout event data, CC BY 4.0. Source of 2017-18 Premier League goal assists."

@@ -68,13 +68,22 @@ PACKAGES = {
     "ownership_finance": {
         "title": "Ownership and finance",
         "description": "Owners, shareholdings, ownership periods, investment and debt events, "
-        "and annual debt figures (GBP, nominal).",
+        "annual debt figures, share listings, share capital, prices, market value, dividends "
+        "and payouts to owners (GBP, nominal).",
         "tables": {
             "mufc_ownership_periods": ["ownership_period_id"],
             "mufc_owners": ["owner_id"],
             "mufc_ownership_stakes": ["stake_id"],
             "mufc_finance_events": ["event_id"],
             "mufc_club_finances": ["fiscal_year_id", "reporting_entity"],
+            "mufc_share_listings": ["listing_id"],
+            "mufc_share_capital": ["share_capital_id"],
+            "mufc_share_prices": ["price_obs_id"],
+            "mufc_market_value": ["market_value_id"],
+            "mufc_dividends": ["dividend_id"],
+            "mufc_share_transactions": ["share_txn_id"],
+            "mufc_owner_payouts": ["payout_id"],
+            "mufc_fiscal_year_equity": ["fiscal_year_id"],
         },
     },
     "club_history": {

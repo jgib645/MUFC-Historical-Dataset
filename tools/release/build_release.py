@@ -44,7 +44,7 @@ SQLITE_NAME = "mufc_dataset.sqlite"
 # Shared keys indexed in SQLite wherever a table has them.
 INDEX_KEYS = [
     "match_id", "canonical_player_id", "season_id", "staff_id", "ownership_period_id",
-    "opponent_id", "competition_code", "tenure_id", "owner_id", "award_id",
+    "opponent_id", "competition_code", "tenure_id", "owner_id", "award_id", "listing_id", "fiscal_year_id",
     "player_id_a", "player_id_b",
 ]
 

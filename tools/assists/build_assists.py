@@ -2,6 +2,8 @@
 
 Inputs
   tools/assists/assist_claims.csv          one row per source statement (hand-checked, frozen)
+  tools/assists/wyscout_claims.csv         assists from the Wyscout public event data (CC BY 4.0),
+                                           made by wyscout_claims.py and cross-checked there
   tools/assists/reported_totals_claims.csv season or career totals a source states
   mufc_matches.csv (Part 7)                 match ids, dates and MUFCInfo scorer lists
   data/published/mufc_match_appearances.csv  who played in each match
@@ -15,10 +17,13 @@ Outputs (data/published/)
   mufc_assist_coverage.csv         per season: United goals vs goals with assist information
   mufc_assist_totals_reported.csv  totals stated by a source (never summed by us)
   assists_build_report.json
+  README_ASSISTS.md                copy of GOAL_ASSISTS.md (definition, sources, coverage)
 
 Rules
   * An assist is recorded only when a source says or describes it. Nothing is guessed.
-  * evidence_status: reported (the source says "assist"/"set up"), inferred_from_description
+  * The assist definition is in GOAL_ASSISTS.md ("Assist definition").
+  * evidence_status: reported (the source says "assist"/"set up"), observed (recorded from video
+    by the named observer, source_type video_review), inferred_from_description
     (the source describes the pass or cross the goal came from), deduced_from_count (the
     source gives a count that pins the goals), by_definition (penalties have no assist).
   * Woodwork or goalkeeper rebounds, defensive deflections and own goals give no assist; the
@@ -26,12 +31,12 @@ Rules
 
 Usage: python tools/assists/build_assists.py MATCHES_CSV [REPO_ROOT]
 """
-import collections, csv, json, os, re, sys
+import collections, csv, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from scorers import norm, parse_scorers  # noqa: E402
 
-EVIDENCE_RANK = {'reported': 0, 'deduced_from_count': 1, 'inferred_from_description': 2, 'by_definition': 3}
+EVIDENCE_RANK = {'reported': 0, 'observed': 0, 'deduced_from_count': 1, 'inferred_from_description': 2, 'by_definition': 3}
 ERAS = [('1878-79', '1914-15', 'pre-1915'), ('1915-16', '1945-46', '1915-1946'),
         ('1946-47', '1969-70', '1946-1970'), ('1970-71', '1991-92', '1970-1992'),
         ('1992-93', '2003-04', '1992-2004'), ('2004-05', '2011-12', '2004-2012'),
@@ -149,6 +154,12 @@ def main(matches_csv, root):
     lineups = Lineups(read(os.path.join(pub, 'mufc_match_appearances.csv')),
                       read(os.path.join(pub, 'mufc_players.csv')))
     claims = read(os.path.join(here, 'assist_claims.csv'))
+    wy = os.path.join(here, 'wyscout_claims.csv')      # Wyscout public data, 2017-18 Premier League
+    if os.path.exists(wy):
+        claims += read(wy)
+    video = os.path.join(here, 'video_review_claims.csv')  # owner's own video review (source_type video_review)
+    if os.path.exists(video):
+        claims += read(video)
     problems = []
 
     goals_by_match = {}
@@ -297,6 +308,7 @@ def main(matches_csv, root):
             s['penalties'] += 1
         else:
             s['unassisted_set_piece'] += 1
+    event_seasons = {r['season_id'] for r in out if 'wyscout_event_data' in r['source_types']}
     cov_cols = ['season_id', 'era', 'united_goals', 'assists_recorded', 'assists_not_linked_to_goal',
                 'unassisted_set_piece', 'penalties', 'goals_with_assist_information',
                 'goals_with_assist_information_pct', 'coverage_note']
@@ -312,8 +324,11 @@ def main(matches_csv, root):
                             goals_with_assist_information=known,
                             goals_with_assist_information_pct=round(100 * known / s['united_goals'], 1)
                             if s['united_goals'] else '',
-                            coverage_note='partial: anecdotal and descriptive sources only; '
-                                          'a missing assist is unknown, never zero'))
+                            coverage_note=('partial: Premier League goals from Wyscout event data, other '
+                                           'competitions from anecdotal and descriptive sources; '
+                                           if season in event_seasons else
+                                           'partial: anecdotal and descriptive sources only; ')
+                                          + 'a missing assist is unknown, never zero'))
 
     # reported totals: copied as the source states them
     tot = read(os.path.join(here, 'reported_totals_claims.csv'))
@@ -348,6 +363,9 @@ def main(matches_csv, root):
     with open(os.path.join(pub, 'assists_build_report.json'), 'w', encoding='utf-8') as f:
         json.dump(report, f, indent=1, default=dict)
         f.write('\n')
+    # ship the assist definition and coverage notes with the release (release/notes/)
+    shutil.copyfile(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'GOAL_ASSISTS.md'),
+                    os.path.join(pub, 'README_ASSISTS.md'))
     return report
 
 

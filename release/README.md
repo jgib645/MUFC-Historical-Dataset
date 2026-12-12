@@ -6,6 +6,8 @@ Historical data in this release is drawn, with thanks and with permission, from 
 
 Read [`DATASHEET.md`](DATASHEET.md) before you analyse anything. It explains what is covered, what is missing, and which fields would leak the result into a prediction model.
 
+**Version and updates.** This is version 1.0. Goal assists are partial: part of the assist data is being established by the maintainer personally watching match videos (`video_review`), and that work is ongoing (see `notes/README_ASSISTS.md`). The dataset will be updated periodically with more historical assists and current-season data; changes are listed in `CHANGELOG.md` at the repository root.
+
 ## Packages
 
 | Folder | Contents |
@@ -13,7 +15,7 @@ Read [`DATASHEET.md`](DATASHEET.md) before you analyse anything. It explains wha
 | `matches/` | 6,637 matches (6,203 official), 72,932 player line-up rows, staff in charge, captains, winning goals, partial goal assists, opponents |
 | `players/` | Player records, competition and season statistics, honours, finals, captaincy, international careers, transfers, wages, individual awards |
 | `staff/` | Managers, coaches and executives with dated tenures |
-| `ownership_finance/` | Ownership periods, owners, shareholdings, finance events, annual debt (GBP, nominal) |
+| `ownership_finance/` | Ownership periods, owners, shareholdings, finance events, annual debt, share listings, share capital, prices, market value, dividends and payouts to owners (GBP, nominal) |
 | `club_history/` | Seasons, club names, grounds, competition progress, dated club events |
 | `reference/` | Competition, nation and team code lists |
 | `provenance/` | Source observation register and open review lists |
