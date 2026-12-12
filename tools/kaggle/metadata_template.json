@@ -1,9 +1,21 @@
 {
-  "title": "Manchester United Historical Dataset 1878-2026",
+  "title": "Manchester United Football History 1878-2026",
   "id": "",
-  "subtitle": "Every match, player, manager and owner of Newton Heath and Manchester United",
-  "description": "A linked historical dataset of Newton Heath LYR and Manchester United F.C.: 6,637 matches from 1880 (6,203 official) with 72,932 player line-up rows, 1,059 players with season and competition statistics, honours, transfers and awards, managers and staff, ownership, finance, shares and dividends, and club history. Includes a leakage-free match modelling table and player network edge lists for applied data science (outcome prediction, network analysis).\n\n**Credit MUFCInfo.** Most match and player data comes from MUFCInfo (www.mufcinfo.com, Mark Graham), used with permission on condition of credit. Please credit MUFCInfo alongside this dataset.\n\n**Assists are partial and growing.** Assists were not recorded for most of the club's history. Part of the assist data is being established by the maintainer personally watching match videos (source_type video_review); coverage is incomplete, and a goal with no assist row is unknown, not unassisted.\n\n**Updates.** The dataset will be updated periodically with more historical assists and current-season data; see CHANGELOG.md. Read DATASHEET.md before analysing, and cite the version you used (CITATION.cff).\n\nSource code, build scripts and Parquet files: https://github.com/jgib645/MUFC-Historical-Dataset",
+  "subtitle": "Football (soccer) stats: every Man Utd match, player, manager and owner",
+  "description": "A linked historical dataset of Manchester United Football Club (MUFC, Man Utd) and Newton Heath LYR, with football (soccer) statistics: 6,637 matches from 1880 (6,203 official) with 72,932 player line-up rows, 1,059 players with season and competition statistics, honours, transfers and awards, managers and staff, ownership, finance, shares and dividends, and club history. Includes a leakage-free match modelling table and player network edge lists for applied data science (outcome prediction, network analysis).\n\n**Credit MUFCInfo.** Most match and player data comes from MUFCInfo (www.mufcinfo.com, Mark Graham), used with permission on condition of credit. Please credit MUFCInfo alongside this dataset.\n\n**Assists are partial and growing.** Assists were not recorded for most of the club's history. Part of the assist data is being established by the maintainer personally watching match videos (source_type video_review); coverage is incomplete, and a goal with no assist row is unknown, not unassisted.\n\n**Updates.** The dataset will be updated periodically with more historical assists and current-season data; see CHANGELOG.md. Read DATASHEET.md before analysing, and cite the version you used (CITATION.cff).\n\nSource code, build scripts and Parquet files: https://github.com/jgib645/MUFC-Historical-Dataset",
   "isPrivate": false,
-  "licenses": [{"name": "CC-BY-4.0"}],
-  "keywords": ["football", "soccer", "sports", "history", "tabular", "networks"]
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "football",
+    "soccer",
+    "sports",
+    "history",
+    "europe",
+    "tabular",
+    "networks"
+  ]
 }

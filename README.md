@@ -1,6 +1,6 @@
-# MUFC Historical Dataset
+# Manchester United Historical Dataset (MUFC)
 
-A historical dataset of Manchester United players and club history, from Newton Heath LYR (1878) to the present.
+A historical dataset of Manchester United Football Club (MUFC), from Newton Heath LYR (1878) to the present: football (soccer) statistics for every match, player, manager and owner. It covers match results and line-ups in the Football League, Premier League, FA Cup, League Cup and European competition, player statistics, transfers, honours, ownership, finance and club history, packaged for sports analytics, machine learning and network analysis.
 
 Historical data in this project is drawn with thanks from [MUFCInfo](https://www.mufcinfo.com), an independent archive of Newton Heath and Manchester United history. Crediting MUFCInfo is the condition of the site owner's permission, so please credit MUFCInfo whenever you use this dataset.
 
