@@ -13,7 +13,7 @@ Every Newton Heath and Manchester United first-team match, with line-ups, staff 
 | `mufc_match_staff` | 9,002 | 12 | match_id + staff_id + role_code |
 | `mufc_match_captains` | 6,637 | 14 | match_id |
 | `mufc_match_winning_goals` | 3,080 | 27 | match_id |
-| `mufc_goal_assists` | 974 | 25 | goal_assist_id |
+| `mufc_goal_assists` | 1,023 | 25 | goal_assist_id |
 | `mufc_assist_coverage` | 134 | 10 | season_id |
 | `mufc_wartime_scorers` | 611 | 9 | (none) |
 | `mufc_player_of_the_match` | 88 | 16 | potm_record_id |

@@ -1,15 +1,15 @@
 {
- "claims": 416,
- "rows": 974,
+ "claims": 465,
+ "rows": 1023,
  "by_status": {
   "unassisted_penalty": 581,
-  "assisted": 302,
+  "assisted": 349,
   "unassisted_direct_corner": 4,
-  "unassisted_direct_free_kick": 87
+  "unassisted_direct_free_kick": 89
  },
  "by_evidence": {
   "by_definition": 581,
-  "reported": 83,
+  "reported": 132,
   "inferred_from_description": 296,
   "deduced_from_count": 14
  },
@@ -20,7 +20,7 @@
   "match_level_count": 16,
   "scorer_has_several_goals": 15,
   "goal_linked_by_minute": 38,
-  "goal_linked_by_hand": 27
+  "goal_linked_by_hand": 76
  },
  "corroborated": 20,
  "disputed": 0,
@@ -65,9 +65,9 @@
   },
   "2012-present": {
    "united_goals": 1355,
-   "assists_recorded": 106,
+   "assists_recorded": 153,
    "penalties": 116,
-   "unassisted_set_piece": 20,
+   "unassisted_set_piece": 22,
    "assists_not_linked_to_goal": 25
   }
  },
