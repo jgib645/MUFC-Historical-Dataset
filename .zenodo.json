@@ -1,0 +1,51 @@
+{
+  "title": "Manchester United Historical Dataset (MUFC): Newton Heath and Manchester United football statistics, 1878 to present",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-12",
+  "creators": [
+    {
+      "name": "Gibson, Jeff"
+    }
+  ],
+  "description": "<p>A linked historical dataset of Manchester United Football Club (MUFC) and its predecessor Newton Heath LYR, 1878 to 2026: football (soccer) statistics for 6,637 matches (6,203 official) with 72,932 player line-up rows, 1,059 players with season and competition statistics, honours, transfers and individual awards, managers and staff, ownership, finance, shares and dividends, and club history. Released as themed CSV, Parquet and SQLite packages with a leakage-free match modelling table and player network edge lists for sports analytics, machine learning and network analysis.</p><p><strong>Credit MUFCInfo.</strong> Most match and player data comes from MUFCInfo (www.mufcinfo.com, Mark Graham), used with permission on condition of credit. Please credit MUFCInfo alongside this dataset.</p><p><strong>Assists are partial and growing.</strong> Part of the goal-assist data is being established by the maintainer personally watching match videos; coverage is incomplete. The dataset will be updated periodically with more historical assists and current-season data (see CHANGELOG.md).</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Manchester United",
+    "Manchester United F.C.",
+    "MUFC",
+    "Newton Heath",
+    "football",
+    "soccer",
+    "Premier League",
+    "English football",
+    "football statistics",
+    "soccer statistics",
+    "sports analytics",
+    "match results",
+    "player statistics",
+    "football history",
+    "machine learning",
+    "match outcome prediction",
+    "network analysis",
+    "historical dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jgib645/MUFC-Historical-Dataset",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://www.mufcinfo.com",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0247-7",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

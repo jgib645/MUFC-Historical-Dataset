@@ -6,7 +6,7 @@ message: >-
 type: dataset
 version: "1.0.0"
 date-released: "2026-12-12"
-title: "MUFC Historical Dataset: Newton Heath and Manchester United, 1878 to present"
+title: "Manchester United Historical Dataset (MUFC): Newton Heath and Manchester United football statistics, 1878 to present"
 abstract: >-
   A linked historical dataset of Newton Heath LYR and Manchester United F.C.:
   every first-team match from 1880 (official, wartime, friendly and pre-season,
@@ -22,13 +22,24 @@ repository-code: "https://github.com/jgib645/MUFC-Historical-Dataset"
 license: CC-BY-4.0
 # Build code in tools/, src/ and tests/ is MIT licensed (LICENSE-CODE).
 keywords:
-  - football
-  - soccer
-  - Manchester United
-  - sports analytics
-  - match outcome prediction
-  - network analysis
-  - historical dataset
+  - "Manchester United"
+  - "Manchester United F.C."
+  - "MUFC"
+  - "Newton Heath"
+  - "football"
+  - "soccer"
+  - "Premier League"
+  - "English football"
+  - "football statistics"
+  - "soccer statistics"
+  - "sports analytics"
+  - "match results"
+  - "player statistics"
+  - "football history"
+  - "machine learning"
+  - "match outcome prediction"
+  - "network analysis"
+  - "historical dataset"
 references:
   - type: website
     title: "MUFCInfo: Manchester United and Newton Heath archive"

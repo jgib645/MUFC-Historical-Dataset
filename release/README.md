@@ -1,4 +1,4 @@
-# MUFC Historical Dataset: research release
+# Manchester United Historical Dataset (MUFC): research release
 
 Newton Heath LYR and Manchester United F.C., from the first recorded match on 20 November 1880 to 2 December 2026, organised into themed packages for research use. Each table comes as CSV and Parquet. All tables are also in one SQLite database.
 
