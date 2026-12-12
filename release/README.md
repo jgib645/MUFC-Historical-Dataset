@@ -2,7 +2,7 @@
 
 Newton Heath LYR and Manchester United F.C., from the first recorded match on 20 November 1880 to 2 December 2026, organised into themed packages for research use. Each table comes as CSV and Parquet. All tables are also in one SQLite database.
 
-Historical data in this release is drawn, with thanks and with permission, from **[MUFCInfo](https://www.mufcinfo.com)** (Mark Graham), an independent archive of Newton Heath and Manchester United history. Crediting MUFCInfo is the condition of that permission, so please credit MUFCInfo as well as this dataset when you use it (see `CITATION.cff` at the repository root).
+Historical data in this release is drawn, with thanks and with permission, from **[MUFCInfo](https://www.mufcinfo.com)** (Mark Graham), an independent archive of Newton Heath and Manchester United history. Crediting MUFCInfo is the condition of that permission, so please credit MUFCInfo as well as this dataset when you use it (see `CITATION.cff` at the repository root; DOI [10.5281/zenodo.25138976](https://doi.org/10.5281/zenodo.25138976)).
 
 Read [`DATASHEET.md`](DATASHEET.md) before you analyse anything. It explains what is covered, what is missing, and which fields would leak the result into a prediction model.
 
