@@ -4,6 +4,8 @@ message: >-
   (www.mufcinfo.com), whose archive is the primary source of the match and
   player data.
 type: dataset
+version: "1.0.0"
+date-released: "2026-12-12"
 title: "MUFC Historical Dataset: Newton Heath and Manchester United, 1878 to present"
 abstract: >-
   A linked historical dataset of Newton Heath LYR and Manchester United F.C.:

@@ -15,6 +15,19 @@ crawlable pages), MUFCInfo season tables. Not used: Transfermarkt (robots.txt ba
 ClaudeBot), FBref and premierleague.com (not on the allowed network list), StatsBomb open
 data (its licence forbids redistribution).
 
+## Coverage and updates
+
+Assists are a work in progress. Clubs and leagues did not record assists for most of United's
+history, and no permitted source has a complete list, so the maintainer, Jeff Gibson, is
+establishing part of this table personally by watching match footage (MUTV goal highlights and
+other public match videos) and recording each goal's assist under the definition below. Those
+rows have `source_type` = `video_review` and `evidence_status` = `observed`.
+
+Coverage is incomplete, and a goal with no row is unknown, not unassisted. The video review
+is ongoing: the dataset will be updated from time to time with more historical assists and
+with current-season data. Each update is listed in `CHANGELOG.md` and published as a new
+release, so cite the version you used.
+
 ## Files
 
 | File | What it is |

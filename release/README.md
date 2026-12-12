@@ -6,6 +6,8 @@ Historical data in this release is drawn, with thanks and with permission, from 
 
 Read [`DATASHEET.md`](DATASHEET.md) before you analyse anything. It explains what is covered, what is missing, and which fields would leak the result into a prediction model.
 
+**Version and updates.** This is version 1.0. Goal assists are partial: part of the assist data is being established by the maintainer personally watching match videos (`video_review`), and that work is ongoing (see `notes/README_ASSISTS.md`). The dataset will be updated periodically with more historical assists and current-season data; changes are listed in `CHANGELOG.md` at the repository root.
+
 ## Packages
 
 | Folder | Contents |

@@ -24,6 +24,12 @@ Fans have anecdotal evidence to support their beliefs, but I wanted to see what 
 
 Start with [`release/`](release/README.md): the dataset in themed packages (matches, players, staff, ownership and finance, club history), each as CSV and Parquet, plus one SQLite file, a match modelling table and player network edge lists. Read [`release/DATASHEET.md`](release/DATASHEET.md) for sources, coverage gaps and leakage warnings, and cite the dataset with [`CITATION.cff`](CITATION.cff).
 
+## Assists and future updates
+
+Assists were not recorded for most of the club's history, and no source I'm allowed to use has a complete list. So I am building part of the assist data myself, by personally watching match videos (MUTV goal highlights and other match footage) and recording who set up each goal, using the written definition in [`tools/assists/GOAL_ASSISTS.md`](tools/assists/GOAL_ASSISTS.md). There are a lot of videos to watch, so assist coverage is incomplete: a goal without an assist row is unknown, not unassisted, and season or career assist totals are not given.
+
+I'll update the dataset occasionally with more historical assist data and with current-season data. Each update is listed in [`CHANGELOG.md`](CHANGELOG.md) and published as a new release, so please cite the version you used.
+
 ## Status
 
 6,637 matches (1880 to 2026), 1,059 players (988 official and 71 wartime-only guests), 72,932 line-up rows, staff, ownership and finance tables are built and merged. See [`PROJECT_STATE.md`](PROJECT_STATE.md) for open decisions.
@@ -42,6 +48,8 @@ Start with [`release/`](release/README.md): the dataset in themed packages (matc
 | `data/published/` | Tables as the build scripts write them (the release copies these) |
 | `tools/` | Build scripts for each part; `tools/release/build_release.py` builds `release/` |
 | `data/inputs/` | Owner's seasonal titles workbook (unvalidated draft) |
+| `CHANGELOG.md` | What changed in each version, and what later updates will add |
+| `tools/kaggle/` | Script and metadata to publish the release on Kaggle |
 | `AGENTS.md` | Standing instructions for AI agents working on the project |
 
 ## Sources

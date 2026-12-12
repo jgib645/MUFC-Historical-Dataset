@@ -17,6 +17,7 @@ Outputs (data/published/)
   mufc_assist_coverage.csv         per season: United goals vs goals with assist information
   mufc_assist_totals_reported.csv  totals stated by a source (never summed by us)
   assists_build_report.json
+  README_ASSISTS.md                copy of GOAL_ASSISTS.md (definition, sources, coverage)
 
 Rules
   * An assist is recorded only when a source says or describes it. Nothing is guessed.
@@ -30,7 +31,7 @@ Rules
 
 Usage: python tools/assists/build_assists.py MATCHES_CSV [REPO_ROOT]
 """
-import collections, csv, json, os, re, sys
+import collections, csv, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from scorers import norm, parse_scorers  # noqa: E402
@@ -362,6 +363,9 @@ def main(matches_csv, root):
     with open(os.path.join(pub, 'assists_build_report.json'), 'w', encoding='utf-8') as f:
         json.dump(report, f, indent=1, default=dict)
         f.write('\n')
+    # ship the assist definition and coverage notes with the release (release/notes/)
+    shutil.copyfile(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'GOAL_ASSISTS.md'),
+                    os.path.join(pub, 'README_ASSISTS.md'))
     return report
 
 
