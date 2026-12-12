@@ -6,6 +6,7 @@ message: >-
 type: dataset
 version: "1.0.0"
 date-released: "2026-12-12"
+doi: "10.5281/zenodo.25138976"
 title: "Manchester United Historical Dataset (MUFC): Newton Heath and Manchester United football statistics, 1878 to present"
 abstract: >-
   A linked historical dataset of Newton Heath LYR and Manchester United F.C.:

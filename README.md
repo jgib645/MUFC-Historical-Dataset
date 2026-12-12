@@ -1,5 +1,7 @@
 # Manchester United Historical Dataset (MUFC)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25138976.svg)](https://doi.org/10.5281/zenodo.25138976)
+
 A historical dataset of Manchester United Football Club (MUFC), from Newton Heath LYR (1878) to the present: football (soccer) statistics for every match, player, manager and owner. It covers match results and line-ups in the Football League, Premier League, FA Cup, League Cup and European competition, player statistics, transfers, honours, ownership, finance and club history, packaged for sports analytics, machine learning and network analysis.
 
 Historical data in this project is drawn with thanks from [MUFCInfo](https://www.mufcinfo.com), an independent archive of Newton Heath and Manchester United history. Crediting MUFCInfo is the condition of the site owner's permission, so please credit MUFCInfo whenever you use this dataset.
@@ -19,6 +21,12 @@ Fans have anecdotal evidence to support their beliefs, but I wanted to see what 
 **Share your work.** If you use this dataset, I'd love to hear how you used it and what insights you gained from your analysis. Please open an issue or discussion on this repository, and cite the dataset using the citation file. GGMU
 
 — Jeff Gibson
+
+## How to cite
+
+Gibson, J. (2026). *Manchester United Historical Dataset (MUFC): Newton Heath and Manchester United football statistics, 1878 to present* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25138976
+
+Please also credit [MUFCInfo](https://www.mufcinfo.com). The citation file [`CITATION.cff`](CITATION.cff) has the same details; GitHub's "Cite this repository" button reads it.
 
 ## Using the data
 
