@@ -1,6 +1,6 @@
 """Stage the research release for Kaggle and write dataset-metadata.json.
 
-    python tools/kaggle/stage_kaggle.py <kaggle-username> [out_dir] [--public]   # default out_dir: build/kaggle
+    python tools/kaggle/stage_kaggle.py <kaggle-username> [out_dir]   # default out_dir: build/kaggle
 
 Copies every release CSV (flat, one file per table; Kaggle previews CSVs), the gzipped
 SQLite file and the release docs into out_dir, and writes dataset-metadata.json from
@@ -14,7 +14,9 @@ Then, with the Kaggle CLI signed in (~/.kaggle/kaggle.json or KAGGLE_USERNAME/KA
                                                       # title, description, provenance and the
                                                       # file and column descriptions
 
-The metadata update also sets the dataset's visibility: private unless --public is given.
+The dataset is public on Kaggle (a public dataset can't be made private again), so
+isPrivate is always false. The metadata update needs the licence as Kaggle names it
+("Attribution 4.0 International (CC BY 4.0)"); the short id "CC-BY-4.0" works only for create.
 """
 import json, shutil, sys
 from pathlib import Path
@@ -26,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[2]
 REL = ROOT / "release"
 
 
-def main(user, out, public=False):
+def main(user, out):
     out = Path(out)
     if out.exists():
         shutil.rmtree(out)
@@ -42,7 +44,6 @@ def main(user, out, public=False):
     shutil.copyfile(REL / "notes" / "README_ASSISTS.md", out / "README_ASSISTS.md")
     meta = json.loads((Path(__file__).parent / "metadata_template.json").read_text(encoding="utf-8"))
     meta["id"] = f"{user}/mufc-historical-dataset"
-    meta["isPrivate"] = not public
     meta["resources"] = resources()  # Kaggle's "About this file" and column descriptions
     (out / "dataset-metadata.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
     print(f"{n} CSVs + SQLite + docs -> {out}")
@@ -51,5 +52,4 @@ def main(user, out, public=False):
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)
-    args = [a for a in sys.argv[1:] if a != "--public"]
-    main(args[0], args[1] if len(args) > 1 else ROOT / "build" / "kaggle", "--public" in sys.argv)
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else ROOT / "build" / "kaggle")
