@@ -4,14 +4,18 @@
 
 Copies every release CSV (flat, one file per table; Kaggle previews CSVs), the gzipped
 SQLite file and the release docs into out_dir, and writes dataset-metadata.json from
-metadata_template.json with the dataset id <kaggle-username>/mufc-historical-dataset.
+metadata_template.json with the dataset id <kaggle-username>/mufc-historical-dataset and a
+description of every file and column (describe.py), shown in Kaggle's "About this file".
 Then, with the Kaggle CLI signed in (~/.kaggle/kaggle.json or KAGGLE_USERNAME/KAGGLE_KEY):
 
     kaggle datasets create -p build/kaggle            # first time
-    kaggle datasets version -p build/kaggle -m "v1.1: ..."   # later updates
+    kaggle datasets version -p build/kaggle -m "v1.1: ..."   # later updates (files and descriptions)
 """
 import json, shutil, sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from describe import resources  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 REL = ROOT / "release"
@@ -33,6 +37,7 @@ def main(user, out):
     shutil.copyfile(REL / "notes" / "README_ASSISTS.md", out / "README_ASSISTS.md")
     meta = json.loads((Path(__file__).parent / "metadata_template.json").read_text(encoding="utf-8"))
     meta["id"] = f"{user}/mufc-historical-dataset"
+    meta["resources"] = resources()  # Kaggle's "About this file" and column descriptions
     (out / "dataset-metadata.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
     print(f"{n} CSVs + SQLite + docs -> {out}")
 
